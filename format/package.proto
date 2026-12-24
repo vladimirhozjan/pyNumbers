@@ -1,0 +1,154 @@
+syntax = "proto2";
+package numbers;
+import "shared.proto";
+
+message Header {
+  optional uint64 id = 1;
+  repeated HeaderPart parts = 2;
+  optional uint64 field_3 = 3; // seen: 1
+}
+
+message HeaderPart {
+  optional uint32 type = 1;
+  repeated uint32 version = 2 [packed = true];
+  optional uint32 length = 3;
+  repeated FieldNote field_notes = 4;
+  repeated uint64 object_ids = 5 [packed = true];
+  repeated uint32 file_ids = 6 [packed = true];
+  optional uint64 field_7 = 7; // seen: 0
+  repeated uint32 up_to_version = 8 [packed = true];
+  optional FieldPath path = 9;
+  optional FieldPath replaced_fields = 10;
+  repeated uint64 field_11 = 11 [packed = true];
+}
+
+message FieldNote {
+  optional FieldPath path = 1;
+  optional uint64 field_2 = 2; // seen: 3, 1, 2
+  optional uint64 field_3 = 3; // seen: 0, 1
+  repeated uint64 object_ids = 4 [packed = true];
+  repeated uint32 file_ids = 5 [packed = true];
+}
+
+message FieldPath {
+  repeated uint32 numbers = 1 [packed = true];
+}
+
+// Record type 11006.
+message Package {
+  optional uint64 highest_object_id = 1;
+  optional PackageField2 field_2 = 2;
+  repeated Component components = 3;
+  repeated FileEntry files = 4;
+  repeated uint32 needed_version = 5 [packed = true];
+  repeated uint32 full_version = 6 [packed = true];
+  repeated uint32 app_version = 7 [packed = true];
+  optional uint32 save_count = 8;
+  optional ObjectLink image_colors = 10; // -> ImageColors
+}
+
+message PackageField2 {
+  optional string field_2 = 2;
+  optional uint64 field_3 = 3; // seen: 0
+}
+
+message Component {
+  optional uint64 id = 1;
+  optional string short_name = 2;
+  optional string name = 3;
+  repeated uint32 needed_version = 4 [packed = true];
+  repeated uint32 full_version = 5 [packed = true];
+  repeated ComponentLink links = 6;
+  repeated FileUse file_uses = 7;
+  optional uint64 field_10 = 10; // seen: 0
+  repeated ObjectUuid object_uuids = 11;
+  optional uint32 saved_at = 12; // the save_count of the package at that time
+  repeated Feature features = 13;
+  optional uint64 field_21 = 21; // seen: 1
+}
+
+message ComponentLink {
+  optional uint64 component_id = 1;
+  optional uint64 object_id = 2;
+  optional bool is_loose = 3; // 1 = the object is not in the object_ids of the component
+}
+
+message FileUse {
+  optional uint32 file_id = 1;
+  repeated FileUser users = 2;
+}
+
+message FileUser {
+  optional uint64 object_id = 1;
+  optional uint32 count = 2;
+}
+
+message ObjectUuid {
+  optional uint64 object_id = 1;
+  optional Uuid uuid = 2;
+}
+
+message Feature {
+  optional string name = 1;
+  repeated uint32 needed_version = 2 [packed = true];
+  repeated uint32 full_version = 3 [packed = true];
+}
+
+message FileEntry {
+  optional uint32 id = 1;
+  optional bytes digest = 2;
+  optional string short_name = 3;
+  optional string name = 4;
+  optional string template_name = 5;
+  optional FileDetails details = 10;
+  optional uint32 length = 18;
+}
+
+message FileDetails {
+  optional ImageDetails image = 100;
+}
+
+message ImageDetails {
+  optional Size size = 1;
+  optional uint64 field_3 = 3; // seen: 1, 0
+  optional uint64 field_5 = 5; // seen: 0
+  optional uint64 field_7 = 7; // seen: 0, 1
+}
+
+// Record type 11008.
+message ObjectContainer {
+  optional uint64 field_1 = 1; // seen: 1
+  repeated ObjectLink objects = 2; // -> AxisSettings, SeriesSettings, LegendSettings, ChartSettings, ParagraphStyle, ...
+}
+
+// Record type 11011.
+message FileHistory {
+  optional uint64 field_1 = 1; // seen: 0
+  optional FileHistoryList files = 3;
+}
+
+message FileHistoryList {
+  repeated FileHistoryEntry files = 1;
+}
+
+message FileHistoryEntry {
+  optional bytes digest = 1;
+  optional uint64 field_2 = 2; // seen: 1
+  optional double seconds = 3;
+  repeated uint32 app_version = 4 [packed = true];
+}
+
+// Record type 11014.
+message ImageColor {
+  optional Color color = 1;
+}
+
+// Record type 11015.
+message ImageColors {
+  repeated FileColor colors = 1;
+}
+
+message FileColor {
+  optional uint32 file_id = 1;
+  optional ObjectLink color = 2; // -> ImageColor
+}

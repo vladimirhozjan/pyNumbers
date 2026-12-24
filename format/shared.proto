@@ -1,0 +1,302 @@
+syntax = "proto2";
+package numbers;
+
+message ObjectLink {
+  optional uint64 id = 1;
+}
+
+message FileLink {
+  optional uint32 id = 1;
+}
+
+message Uuid {
+  optional uint64 low = 1;
+  optional uint64 high = 2;
+}
+
+message UuidWords {
+  optional uint32 word_1 = 2;
+  optional uint32 word_2 = 3;
+  optional uint32 word_3 = 4;
+  optional uint32 word_4 = 5;
+}
+
+message UuidList {
+  repeated Uuid uuids = 1;
+}
+
+message Date {
+  optional double seconds = 1;
+}
+
+message Color {
+  optional uint32 kind = 1;
+  optional float red = 3;
+  optional float green = 4;
+  optional float blue = 5;
+  optional float alpha = 6;
+  optional uint32 color_space = 12;
+  optional float field_13 = 13; // seen: 1, 1.13134, 1.01562
+}
+
+message Point {
+  optional float x = 1;
+  optional float y = 2;
+}
+
+message Size {
+  optional float width = 1;
+  optional float height = 2;
+}
+
+// Sides in the order of the page margins.
+message Edges {
+  optional float top = 1;
+  optional float left = 2;
+  optional float bottom = 3;
+  optional float right = 4;
+}
+
+// Sides in the order of the padding of cells and of the text in shapes.
+message Padding {
+  optional float left = 1;
+  optional float top = 2;
+  optional float right = 3;
+  optional float bottom = 4;
+}
+
+message Rectangle {
+  optional Point position = 1;
+  optional Size size = 2;
+}
+
+message Frame {
+  optional Point position = 1;
+  optional Size size = 2;
+  optional uint32 fixed_sides = 3; // sum of: 1 = width, 2 = height; a side that is not fixed follows the content
+  optional float angle = 4;
+}
+
+message Path {
+  repeated PathStep steps = 1; // a second outline follows the closing step of the first
+}
+
+message PathStep {
+  optional uint32 kind = 1;
+  repeated Point points = 2;
+}
+
+message Gradient {
+  optional uint64 field_1 = 1; // seen: 0
+  repeated GradientStop stops = 2;
+  optional float field_3 = 3; // seen: 1
+  optional uint64 field_4 = 4; // seen: 0
+  optional GradientDirection direction = 5;
+  optional GradientLine line = 6;
+}
+
+message GradientStop {
+  optional Color color = 1;
+  optional float position = 2;
+  optional float midpoint = 3;
+}
+
+message GradientDirection {
+  optional float angle = 2;
+}
+
+message GradientLine {
+  optional Point start = 1;
+  optional Point end = 2;
+  optional Size size = 3;
+}
+
+message ImageFill {
+  optional uint32 placement = 2; // 2 = repeated as tiles; 0 and 3 seen, unclear
+  optional Color tint = 3;
+  optional Size size = 4;
+  optional FileLink file = 6;
+  optional uint64 field_8 = 8; // seen: 0, 1
+  optional Color image_color = 9;
+}
+
+message ChartTexture {
+  optional string name = 2;
+  optional uint64 field_3 = 3; // seen: 5, 4, 3, 2, 1
+  optional uint64 field_4 = 4; // seen: 0, 1, 2, 3, 4, 5
+}
+
+message Fill {
+  optional Color color = 1;
+  optional Gradient gradient = 2;
+  optional ImageFill image = 3;
+  optional ChartTexture chart_texture = 100;
+}
+
+message StrokePattern {
+  optional uint32 kind = 1;
+  optional float field_2 = 2; // seen: 0
+  optional uint32 count = 3;
+  repeated float lengths = 4;
+}
+
+message StrokeBrush {
+  optional string name = 2;
+}
+
+message StrokeFrame {
+  optional string name = 2;
+  optional float scale = 3;
+}
+
+message Stroke {
+  optional Color color = 1;
+  optional float width = 2;
+  optional uint32 end_shape = 3; // 0 = flat, 1 = round
+  optional uint64 field_4 = 4; // seen: 0, 1
+  optional float field_5 = 5; // seen: 4, 0
+  optional StrokePattern pattern = 6;
+  optional StrokeBrush brush = 7;
+  optional StrokeFrame frame = 8;
+}
+
+message Shadow {
+  optional Color color = 1;
+  optional float angle = 2;
+  optional float offset = 3;
+  optional uint32 blur = 4;
+  optional float opacity = 5;
+  optional bool enabled = 6;
+  optional uint32 kind = 7;
+  optional ShadowField9 field_9 = 9;
+  optional ShadowField10 field_10 = 10;
+}
+
+message ShadowField9 {
+  optional float field_2 = 2; // seen: 0.17365, 0.25
+}
+
+message ShadowField10 {
+  optional float field_1 = 1; // seen: -0.1231, 0.16488
+}
+
+message NumberFormat {
+  optional uint32 kind = 1; // 256 = number, 257 = currency, 258 = percentage, 259 = scientific, 260 = text, 261 = date, 262 = fraction, 263 = checkbox, 268 = duration, 269 = base, 270 = custom number, 271 = custom text, 272 = custom date, 274 = custom number with a currency
+  optional uint32 decimals = 2; // 253 = automatic
+  optional string currency_code = 3;
+  optional uint32 negative_style = 4; // 0 = minus, 2 = parentheses, 3 = red parentheses
+  optional bool thousands_separator = 5;
+  optional bool accounting = 6;
+  optional bool duration_style = 7; // 0 = numbers, 1 = short
+  optional uint32 base = 8;
+  optional uint32 base_places = 9;
+  optional bool base_minus_sign = 10;
+  optional uint32 fraction_accuracy = 11; // 4294967293 = up to 3 digits
+  optional string date_pattern = 14;
+  optional uint32 duration_largest_unit = 15; // 1 = weeks, 2 = days, 4 = hours, 8 = minutes, 16 = seconds, 32 = milliseconds
+  optional uint32 duration_smallest_unit = 16; // as duration_largest_unit
+  optional string custom_pattern = 18;
+  optional double scale = 19;
+  optional uint64 field_20 = 20; // seen: 0
+  optional uint32 decimal_zeros_copy = 27; // as decimal_zeros, 0 in one old format
+  optional uint32 integer_digits = 28; // zeros before the decimal point
+  optional uint32 integer_digits_copy = 29; // always as integer_digits
+  optional uint32 decimal_zeros = 30; // zeros after the decimal point
+  optional uint32 decimal_part_length = 31; // length of the pattern from the decimal point to the end
+  optional uint32 optional_decimals = 34; // # after the decimal point
+  optional uint32 decimal_places = 35;
+  optional bool zero_before_point = 36;
+  optional bool has_pattern = 37;
+  optional bool duration_automatic_units = 40;
+  optional Uuid custom_format = 41;
+}
+
+message YesNoValue {
+  optional bool value = 1;
+  optional NumberFormat format = 2;
+  optional uint64 field_3 = 3; // seen: 0
+}
+
+message DateValue {
+  optional double seconds = 1;
+  optional NumberFormat format = 2;
+  optional bool format_chosen = 4;
+}
+
+message NumberValue {
+  optional double value = 1;
+  optional uint32 unit = 2; // 0 = none, 3 = days, 4 = hours, 5 = minutes, 7 = milliseconds, 203 = EUR, 360 = USD
+  optional NumberFormat format = 3;
+  optional string currency_code = 5;
+  optional bool format_chosen = 6;
+  optional uint64 decimal_low = 7;
+  optional uint64 decimal_high = 8;
+}
+
+message TextValue {
+  optional string value = 1;
+  optional NumberFormat format = 2;
+  optional bool format_chosen = 4;
+  optional uint64 field_5 = 5; // seen: 0
+  optional uint64 field_6 = 6; // seen: 0
+}
+
+message CellValue {
+  optional uint32 kind = 1; // 1 = empty, 2 = yes/no, 3 = date, 4 = number, 5 = text
+  optional YesNoValue yes_no = 2;
+  optional DateValue date = 3;
+  optional NumberValue number = 4;
+  optional TextValue text = 5;
+  optional CellValueField6 field_6 = 6;
+}
+
+message CellValueField6 {
+  optional uint64 field_1 = 1; // seen: 116
+  optional double field_5 = 5; // seen: 8.18294e+08, 8.18899e+08, 8.19504e+08, 8.1769e+08, 8.1743e+08
+}
+
+message IndexRange {
+  optional uint32 first = 1;
+  optional uint32 last = 2;
+}
+
+message IndexSet {
+  repeated IndexRange ranges = 1;
+}
+
+message IndexedLink {
+  optional uint32 index = 1;
+  optional ObjectLink object = 2;
+}
+
+message CellPosition {
+  optional uint32 column = 2;
+  optional uint32 row = 3;
+}
+
+message PackedCell {
+  optional fixed32 packed = 1; // row + 65536 x column; 16777215: none
+  optional CellPosition cell = 2; // the same cell; column 32767, row 2147483647: none
+}
+
+message CellRectangle {
+  optional uint32 first_column = 1;
+  optional uint32 first_row = 2;
+  optional uint32 last_column = 3;
+  optional uint32 last_row = 4;
+}
+
+message StyleInfo {
+  optional string name = 1;
+  optional string key = 2;
+  optional ObjectLink parent = 3; // -> CellStyle, ParagraphStyle, SeriesStyle, ShapeStyle, TableStyle, AxisStyle, ...
+  optional bool is_child = 4;
+  optional ObjectLink style_register = 5; // -> StyleRegister
+}
+
+message ObjectLinkList {
+  repeated ObjectLink references = 1; // -> FormulaCellBlock, FormulaAreas, Record219, Record12028, Record3045, Record3061, ...
+}
+
+message Empty {
+}

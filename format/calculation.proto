@@ -1,0 +1,516 @@
+syntax = "proto2";
+package numbers;
+import "shared.proto";
+
+// Record type 4000.
+message Calculation {
+  optional Dependencies dependencies = 2;
+  optional ObjectLink references = 3; // -> DocumentReferences
+  optional uint64 field_4 = 4; // always 3
+  optional string locale = 5;
+  optional int64 field_6 = 6; // a large number, differs between templates
+  optional UuidUsersList uuid_users = 7; // the same facts as FormulaHolder.uuid_uses.uuids, listed by uuid; only in documents where cells are listed in FormulaHolder.formulas
+  optional double saved_at = 9; // seconds; each saved file has a later one
+  optional string time_zone = 10;
+  optional ObjectLink web_values = 12; // -> WebValues
+  optional UuidPairUsersList uuid_pair_users = 13; // the same facts as FormulaHolder.uuid_uses.pairs, listed by uuid
+  optional ObjectLink header_names = 14; // words of the header cells, by which formulas name cells
+  optional ObjectLink field_15 = 15; // -> Record4011, a record without content in every document
+  optional string field_16 = 16; // the same text as locale in every document
+}
+
+message Dependencies {
+  repeated OldFormulaHolder old_holders = 1;
+  optional HolderNumbers holder_uuids = 3;
+  optional uint32 formula_count = 5; // number of FormulaCells in the FormulaCellBlocks of all holders
+  repeated ObjectLink formula_holders = 6; // -> FormulaHolder
+}
+
+message OldFormulaHolder {
+  optional UuidWords uuid = 1;
+  optional OldFormulaCells cells = 2;
+  optional Empty field_3 = 3;
+  optional Empty field_4 = 4;
+  optional TableAreas whole_columns = 5;
+  optional TableAreas whole_rows = 6;
+  optional Empty field_8 = 8;
+  optional Empty field_9 = 9;
+}
+
+message OldFormulaCells {
+  repeated OldFormulaCell cells = 1;
+}
+
+message OldFormulaCell {
+  optional uint32 column = 1;
+  optional uint32 row = 2;
+  optional uint64 field_6 = 6; // always 1
+  optional OldFormulaCellField9 field_9 = 9;
+}
+
+message OldFormulaCellField9 {
+  optional uint64 field_9 = 9; // always 16777216
+}
+
+message TableAreas {
+  optional CellRectangle table_area = 4;
+  optional CellRectangle body_area = 5;
+}
+
+message HolderNumbers {
+  repeated HolderNumber holders = 1;
+  repeated uint32 unused_numbers = 2; // numbers below the highest that no holder has
+}
+
+message HolderNumber {
+  optional uint32 number = 1;
+  optional UuidWords uuid = 2;
+}
+
+message UuidUsersList {
+  repeated UuidUsers uuids = 1;
+}
+
+message UuidUsers {
+  optional Uuid uuid = 1;
+  optional NumberedCellSets users = 3; // by number of the holder
+}
+
+message NumberedCellSets {
+  repeated NumberedCellSet items = 1;
+}
+
+message NumberedCellSet {
+  optional uint32 holder_number = 1;
+  optional CellSet cells = 2;
+}
+
+message CellSet {
+  repeated CellSetColumn columns = 1;
+}
+
+message CellSetColumn {
+  optional uint32 column = 1;
+  optional IndexSet rows = 2;
+}
+
+message UuidPairUsersList {
+  repeated UuidPairUsers uuids = 1;
+}
+
+message UuidPairUsers {
+  optional Uuid uuid = 1;
+  repeated UuidUsers parts = 2;
+}
+
+// Record type 4003.
+message DocumentReferences {
+  optional ObjectLink references = 1; // -> TrackedReferences; only one seen
+}
+
+// Record type 4004.
+message TrackedReferences {
+  optional UuidWords holder_uuid = 1;
+  repeated TrackedReference references = 3;
+}
+
+message TrackedReference {
+  optional TokenList formula = 1;
+  optional uint32 number = 2; // column of the FormulaCell in the holder that stands for this reference
+}
+
+message TokenList {
+  repeated FormulaToken tokens = 1;
+}
+
+message FormulaToken {
+  optional uint32 kind = 1; // tokens stand in the order of calculation: values first, then what is done with them. Numbers and names: tokens.json
+  // 1 +, 2 -, 3 *, 4 /, 5 ^, 6 &, 7 >, 8 >=, 9 <, 10 <=, 11 =, 12 <>: take the two values before them
+  // 13 minus sign, 14 plus sign, 15 percent: take one value
+  // 16 function, 17 number, 18 yes or no, 19 text, 20 date, 21 duration
+  // 22 argument left empty, 23 the same in templates (DURATION(,1,,,,)), 24 array of the values before it, 25 parentheses around the value before
+  // 29 ":" between the two references before it (B:C), also between results of functions (INDEX(..):INDEX(..)), 30 reference to a cell that is gone (#REF!; its column and row say 65534 and 4294967294), 31 function that the app does not know, takes the values before it like 16, 32 white space after the value before, 33 white space before it
+  // 34 and 35 begin and end of an argument that only one branch calculates (IF, IFS, CHOOSE)
+  // 36 cell, whole column (no row) or whole row (no column), 67 range, 46 cell given by uuids in a rule or chart, 68 the same in a pivot table
+  // 52 LET gives a name to the value before, 53 use of a name, 54 end of LET, 55 LAMBDA, 56 and 57 begin and end of its formula
+  // 63 the cell that a highlight rule looks at, 66 value of a group, 70 "#", the whole result that starts in the cell before
+  optional uint32 function = 2; // see functions.json; also 339 "@" before a reference and 337 in cells that show a further value of a result with many values
+  optional uint32 argument_count = 3;
+  optional double number = 4;
+  optional bool yes_no = 5;
+  optional string text = 6;
+  optional double date = 7;
+  optional double duration = 8;
+  optional uint64 field_9 = 9; // only with duration: 3 for one day, 6 for two hours
+  optional uint64 field_10 = 10; // always 1 in tokens of the kind 23
+  optional uint32 array_columns = 11;
+  optional uint32 array_rows = 12;
+  optional uint64 field_13 = 13; // always 1 in parentheses
+  optional string unknown_function = 17; // the name as it was typed
+  optional uint32 unknown_function_argument_count = 18;
+  optional uint64 field_19 = 19; // only with date: 0
+  optional uint64 field_20 = 20; // only with date: 0
+  optional Empty field_21 = 21; // only with date
+  optional uint64 field_22 = 22; // only with duration
+  optional uint64 field_23 = 23; // only with duration: 4 for one day, 16 for two hours
+  optional uint64 field_24 = 24; // only with duration: 16
+  optional string white_space = 25;
+  optional FormulaColumn column = 26;
+  optional FormulaRow row = 27;
+  optional FormulaTable table = 28;
+  optional uint64 field_29 = 29; // always 1 with duration
+  optional AbsoluteFlags absolute = 33; // of a range
+  optional string name = 34; // given by LET
+  optional bool continues_let = 36; // 1 for the second and later names of one LET
+  optional uint32 name_number = 37; // names of LET and LAMBDA in the order of the formula, from 1; 0 the value that a rule of a group looks at
+  optional AreaByUuid area_by_uuid = 38;
+  optional GroupValue group_value = 39;
+  optional FormulaRange range = 40;
+  optional AbsoluteFlags absolute_first = 41; // the flags of the first corner only, those of the last are 0
+  optional uint64 decimal_low = 42;
+  optional uint64 decimal_high = 43;
+  optional FormulaNames names = 45;
+  optional uint64 field_46 = 46; // some parentheses in templates: 0
+  optional uint64 field_47 = 47; // some parentheses in templates: 69
+}
+
+message FormulaColumn {
+  optional sint32 column = 1;
+  optional bool absolute = 2;
+}
+
+message FormulaRow {
+  optional sint32 row = 1;
+  optional bool absolute = 2;
+}
+
+message FormulaTable {
+  optional UuidWords uuid = 1;
+}
+
+message AbsoluteFlags {
+  optional bool first_row = 1;
+  optional bool first_column = 2;
+  optional bool last_row = 3;
+  optional bool last_column = 4;
+}
+
+message AreaByUuid {
+  optional AreaLines area = 1;
+  optional AbsoluteFlags absolute = 2;
+}
+
+message AreaLines {
+  optional LineByUuid column = 1;
+  optional LineByUuid row = 2;
+  optional bool in_pivot = 3; // 1 in pivot tables, 0 in rules and charts
+  optional uint64 field_4 = 4; // 4 in pivot tables, 0 in rules and charts
+  optional uint64 field_5 = 5; // always 1
+}
+
+message LineByUuid {
+  optional Uuid uuid = 1;
+}
+
+message GroupValue {
+  optional GroupValueAddress address = 1;
+}
+
+message GroupValueAddress {
+  optional Uuid grouping_uuid = 1;
+  optional Uuid column_uuid = 2;
+  optional uint32 summary = 3; // 1 count all, 2 sum, 4 minimum, 5 maximum, 11 what the table shows for the group, 13 count, 14 unique, 18 average, 19 median, 20 mode, 21 product, 22 range, 26 STDEV, 28 STDEVP, 30 VAR, 32 VARP
+  optional uint32 level = 4; // 0 all rows, 2 groups of the first level, 4 of the second, 6 of the third
+  optional AbsoluteFlags absolute = 7;
+  optional Uuid group_uuid = 10;
+  optional uint64 field_13 = 13; // always 65535
+}
+
+message FormulaRange {
+  optional OffsetRange column_offsets = 1; // relative to the cell of the formula
+  optional OffsetRange row_offsets = 2; // relative
+  optional IndexRange columns = 3; // absolute
+  optional IndexRange rows = 4; // absolute; 2147483647: whole columns
+  optional uint64 field_5 = 5; // always 1
+}
+
+message OffsetRange {
+  optional int32 first = 1;
+  optional int32 last = 2;
+}
+
+message FormulaNames {
+  repeated string names = 1;
+  optional uint64 field_2 = 2; // always 1
+}
+
+// Record type 4007.
+message WebValues {
+  optional WebValueList values = 1;
+}
+
+message WebValueList {
+  repeated WebValue items = 1;
+}
+
+message WebValue {
+  optional WebValueKey key = 1;
+  optional CellValue value = 2;
+}
+
+message WebValueKey {
+  optional uint32 function = 1; // 298 STOCK, 299 STOCKH, 300 CURRENCY
+  optional string symbol = 2;
+  optional uint32 attribute = 3; // STOCK: 7 change, 18 name, 22 change in percent, 24 price, 26 symbol; STOCKH: 23 closing price, 25 volume; CURRENCY: 24 price
+  optional double date = 4; // seconds, for STOCKH
+}
+
+// Record type 4008.
+message FormulaHolder {
+  optional Uuid uuid = 1;
+  optional uint32 number = 2;
+  optional uint32 kind = 3; // the uuid is main_uuid plus this number (plus 0 for 1, 2 and 7)
+  // 1 cells of a table, 2 chart, 3 highlight rules, 4 hidden rows and filters, 5 merged cells, 6 references of the table (TrackedReferences), 7 header names of the document,
+  // 8 groups of a table, 9 cells with groups shown, 35 room for results with many values, 200 changes in the document (names, formulas),
+  // 17, 100 and from 205 pivot table: 17 its settings, 100 its source, from 205 its groups. 10, 11, 12: every table has them
+  optional FormulaCells formulas = 4; // only in some documents; the FormulaCellBlocks have the same cells
+  optional AreaUses areas = 5; // the same areas as in area_records, only in documents that have formulas here
+  optional SpecialCells special_cells = 6;
+  optional WholeLines whole_columns = 7;
+  optional WholeLines whole_rows = 8;
+  optional NameLookups name_lookups = 9;
+  optional FormulaErrors errors = 10;
+  optional ObjectLink object = 11; // -> ChartObject, TableObject
+  optional Uuid main_uuid = 12; // the holder with kind 1 or 2 of the same table
+  optional ObjectLinkList cell_records = 13; // -> FormulaCellBlock
+  optional UuidUses uuid_uses = 14;
+  optional ObjectLinkList area_records = 15; // -> FormulaAreas
+  optional SpilledResults spilled_results = 16; // results that fill more than one cell
+}
+
+message FormulaCells {
+  repeated FormulaCell cells = 1;
+}
+
+message FormulaCell {
+  optional uint32 column = 1;
+  optional uint32 row = 2;
+  optional bool is_circular = 4;
+  optional bool inputs_found_by_calculating = 5; // XLOOKUP, INDEX, INDIRECT, ...: the inputs depend on the result
+  optional FormulaInputs inputs = 6;
+}
+
+message FormulaInputs {
+  repeated uint32 rows = 1; // cells of the same holder that the formula uses; one entry of rows with one of columns
+  repeated uint32 columns = 2;
+  repeated uint32 other_rows = 3; // cells of other holders, with the number of the holder
+  repeated uint32 other_columns = 4;
+  repeated uint32 other_holder_numbers = 5;
+}
+
+message AreaUses {
+  repeated AreaUse areas = 2;
+}
+
+message AreaUse {
+  optional uint32 row = 1; // the cell with the formula
+  optional uint32 column = 2;
+  optional AreaOfHolder area = 4;
+}
+
+message AreaOfHolder {
+  optional uint32 holder_number = 1;
+  optional CellRectangle cells = 2;
+}
+
+message SpecialCells {
+  optional CellSet uses_time = 1; // TODAY, NOW
+  optional CellSet uses_chance = 2; // RAND, RANDBETWEEN, RANDARRAY
+  optional CellSet uses_language = 3; // MONTHNAME, DAYNAME
+  optional CellSet uses_address_as_text = 4; // INDIRECT
+  optional CellSet uses_web = 5; // STOCK, STOCKH, CURRENCYCONVERT
+  optional NumberedCellSets uses_layout = 7; // ROW, OFFSET, INDEX, FORMULATEXT, REFERENCE.NAME, by number of the holder that is looked at
+}
+
+message WholeLines {
+  repeated WholeLineCell cells = 1;
+  optional CellRectangle table_area = 2; // the whole table; none if the holder is not a table
+  optional CellRectangle body_area = 3; // without header and footer lines
+}
+
+message WholeLineCell {
+  optional CellPosition cell = 1;
+  repeated WholeLineUse uses = 2;
+}
+
+message WholeLineUse {
+  optional uint32 holder_number = 1; // the table that is used
+  optional bool includes_headers = 2; // 0 =SUM(B), 1 =VLOOKUP("h",A:B,2,FALSE)
+  repeated IndexRange lines = 3; // numbers of the whole columns or rows
+}
+
+message NameLookups {
+  optional NumberedCellSets cells = 1; // formulas whose text (INDIRECT("nothing")) was looked up among the header names
+}
+
+message FormulaErrors {
+  repeated FormulaErrorState states = 1;
+  repeated FormulaError errors = 2;
+}
+
+message FormulaErrorState {
+  optional CellPosition cell = 1;
+  optional uint32 kind = 2; // 1 error of the formula itself, 2 error of a cell that it uses (source), 3 the formula refers to itself
+  optional FormulaErrorSource source = 3;
+}
+
+message FormulaErrorSource {
+  optional CellPosition cell = 1;
+  optional uint32 holder_number = 2; // 63948: no source known
+}
+
+message FormulaError {
+  optional CellPosition cell = 1;
+  optional FormulaErrorDetails details = 2;
+  optional FormulaErrorSource source = 3;
+  optional FormulaErrorDetails warning = 4; // beside a result or an error
+}
+
+message FormulaErrorDetails {
+  optional uint32 kind = 1; // errors: 4 cells that are gone, 5 division by zero, 7 refers to itself, 8 value of the wrong type, 11 argument not allowed, 13 error in a cell that is used,
+  // 14, 24, 40, 54 argument out of bounds, 26 not found, 69 not enough values, 71 and 72 wrong unit, 73 two currencies, 78 empty result, 93 character not allowed,
+  // 138 other cells are in the way of the result, 140 result does not fit into the table
+  // warnings: 104 number with a fraction where a whole one is wanted (ISEVEN(3.5)), 107 yes or no used as a number (TRUE+1)
+  repeated FormulaErrorValue values = 2;
+}
+
+message FormulaErrorValue {
+  optional string name = 1;
+  optional string text = 2;
+  optional double number = 3;
+}
+
+message UuidUses {
+  repeated UuidCells uuids = 1; // cells whose formula names a holder or a line by its uuid
+  repeated UuidUuidCells pairs = 2; // a uuid within another: a group of a grouping, a row of a table
+}
+
+message UuidCells {
+  optional Uuid uuid = 1;
+  optional CellSet cells = 2;
+}
+
+message UuidUuidCells {
+  optional Uuid uuid = 1;
+  repeated UuidCells items = 2;
+}
+
+message SpilledResults {
+  repeated CellArea areas = 1; // cell with the formula and size of the result
+}
+
+message CellArea {
+  optional CellPosition first_cell = 1;
+  optional CellCount size = 2;
+}
+
+message CellCount {
+  optional uint32 columns = 1; // missing: 1
+  optional uint32 rows = 2; // missing: 1
+}
+
+// Record type 4009.
+message FormulaCellBlock {
+  optional uint32 holder_number = 1;
+  optional uint32 first_column = 2;
+  optional uint32 first_row = 3;
+  repeated FormulaCell cells = 4;
+}
+
+// Record type 4010.
+message FormulaAreas {
+  optional uint32 holder_number = 1; // the table in which the areas lie
+  repeated FormulaArea areas = 2;
+}
+
+message FormulaArea {
+  optional CellPosition cell = 1; // the cell with the formula, of the holder that links to this record
+  optional CellArea area = 2;
+}
+
+// Record type 4011.
+message Record4011 {
+}
+
+message Formula {
+  optional TokenList tokens = 1;
+  optional FormulaFlags flags = 6; // only in formulas with a ":" between columns (B:C) and in pivot tables
+}
+
+message FormulaFlags {
+  optional uint64 field_1 = 1; // always 0
+  optional uint64 field_2 = 2; // always 0
+  optional uint64 field_3 = 3; // always 0
+  optional uint64 field_4 = 4; // always 0
+  optional bool in_pivot = 5;
+}
+
+message Rule {
+  optional Formula formula = 1;
+  optional uint32 kind = 2; // the same numbers as RuleTest.kind
+  optional uint32 unit = 3; // the same numbers as RuleTest.unit
+  optional uint64 field_4 = 4; // always 0
+  optional int32 value_token = 5; // place of the value in the tokens of the formula, from 0; -1 none
+  optional int32 field_6 = 6; // always -1
+  optional uint32 cell_token = 7; // place of the tested cell in the tokens
+}
+
+message RuleTest {
+  optional uint32 kind = 1; // 1 begins with, 2 ends with, 3 contains, 4 lacks a text, 5 equal, 6 not equal, 7 greater, 8 at least, 9 less, 10 at most,
+  // 11 above average, 12 below average, 13 between, 15 duplicate, 16 unique, 17 today, 18 yesterday, 19 tomorrow, 20 on a date, 21 before, 22 after,
+  // 24 in the next, 25 in the last, 26 exactly .. ago or from now, 27 sooner than .., 28 later than .., 29 in a range of time, 30 top, 31 bottom, 32 not between,
+  // 34 blank, 35 not blank, 36 equal text, 37 not equal text, 40 longer than a duration, 55 checked, 56 not checked, 57 positive, 58 negative, 59 is true,
+  // 61 does not begin with, 62 does not end with
+  optional uint32 unit = 2; // 0 none, 2 days, 3 weeks, 4 months, 9 percent, 10 items
+  optional uint32 direction = 3; // 6 ago, 7 from now, 0 none
+  optional RuleOperand tested_cell = 4;
+  optional RuleOperand first_value = 5;
+  optional RuleOperand second_value = 6;
+  optional Formula formula = 7;
+  optional bool is_highlight = 8; // 1 in highlight rules, 0 in filters
+}
+
+message RuleOperand {
+  optional uint32 kind = 1; // 0 none, 1 number, 2 date, 3 text, 4 cell, 5 duration, 9 cell given by uuids
+  optional RuleConstant constant = 2;
+  optional RuleCell cell = 4;
+  optional AreaByUuid area_by_uuid = 6;
+  optional RuleOperandField7 field_7 = 7; // only with a duration
+  optional bool row_absolute = 8; // as in cell; 0 for the kind 9
+  optional bool column_absolute = 9;
+}
+
+message RuleConstant {
+  optional double number = 1;
+  optional uint64 decimal_low = 2;
+  optional uint64 decimal_high = 3;
+  optional string text = 4;
+  optional double date = 5;
+  optional double duration = 6;
+  optional uint64 field_7 = 7; // only with a duration: 16
+}
+
+message RuleCell {
+  optional int32 row = 1; // counted from the tested cell; if absolute, from the start of the table; missing for a whole column
+  optional int32 column = 2;
+  optional Uuid table_uuid = 3;
+  optional bool row_absolute = 4; // always equal to column_absolute, so which of the two is which is taken from the order of row and column
+  optional bool column_absolute = 5;
+  optional bool whole_column = 6;
+  optional uint64 field_7 = 7; // always 0
+}
+
+message RuleOperandField7 {
+  optional uint64 field_2 = 2; // seen: 0
+  optional uint64 field_3 = 3; // seen: 0
+}

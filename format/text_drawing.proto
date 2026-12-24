@@ -1,0 +1,623 @@
+syntax = "proto2";
+package numbers;
+import "shared.proto";
+
+// Record type 219.
+message Record219 {
+}
+
+// Record type 623.
+message GalleryPicture {
+  optional Size field_1 = 1; // seen: 0, 0
+  optional float scale = 2; // the picture is drawn this many times larger: 10, 8.88889 fill the width of the frame
+  optional FileLink image = 3;
+  optional ObjectLink caption = 8; // -> Text
+  optional string description = 9;
+}
+
+// Record type 633.
+message Caption {
+  optional Shape shape = 1;
+  optional ObjectLink placement = 2; // -> CaptionPlacement
+  optional uint32 kind = 3; // 1 caption, 2 title
+}
+
+// Record type 2011.
+message Shape {
+  optional PlainShape shape = 1;
+  optional ObjectLink text = 2; // -> Text
+  optional ObjectLink text_copy = 4; // always the same link as text
+  optional bool is_text_box = 6; // 1 for a text box
+}
+
+message PlainShape {
+  optional PlacedObject placement = 1;
+  optional ObjectLink style = 2; // -> ShapeStyle
+  optional ShapePath path = 3;
+  optional float field_6 = 6; // seen: 0
+}
+
+message PlacedObject {
+  optional Frame frame = 1;
+  optional ObjectLink parent = 2; // -> Sheet, Image, Group, Shape, TableObject, ChartObject
+  optional PlacedObjectField3 field_3 = 3; // the same in every object; see the message
+  optional string link = 4;
+  optional bool locked = 5;
+  optional ObjectLink comment = 6; // -> Comment
+  optional bool keep_proportions = 7;
+  optional string description = 8;
+  optional ObjectLink title = 10; // -> NoCaption, Caption
+  optional ObjectLink caption = 11; // -> NoCaption, Caption
+  optional bool title_hidden = 12;
+  optional bool caption_hidden = 13;
+}
+
+message PlacedObjectField3 {
+  optional uint64 field_1 = 1; // seen: 4
+  optional uint64 field_2 = 2; // seen: 2
+  optional uint64 field_3 = 3; // seen: 1
+  optional float field_4 = 4; // seen: 12; 0 in two masks
+  optional float field_5 = 5; // seen: 0.5
+  optional uint64 field_6 = 6; // seen: 0
+}
+
+message ShapePath {
+  optional bool flipped_horizontally = 1;
+  optional bool flipped_vertically = 2; // seen: 0 only
+  optional PointShape point_shape = 3;
+  optional NumberShape number_shape = 4;
+  optional PathShape path_shape = 5;
+  optional CalloutShape callout = 6;
+  optional ConnectorPath connector = 7;
+  optional FreeformShape freeform = 8;
+  optional string name = 9;
+}
+
+message PointShape {
+  optional uint32 kind = 1; // 0 arrow to the left, 1 arrow to the right, 10 double arrow, 100 star, 200 plus
+  optional Point value = 2; // star: number of points, size of the inner ring (0.38); arrows: length of the head, inset of the shaft (0.25); plus: 19.8, 19.8 at 60 x 60
+  optional Size size = 3;
+}
+
+message NumberShape {
+  optional uint32 kind = 1; // 0 rounded rectangle, 1 polygon, 2 chevron
+  optional float value = 2; // rounded rectangle: radius of the corners; polygon: number of sides; chevron: depth of the point (0.5)
+  optional Size size = 3;
+  optional bool smooth_corners = 4; // 1 for rounded rectangles, whose corners begin 1.53 radii before the corner; 0 for chevron and polygon
+}
+
+message PathShape {
+  optional Size size = 2;
+  optional Path path = 3;
+}
+
+message CalloutShape {
+  optional Size size = 1;
+  optional Point tail_tip = 2;
+  optional float tail_size = 3; // seen: 20; half of the width of the tail where it leaves the shape, less near a corner
+  optional float corner_radius = 4; // seen: 0, 20, 10, 45
+  optional uint64 field_5 = 5; // seen: 0
+}
+
+message ConnectorPath {
+  optional PathShape path = 1;
+  optional bool has_corners = 2; // 1 for a line with corners, 0 straight or curved
+  optional float field_3 = 3; // seen: 0
+  optional float field_4 = 4; // seen: 0
+}
+
+message FreeformShape {
+  optional FreeformPath path = 1; // only one seen
+  optional Size size = 2;
+}
+
+message FreeformPath {
+  repeated FreeformNode nodes = 1;
+  optional bool closed = 2; // 0 for lines with 2 nodes, 1 for shapes with 4
+}
+
+message FreeformNode {
+  optional Point field_1 = 1; // almost always equal to the other two points
+  optional Point field_2 = 2; // almost always equal to the other two points
+  optional Point field_3 = 3; // almost always equal to the other two points
+  optional uint64 field_4 = 4; // seen: 1
+}
+
+// Record type 634.
+message CaptionPlacement {
+  optional uint32 point_of_caption = 1; // 1 middle of the top edge, 7 middle of the bottom edge
+  optional uint32 point_of_object = 2; // the point it is attached to: 7 for a caption, 1 for a title
+}
+
+// Record type 2001.
+message Text {
+  optional uint32 kind = 1; // 1 header or footer of a sheet, 5 text in a cell; missing: text of a shape, title or caption
+  optional ObjectLink style_register = 2; // -> StyleRegister
+  optional string text = 3;
+  optional uint64 field_4 = 4; // seen: 0, only in one text of a cell
+  optional TextObjectRuns paragraph_styles = 5;
+  optional TextNumberRuns list_levels = 6; // number: level of the list, 0 is the first
+  optional TextObjectRuns list_styles = 7;
+  optional TextObjectRuns character_styles = 8;
+  optional TextObjectRuns page_numbers = 9; // -> PageNumber
+  optional uint64 field_10 = 10; // seen: 1
+  optional TextObjectRuns fields = 11; // -> PlaceholderText, DateField, TextLink; a run without an object ends the field
+  optional TextNumberRuns list_start_numbers = 14; // number: first number of the list that begins here; 0: goes on
+  optional TextStringRuns languages = 19;
+  optional TextStringRuns field_20 = 20; // identifiers at single characters or words in three templates
+  optional TextObjectRuns comments = 23; // -> TextComment; a run without an object ends the commented words
+  optional TextNumberRuns field_24 = 24; // number and field_3: 0, 0 or 65535, 65535
+  optional TextObjectRuns drop_cap_styles = 28; // -> DropCapStyle; a run without an object: paragraphs that begin with a letter of the usual size; missing in headers, footers and cells
+}
+
+message TextObjectRuns {
+  repeated TextObjectRun runs = 1;
+}
+
+message TextObjectRun {
+  optional uint32 start = 1;
+  optional ObjectLink object = 2; // -> ParagraphStyle, ListStyle, PageNumber, PlaceholderText, CharacterStyle, DateField, TextComment, DropCapStyle, ...
+}
+
+message TextNumberRuns {
+  repeated TextNumberRun runs = 1;
+}
+
+message TextNumberRun {
+  optional uint32 start = 1;
+  optional uint32 number = 2; // what it means depends on the field: see Text
+  optional uint64 field_3 = 3; // seen: 0, 65535, 1
+}
+
+message TextStringRuns {
+  repeated TextStringRun runs = 1;
+}
+
+message TextStringRun {
+  optional uint32 start = 1;
+  optional string text = 2;
+}
+
+// Record type 2021.
+message CharacterStyle {
+  optional StyleInfo info = 1;
+  optional uint32 changed_count = 10;
+  optional TextFormat text = 11;
+}
+
+message TextFormat {
+  optional bool bold = 1;
+  optional bool italic = 2;
+  optional float font_size = 3;
+  optional string font_name = 5;
+  optional Color color = 7;
+  optional bool language_is_none = 8; // 1; missing where language is filled
+  optional string language = 9;
+  optional uint32 script = 10; // 0 normal, 1 superscript
+  optional uint32 underline = 11; // 0 none, 1 single, 2 double
+  optional uint32 strikethrough = 12; // 0 none, 1 single, 3 triple
+  optional uint32 capitalization = 13; // 0 none, 1 all capitals, 2 small capitals; seen: 3
+  optional float baseline_shift = 14;
+  optional float field_15 = 15; // seen: 0
+  optional uint32 ligatures = 16; // 1 usual, 2 all
+  optional bool shadow_is_none = 20; // 1; missing where shadow is filled
+  optional Shadow shadow = 21;
+  optional uint64 field_22 = 22; // seen: 1
+  optional float field_24 = 24; // seen: 1
+  optional bool background_is_none = 25; // 1; missing where background is filled
+  optional Color background = 26;
+  optional float character_spacing = 27;
+  optional uint64 field_28 = 28; // 1; missing where field_29 is filled
+  optional Color field_29 = 29; // always the same as color
+  optional float field_30 = 30; // seen: 1
+  optional uint64 field_31 = 31; // seen: 0
+  optional uint64 field_32 = 32; // seen: 0
+  optional bool font_feature_is_none = 33; // 1; 0 where font_feature is filled
+  optional FontFeature font_feature = 34; // only one seen
+  optional int32 field_35 = 35; // seen: -1, 0
+  optional uint64 field_36 = 36; // seen: 1
+  optional uint64 field_38 = 38; // seen: 1
+  optional uint64 field_40 = 40; // seen: 0
+  optional uint64 field_41 = 41; // seen: 0, 1
+  optional bool outline_is_none = 43; // 1; missing where outline is filled
+  optional Stroke outline = 44;
+  optional Fill color_fill = 46; // always the same colour as color
+  optional uint64 field_47 = 47; // seen: 0
+}
+
+message FontFeature {
+  optional uint32 kind = 1; // seen: 35, 21
+  optional uint32 setting = 2; // seen: 2, 1
+}
+
+// Record type 2022.
+message ParagraphStyle {
+  optional StyleInfo info = 1;
+  optional uint32 changed_count = 10;
+  optional TextFormat text = 11;
+  optional ParagraphFormat paragraph = 12;
+}
+
+message ParagraphFormat {
+  optional uint32 alignment = 1; // 1 right; 2 in the titles of objects and charts, 4 in the text of cells; seen: 0, 3
+  optional string decimal_character = 3; // '.' or ',', for tabs that align at it
+  optional float default_tab_distance = 4; // seen: 36, 0, 65, 46, 32.7111, ...
+  optional bool background_is_none = 5; // 1; missing where background is filled
+  optional Color background = 6;
+  optional float first_line_indent = 7;
+  optional bool hyphenate = 8; // 0 or 1
+  optional uint64 field_9 = 9; // seen: 0, 1
+  optional bool keep_with_next = 10; // 1 mostly in titles, subtitles and headings
+  optional float left_indent = 11;
+  optional LineSpacing line_spacing = 13;
+  optional uint64 field_14 = 14; // seen: 0
+  optional uint64 field_15 = 15; // seen: 0; 1 only together with field_45, in one style with a border
+  optional Point field_17 = 17; // seen: 0, 0 to -5, -5
+  optional float field_18 = 18; // seen: 1
+  optional float right_indent = 19;
+  optional float space_after = 20;
+  optional float space_before = 21;
+  optional Tabs tabs = 25;
+  optional uint64 field_26 = 26; // seen: 1
+  optional uint64 field_27 = 27; // seen: 4294967295, 0
+  optional uint64 field_28 = 28; // seen: 0, 1, 2
+  optional bool border_is_none = 31; // 1; missing where border is filled
+  optional Stroke border = 32;
+  optional bool list_style_is_none = 39; // 1; missing where list_style is filled
+  optional ObjectLink list_style = 40; // -> ListStyle
+  optional uint64 field_41 = 41; // seen: 1
+  optional uint64 field_43 = 43; // seen: 1, 0
+  optional uint64 field_44 = 44; // seen: 0
+  optional uint64 field_45 = 45; // seen: 0; 1 only together with field_15, in one style with a border
+  optional uint64 field_46 = 46; // seen: 0
+}
+
+message LineSpacing {
+  optional uint32 kind = 1; // missing: amount is a multiple of the line, 2: height in points
+  optional float amount = 2;
+}
+
+message Tabs {
+  repeated Tab tabs = 1;
+}
+
+message Tab {
+  optional float position = 1;
+  optional uint32 alignment = 2; // missing: left, 3 decimal; seen: 2
+  optional string leader = 3;
+}
+
+// Record type 2023.
+message ListStyle {
+  optional StyleInfo info = 1;
+  optional uint32 changed_count = 10;
+  repeated uint32 mark_kinds = 11; // per level: 0 none, 1 image, 2 text, 3 number or letter
+  repeated float text_indents = 12; // per level, from the mark to the text, in sizes of the font (1.63636 = 18 / 11)
+  repeated float mark_indents = 13; // per level, in points
+  repeated ListMarkSize mark_sizes = 14; // per level
+  repeated uint32 number_styles = 15; // per level: 0 in 'Numbered', 3 in 'Harvard', 9 in 'Lettered'
+  repeated string marks = 16;
+  repeated ListImage images = 17;
+  optional bool color_is_none = 20; // 1; missing where color is filled
+  optional Color color = 21;
+  optional uint64 field_22 = 22; // seen: 1; only where the mark is a text or a number
+  repeated uint64 field_25 = 25; // per level, only for numbers; seen: 0
+}
+
+message ListMarkSize {
+  optional float scale = 1; // 1 is the usual size
+  optional float baseline_shift = 2; // seen: 0, 1, 3, -1, 2
+  optional uint64 field_3 = 3; // seen: 1
+}
+
+message ListImage {
+  optional FileLink file = 3;
+}
+
+// Record type 2025.
+message ShapeStyle {
+  optional BaseShapeStyle base = 1;
+  optional uint32 changed_count = 10;
+  optional ShapeTextLayout text_layout = 11;
+}
+
+message BaseShapeStyle {
+  optional StyleInfo info = 1;
+  optional uint32 changed_count = 10;
+  optional ShapeFormat format = 11;
+}
+
+message ShapeFormat {
+  optional Fill fill = 1;
+  optional Stroke stroke = 2;
+  optional float opacity = 3;
+  optional Shadow shadow = 4;
+  optional Reflection reflection = 5;
+  optional LineMark end_mark = 6;
+  optional LineMark start_mark = 7;
+}
+
+message Reflection {
+  optional float opacity = 1;
+}
+
+message LineMark {
+  optional Path path = 1;
+  optional uint64 field_2 = 2; // seen: 0
+  optional Point field_3 = 3; // 2.5, 0.5 for a circle 5 wide; 3, 0.5 for an arrow 6 wide
+  optional uint64 field_4 = 4; // seen: 1
+  optional string name = 5; // 'none', 'filled arrow', 'filled circle'
+}
+
+message ShapeTextLayout {
+  optional bool shrink_to_fit = 1;
+  optional uint32 vertical_alignment = 2; // 0 top, 1 middle, 2 bottom
+  optional ShapeColumns columns = 4;
+  optional Padding padding = 6;
+  optional uint64 field_7 = 7; // seen: 0
+  optional ObjectLink paragraph_style = 10; // -> ParagraphStyle
+  optional uint64 field_11 = 11; // seen: 0
+}
+
+message ShapeColumns {
+  optional EvenColumns even = 1; // only one seen
+}
+
+message EvenColumns {
+  optional uint32 count = 1;
+  optional float gap = 2; // as a part of the width: 0.04
+}
+
+// Record type 2013.
+message TextComment {
+  optional ObjectLink comment = 1; // -> Comment
+  optional string uuid = 2;
+}
+
+// Record type 2031.
+message PlaceholderText {
+  optional TextFieldInfo info = 1;
+  optional uint64 field_2 = 2; // seen: 1
+}
+
+message TextFieldInfo {
+  optional string uuid = 1;
+  optional uint64 field_2 = 2; // seen: 0; only in PageNumber
+}
+
+// Record type 2032.
+message TextLink {
+  optional TextFieldInfo info = 1;
+  optional string url = 2;
+}
+
+// Record type 2034.
+message DateField {
+  optional TextFieldInfo info = 1;
+  optional string pattern = 2;
+  optional string locale = 3;
+  optional uint32 date_length = 4; // 1 'M/d/yy', 3 'MMMM d, y', 4 'EEEE, MMMM d, y'
+  optional uint64 field_5 = 5; // seen: 0
+  optional uint64 field_6 = 6; // seen: 2
+  optional uint64 field_7 = 7; // seen: 1
+  optional Date date = 8;
+  optional uint64 field_10 = 10; // seen: 1, 0
+}
+
+// Record type 2043.
+message PageNumber {
+  optional TextFieldInfo info = 1;
+  optional uint64 field_2 = 2; // seen: 0
+  optional string number_format = 4; // 'decimal'
+}
+
+// Record type 3005.
+message Image {
+  optional PlacedObject placement = 1;
+  optional ObjectLink style = 3; // -> ImageStyle
+  optional Size size = 4;
+  optional ObjectLink mask = 5; // -> ImageMask
+  optional bool is_placeholder = 7; // 1 for the photos of a template that a user replaces; 0 for decoration and added pictures
+  optional Size original_size = 9;
+  optional Path cutout = 10; // the path given as cutout, in units of original_size
+  optional FileLink file = 11;
+  optional FileLink small_file = 12; // a smaller copy, named ...-small; id 0: none
+  optional FileLink svg_file = 13; // the svg original of a picture whose file is a pdf
+  optional ImageAdjustments adjustments = 14;
+  optional uint64 field_18 = 18; // seen: 0, 1; equals a flag of the file in Package
+  optional Path visible_outline = 19; // around the part that is not transparent, in units of original_size
+  optional FileLink field_23 = 23; // the same file as svg_file
+  optional EquationText equation_text = 101;
+  optional float equation_baseline = 102; // height of the baseline above the bottom edge
+  optional string equation = 103;
+  optional Gallery gallery = 200;
+  optional WebVideo web_video = 300;
+}
+
+message ImageAdjustments {
+  optional float exposure = 1;
+  optional float saturation = 2;
+  optional float contrast = 3;
+  optional float highlights = 4;
+  optional float shadows = 5;
+  optional float sharpness = 6;
+  optional float denoise = 7;
+  optional float temperature = 8;
+  optional float tint = 9;
+  optional float bottom_level = 10;
+  optional float top_level = 11;
+  optional float gamma = 12;
+  optional bool enhance = 13;
+  optional uint64 field_14 = 14; // seen: 0
+}
+
+message EquationText {
+  optional float font_size = 3; // seen: 12
+  optional string font_name = 5;
+}
+
+message Gallery {
+  repeated ObjectLink pictures = 1; // -> GalleryPicture
+  optional uint64 field_2 = 2; // seen: 1
+  optional ObjectLink caption = 3; // -> Text; empty where every picture has its own caption
+}
+
+message WebVideo {
+  optional string url = 1;
+  optional FileLink poster = 2;
+}
+
+// Record type 3006.
+message ImageMask {
+  optional PlacedObject placement = 1;
+  optional ShapePath path = 2;
+}
+
+// Record type 3007.
+message Movie {
+  optional PlacedObject placement = 1;
+  optional float trim_start = 3; // seen: 1, 0
+  optional float trim_end = 4; // seen: 3, 1
+  optional float field_5 = 5; // seen: 1, 0; the same as trim_start in both
+  optional float volume = 7; // 0 to 1
+  optional bool is_sound = 9; // 1 for a sound, 0 for a film
+  optional uint64 field_13 = 13; // seen: 0
+  optional FileLink file = 14;
+  optional FileLink poster = 15;
+  optional uint64 field_18 = 18; // seen: 0
+  optional ObjectLink style = 19; // -> ImageStyle
+  optional Size size = 20;
+  optional Size original_size = 21;
+  optional uint64 field_23 = 23; // seen: 1, 0
+  optional uint32 loop = 24; // 0 none, 1 repeat, 2 back and forth
+  optional uint64 field_28 = 28; // seen: 1
+  optional Model3D model = 200;
+}
+
+message Model3D {
+  optional FileLink file = 1;
+  optional uint64 field_2 = 2; // seen: 0
+  optional Turn turn = 3;
+  optional Rectangle frame = 4;
+  optional uint64 field_6 = 6; // seen: 0
+  optional Path outline = 7;
+}
+
+message Turn {
+  optional float angle_1 = 1; // seen: 0
+  optional float angle_2 = 2; // seen: 0
+  optional float angle_3 = 3; // seen: 0
+}
+
+// Record type 3008.
+message Group {
+  optional PlacedObject placement = 1;
+  repeated ObjectLink children = 2; // -> Shape
+  optional Drawing drawing = 100; // only in a freehand drawing
+}
+
+message Drawing {
+  optional double opacity = 2; // seen: 1
+}
+
+// Record type 3009.
+message Connector {
+  optional PlainShape shape = 1;
+  optional ObjectLink first = 2; // -> Shape
+  optional ObjectLink second = 3; // -> Shape
+  optional Uuid field_4 = 4; // another value in every document
+  optional Uuid field_5 = 5; // another value in every document
+}
+
+// Record type 3016.
+message ImageStyle {
+  optional StyleInfo info = 1;
+  optional uint32 changed_count = 10;
+  optional ImageFormat format = 11;
+}
+
+message ImageFormat {
+  optional Stroke stroke = 1;
+  optional float opacity = 2;
+  optional Shadow shadow = 3;
+  optional Reflection reflection = 4;
+}
+
+// Record type 3045.
+message Record3045 {
+  optional ObjectLink field_1 = 1; // -> TableObject
+}
+
+// Record type 3047.
+message Guides {
+  repeated Guide guides = 1;
+}
+
+message Guide {
+  optional bool vertical = 1;
+  optional float position = 2;
+}
+
+// Record type 3056.
+message Comment {
+  optional string text = 1;
+  optional Date date = 2;
+  optional ObjectLink author = 3; // -> Author
+  repeated ObjectLink replies = 4; // -> Comment
+  optional Uuid uuid = 5;
+}
+
+// Record type 3061.
+message Record3061 {
+  optional ObjectLink field_2 = 2; // -> TableObject
+}
+
+// Record type 3091.
+message Record3091 {
+  optional Color field_1 = 1;
+  optional uint64 field_2 = 2; // seen: 0
+  optional float field_3 = 3; // seen: 1
+  optional float field_4 = 4; // seen: 7
+  optional float field_5 = 5; // seen: 0.5
+  optional float field_6 = 6; // seen: 2
+  optional float field_7 = 7; // seen: 1
+  optional float field_8 = 8; // seen: 9
+  optional float field_9 = 9; // seen: 1
+  optional float field_10 = 10; // seen: 16
+  optional uint64 field_11 = 11; // seen: 0
+  optional Color field_12 = 12;
+  optional Color field_13 = 13;
+  optional Color field_14 = 14;
+  optional Color field_15 = 15;
+}
+
+// Record type 3097.
+message NoCaption {
+}
+
+// Record type 10024.
+message DropCapStyle {
+  optional StyleInfo info = 1;
+  optional uint32 changed_count = 10;
+  optional TextFormat text = 11;
+  optional DropCapFormat drop_cap = 12;
+}
+
+message DropCapFormat {
+  optional DropCapLayout layout = 1;
+  optional Stroke shape_stroke = 3;
+  optional Fill shape_fill = 5;
+}
+
+message DropCapLayout {
+  optional uint64 field_1 = 1; // seen: 0 in the styles of templates, 1 in the added ones
+  optional uint32 line_count = 2; // height of the letter in lines
+  optional uint32 raised_line_count = 3; // so many of these lines stand above the paragraph
+  optional uint64 field_6 = 6; // seen: 0, 1
+  optional bool has_shape = 7; // 1 exactly where shape_stroke and shape_fill are filled
+  optional uint32 character_count = 10; // number of large letters
+  optional double field_11 = 11; // seen: 0, 0.5
+  optional double padding = 12;
+  optional double field_13 = 13; // seen: 0.15, 0.2, 0
+  optional double field_14 = 14; // seen: 0.75, 0.8, 1
+}

@@ -1,0 +1,645 @@
+syntax = "proto2";
+package numbers;
+import "calculation.proto";
+import "shared.proto";
+import "text_drawing.proto";
+
+// Record type 5020. The looks that a new chart starts with.
+message ChartPreset {
+  optional ObjectLink chart_style = 1; // -> ChartStyle
+  optional ObjectLink legend_style = 2; // -> LegendStyle
+  repeated ObjectLink value_axis_styles = 3; // -> AxisStyle
+  optional ObjectLink category_axis_style = 4; // -> AxisStyle
+  repeated ObjectLink series_styles = 5; // -> SeriesStyle
+  repeated ObjectLink paragraph_styles = 6; // -> ParagraphStyle
+  optional bytes uuid = 7;
+  optional ChartPresetMore more = 10000;
+}
+
+message ChartPresetMore {
+  optional ObjectLink reference_line_style = 1; // -> ReferenceLineStyle
+}
+
+// Record type 5021.
+message ChartObject {
+  optional PlacedObject placement = 1;
+  optional Chart chart = 10000;
+}
+
+message Chart {
+  // 1 column, 2 bar, 3 line, 4 area, 5 pie, 6 stacked column, 7 stacked bar, 8 stacked area,
+  // 9 scatter, 10 mixed, 11 two-axis, 12 column 3D, 13 bar 3D, 14 line 3D, 15 area 3D, 16 pie 3D,
+  // 17 stacked column 3D, 18 stacked bar 3D, 19 stacked area 3D, 20 interactive column,
+  // 21 interactive bar, 22 bubble, 23 interactive scatter, 25 donut, 26 donut 3D, 27 radar (24 not seen)
+  optional uint32 kind = 1;
+  optional uint64 field_2 = 2; // seen: 1, 2
+  optional Rectangle area = 3;
+  optional ObjectLink preset = 4; // -> ChartPreset
+  optional uint64 field_5 = 5; // seen: 1
+  optional ChartData data = 7;
+  optional ObjectLink formulas = 8; // -> ChartFormulas
+  optional ObjectLink style = 9; // -> ChartStyle
+  optional ObjectLink settings = 10; // -> ChartSettings
+  optional ObjectLink legend_style = 11; // -> LegendStyle
+  optional ObjectLink legend_settings = 12; // -> LegendSettings
+  repeated ObjectLink value_axis_styles = 13; // -> AxisStyle
+  repeated ObjectLink value_axis_settings = 14; // -> AxisSettings
+  optional ObjectLink category_axis_style = 15; // -> AxisStyle
+  optional ObjectLink category_axis_settings = 16; // -> AxisSettings
+  repeated ObjectLink series_theme_styles = 17; // -> SeriesStyle
+  optional NumberedLinks series_styles = 18;
+  optional NumberedLinks series_settings = 19;
+  repeated ObjectLink paragraph_styles = 20; // -> ParagraphStyle
+  optional uint64 field_21 = 21; // seen: 0
+  optional uint64 field_22 = 22; // seen: 0
+  optional uint64 field_24 = 24; // seen: 1
+  optional uint64 field_10002 = 10002; // seen: 1
+  optional ChartReferenceLines reference_lines = 10005;
+  optional uint64 field_10023 = 10023; // seen: 1
+  optional uint64 field_10024 = 10024; // seen: 1
+  optional uint64 field_10026 = 10026; // seen: 1
+  optional uint64 field_10027 = 10027; // seen: 1
+  optional uint64 field_10028 = 10028; // seen: 1
+  optional uint64 field_10029 = 10029; // seen: 1
+  optional ChartFormats formats = 10030;
+}
+
+message ChartData {
+  repeated string series_names = 1;
+  repeated string category_names = 2;
+  repeated ChartDataSeries series = 3;
+  optional ChartDataUuids uuids = 4;
+}
+
+message ChartDataSeries {
+  repeated ChartDataValue values = 1;
+}
+
+message ChartDataValue {
+  optional double number = 1;
+  optional double duration = 3;
+  optional double date = 4;
+}
+
+message ChartDataUuids {
+  repeated ChartDataUuid series = 1;
+  repeated ChartDataUuid categories = 2;
+}
+
+message ChartDataUuid {
+  optional string uuid = 1;
+  optional uint32 index = 2;
+}
+
+message NumberedLinks {
+  optional uint32 count = 1;
+  repeated IndexedLink items = 2; // -> SeriesSettings, SeriesStyle, ReferenceLineStyle
+}
+
+message ChartReferenceLines {
+  repeated AxisReferenceLines lines = 1;
+  repeated AxisReferenceLineStyles styles = 2;
+  optional ObjectLink default_style = 3; // -> ReferenceLineStyle
+}
+
+message AxisReferenceLines {
+  optional ChartAxisKey axis = 1;
+  repeated ReferenceLineItem items = 2;
+}
+
+message ChartAxisKey {
+  optional uint32 kind = 1; // 1 category axis, 2 value axis, 3 pie and donut, 4 bubble size, 5 and 6 radar
+  optional uint32 index = 2; // 0 first axis, 1 second axis
+}
+
+message ReferenceLineItem {
+  optional ObjectLink settings = 1; // -> ReferenceLineSettings
+  optional Uuid uuid = 2;
+}
+
+message AxisReferenceLineStyles {
+  optional ChartAxisKey axis = 1;
+  optional NumberedLinks items = 2;
+}
+
+message ChartFormats {
+  repeated AxisNumberFormat axis_formats = 1;
+  repeated SeriesNumberFormat series_formats = 2;
+  optional NumberFormat default_format = 3;
+}
+
+message AxisNumberFormat {
+  optional ChartAxisKey axis = 1;
+  optional NumberFormat format = 2;
+}
+
+message SeriesNumberFormat {
+  optional uint32 series_index = 1;
+  optional NumberFormat format = 2;
+}
+
+// Record type 5022.
+message ChartStyle {
+  optional StyleInfo info = 1;
+  optional ChartFormat format = 10000;
+  optional uint64 field_10001 = 10001; // seen: 1
+}
+
+message ChartFormat {
+  optional float field_1 = 1; // seen: 1
+  optional LightSet area_lights_3d = 2;
+  optional LightSet bar_lights_3d = 3;
+  optional LightSet column_lights_3d = 4;
+  optional LightSet any_lights_3d = 5;
+  optional LightSet line_lights_3d = 6;
+  optional LightSet pie_lights_3d = 7;
+  optional Fill field_8 = 8;
+  optional float field_10 = 10; // seen: 1
+  optional Shadow field_11 = 11;
+  optional Stroke border = 12;
+  optional uint64 field_13 = 13; // seen: 0, 1
+  optional Fill background = 14;
+  optional float field_15 = 15; // seen: 1
+  optional float column_gap = 16;
+  optional float category_gap = 17;
+  optional bool show_border = 18;
+  optional uint32 title_text_style = 20;
+  optional uint64 field_21 = 21; // seen: 19, 12, 9, 29, 31, 4, ...
+  optional uint64 field_30 = 30; // seen: 20, 11, 12, 31, 32, 7, ...
+  optional uint64 field_31 = 31; // seen: 0
+  optional float field_32 = 32; // seen: 6
+  optional float column_corner_radius = 122;
+  optional uint64 field_123 = 123; // seen: 0, 1
+}
+
+message LightSet {
+  optional string name = 1;
+  repeated Light lights = 2;
+}
+
+message Light {
+  optional string name = 1;
+  optional Vector field_2 = 2;
+  optional Vector field_3 = 3;
+  optional Vector field_4 = 4;
+  optional float field_5 = 5; // seen: 0.5, 0.8, 0.2, 0.3, 0.9, 0.4, ...
+  optional Vector field_6 = 6;
+  optional uint64 field_7 = 7; // seen: 1
+  optional uint64 field_8 = 8; // seen: 1
+  optional LightField9 field_9 = 9;
+  optional LightField9 field_10 = 10;
+  optional LightField11 field_11 = 11;
+}
+
+message Vector {
+  optional float x = 1;
+  optional float y = 2;
+  optional float z = 3;
+  optional float w = 4;
+}
+
+message LightField9 {
+  optional Vector field_1 = 1;
+}
+
+message LightField11 {
+  optional Vector field_1 = 1;
+  optional Vector field_2 = 2;
+  optional float field_3 = 3; // seen: 3.2
+  optional float field_4 = 4; // seen: 0
+}
+
+// Record type 5023.
+message ChartSettings {
+  optional StyleInfo info = 1;
+  optional ChartSettingValues values = 10000;
+}
+
+message ChartSettingValues {
+  optional uint64 field_1 = 1; // seen: 0
+  optional uint64 field_2 = 2; // seen: 0
+  optional float field_3 = 3; // seen: 1
+  optional Vector rotation_3d = 4;
+  optional Vector area_scale_3d = 5;
+  optional Vector bar_scale_3d = 6;
+  optional Vector column_scale_3d = 7;
+  optional Vector any_scale_3d = 8;
+  optional Vector line_scale_3d = 9;
+  optional Vector pie_scale_3d = 10;
+  optional Vector field_11 = 11;
+  optional float pie_start_angle = 19;
+  optional bool show_legend = 20;
+  optional bool show_title = 21;
+  optional bool skip_hidden_cells = 22; // 1: hidden cells are left out
+  optional string title = 23;
+  optional uint64 field_24 = 24; // seen: 0
+  optional uint64 field_25 = 25; // seen: 0
+  optional float donut_hole_size = 27;
+  optional uint64 field_28 = 28; // seen: 1, 0
+  optional float radar_start_angle = 29;
+  optional bool total_labels = 30;
+  optional uint64 field_31 = 31; // seen: 1
+  optional NumberFormat field_32 = 32;
+  optional NumberFormat field_33 = 33;
+  optional NumberFormat field_34 = 34;
+  optional uint64 field_111 = 111; // seen: 0, 1
+  optional uint64 field_119 = 119; // seen: 0
+  optional float field_120 = 120; // seen: 0, 0.8, 1
+  optional uint64 field_121 = 121; // seen: 0, 1
+}
+
+// Record type 5024. text_style is an index in Chart.paragraph_styles.
+message LegendStyle {
+  optional StyleInfo info = 1;
+  optional LegendFormat format = 10000;
+}
+
+message LegendFormat {
+  optional Fill fill = 1;
+  optional uint32 text_style = 2;
+  optional float field_3 = 3; // seen: 1
+  optional Shadow shadow = 4;
+  optional Stroke stroke = 5;
+}
+
+// Record type 5025.
+message LegendSettings {
+  optional StyleInfo info = 1;
+  optional Empty values = 10000;
+}
+
+// Record type 5026.
+message AxisStyle {
+  optional StyleInfo info = 1;
+  optional AxisFormat format = 10000;
+  optional uint64 field_10001 = 10001; // seen: 1
+}
+
+message AxisFormat {
+  optional float field_1 = 1; // seen: 1
+  optional float field_2 = 2; // seen: 1
+  optional Stroke field_3 = 3;
+  optional Stroke field_4 = 4;
+  optional uint64 field_5 = 5; // seen: 0, 6
+  optional uint32 category_label_text_style = 6;
+  optional uint64 field_7 = 7; // seen: 23, 12, 18, 9, 37, 33, ...
+  optional uint32 value_label_text_style = 8;
+  optional float category_label_angle = 9;
+  optional float value_label_angle = 11;
+  optional float field_12 = 12; // seen: 1
+  optional float field_13 = 13; // seen: 1
+  optional Shadow field_14 = 14;
+  optional Shadow field_15 = 15;
+  optional Stroke category_gridlines = 16;
+  optional Stroke value_gridlines = 17;
+  optional float field_18 = 18; // seen: 1
+  optional float field_19 = 19; // seen: 1
+  optional Shadow field_20 = 20;
+  optional Shadow field_21 = 21;
+  optional Stroke category_minor_gridlines = 22;
+  optional Stroke value_minor_gridlines = 23;
+  optional bool show_category_line = 24;
+  optional bool show_value_line = 25;
+  optional uint64 field_26 = 26; // seen: 0, 1
+  optional bool show_category_gridlines = 27;
+  optional bool show_value_gridlines = 28;
+  optional bool show_category_tick_marks = 29;
+  optional bool show_value_tick_marks = 30;
+  optional uint64 field_31 = 31; // seen: 1, 0
+  optional bool show_category_minor_gridlines = 32;
+  optional bool show_value_minor_gridlines = 33;
+  optional uint64 field_34 = 34; // seen: 0
+  optional uint64 field_35 = 35; // seen: 0
+  optional uint32 category_tick_mark_kind = 36;
+  optional uint32 value_tick_mark_kind = 37; // 1 inside, 2 outside, 3 usual where no marks show
+  optional uint64 field_38 = 38; // seen: 24, 0, 22, 34, 10, 20, ...
+  optional uint64 field_39 = 39; // seen: 25, 12, 23, 20, 9, 37, ...
+  optional uint64 field_40 = 40; // seen: 23, 14, 22, 32, 36, 33, ...
+  optional uint64 field_41 = 41; // seen: 0
+  optional uint64 field_44 = 44; // seen: 1, 0
+}
+
+// Record type 5027.
+message AxisSettings {
+  optional StyleInfo info = 1;
+  optional AxisSettingValues values = 10000;
+  optional uint64 field_10001 = 10001; // seen: 1
+  optional uint64 field_10002 = 10002; // seen: 1
+}
+
+message AxisSettingValues {
+  optional uint64 field_1 = 1; // seen: 2, 1, 3
+  optional NumberFormat value_format = 2;
+  optional uint32 value_format_kind = 3; // 1 number, 5 date, 7 duration; also seen: 2, 3, 10
+  optional uint64 field_4 = 4; // seen: 0, 2
+  optional uint32 steps = 5;
+  optional uint32 minor_steps = 6;
+  optional uint64 field_7 = 7; // seen: 1
+  optional uint32 scale = 8; // 2 logarithmic
+  optional bool show_category_labels = 9;
+  optional uint64 field_10 = 10; // seen: 1, 0
+  optional bool show_value_labels = 11;
+  optional uint64 field_12 = 12; // seen: 0, 1
+  optional bool show_category_title = 13;
+  optional bool show_value_title = 14;
+  optional string category_title = 15;
+  optional string value_title = 16;
+  optional ChartNumber maximum = 17;
+  optional ChartNumber minimum = 18;
+  optional uint64 field_19 = 19; // seen: 1
+  optional NumberFormat date_format = 20;
+  optional NumberFormat duration_format = 21;
+  optional NumberFormat date_format_copy = 22;
+  optional float field_23 = 23; // seen: 0
+  optional NumberFormat value_format_copy = 42;
+}
+
+message ErrorBarValues {
+  repeated double values = 1; // one, or one for each category
+}
+
+message ChartNumber {
+  optional double value = 1;
+}
+
+// Record type 5028.
+// <kind>_<setting>: "column" holds for bar charts too (their fill is bar_fill), and for stacked ones, "pie" for donut, "mixed_..." for two-axis charts.
+// ..._text_style is the index of a style in Chart.paragraph_styles; a symbol size of 3.40282e+38 means automatic.
+message SeriesStyle {
+  optional StyleInfo info = 1;
+  optional SeriesFormat format = 10000;
+  optional uint64 field_10001 = 10001; // seen: 1
+  optional uint64 field_10002 = 10002; // seen: 1
+}
+
+message SeriesFormat {
+  optional ChartSymbol value_error_bar_end = 1;
+  optional ChartSymbol category_error_bar_end = 2;
+  optional Fill field_3 = 3;
+  optional Stroke value_error_bar_stroke = 4;
+  optional Stroke category_error_bar_stroke = 5;
+  optional Fill area_fill_3d = 6;
+  optional Fill bar_fill_3d = 7;
+  optional Fill column_fill_3d = 8;
+  optional Fill line_fill_3d = 9;
+  optional Fill pie_fill_3d = 10;
+  optional Fill area_fill = 11;
+  optional Fill bar_fill = 12;
+  optional Fill column_fill = 13;
+  optional Fill line_fill = 14;
+  optional Fill mixed_area_fill = 15;
+  optional Fill mixed_column_fill = 16;
+  optional Fill pie_fill = 17;
+  optional uint32 area_inside_label_text_style = 18;
+  optional uint32 column_inside_label_text_style = 19;
+  optional uint32 any_inside_label_text_style = 20;
+  optional uint32 line_inside_label_text_style = 21;
+  optional uint32 mixed_inside_label_text_style = 22;
+  optional uint32 pie_inside_label_text_style = 23;
+  optional float any_opacity = 24;
+  optional uint32 area_outside_label_text_style = 25;
+  optional uint32 column_outside_label_text_style = 26;
+  optional uint32 any_outside_label_text_style = 27;
+  optional uint32 mixed_outside_label_text_style = 28;
+  optional uint32 pie_outside_label_text_style = 29;
+  optional Shadow area_shadow_3d = 30;
+  optional Shadow bar_shadow_3d = 31;
+  optional Shadow column_shadow_3d = 32;
+  optional Shadow line_shadow_3d = 33;
+  optional Shadow pie_shadow_3d = 34;
+  optional Shadow area_shadow = 35;
+  optional Shadow column_shadow = 36;
+  optional Shadow bubble_shadow = 37;
+  optional Shadow line_shadow = 39;
+  optional Shadow mixed_area_shadow = 40;
+  optional Shadow mixed_column_shadow = 41;
+  optional Shadow mixed_line_shadow = 42;
+  optional Shadow pie_shadow = 43;
+  optional Shadow scatter_shadow = 44;
+  optional Stroke area_stroke = 45;
+  optional Stroke column_stroke = 46;
+  optional Stroke bubble_stroke = 47;
+  optional Stroke line_stroke = 48;
+  optional Stroke mixed_area_stroke = 49;
+  optional Stroke mixed_column_stroke = 50;
+  optional Stroke mixed_line_stroke = 51;
+  optional Stroke pie_stroke = 52;
+  optional Stroke scatter_stroke = 53;
+  optional Fill area_symbol_fill = 54;
+  optional Fill bubble_symbol_fill = 55;
+  optional Fill line_symbol_fill = 56;
+  optional Fill mixed_area_symbol_fill = 57;
+  optional Fill mixed_line_symbol_fill = 58;
+  optional Fill scatter_symbol_fill = 59;
+  optional uint64 field_60 = 60; // seen: 1
+  optional uint64 field_61 = 61; // seen: 0
+  optional uint64 field_62 = 62; // seen: 1
+  optional uint64 field_64 = 64; // seen: 0
+  optional uint64 field_65 = 65; // seen: 0
+  optional uint64 field_66 = 66; // seen: 0
+  optional uint64 field_67 = 67; // seen: 0
+  optional uint64 field_68 = 68; // seen: 0
+  optional uint64 field_69 = 69; // seen: 1, 0
+  optional float area_symbol_size = 70;
+  optional float line_symbol_size = 71;
+  optional float mixed_area_symbol_size = 72;
+  optional float mixed_line_symbol_size = 73;
+  optional float scatter_symbol_size = 74;
+  optional Stroke area_symbol_stroke = 75;
+  optional Stroke bubble_symbol_stroke = 76;
+  optional Stroke line_symbol_stroke = 77;
+  optional Stroke mixed_area_symbol_stroke = 78;
+  optional Stroke mixed_line_symbol_stroke = 79;
+  optional Stroke scatter_symbol_stroke = 80;
+  optional float field_81 = 81; // seen: 1
+  optional uint64 field_82 = 82; // seen: 29, 12, 0, 31, 34, 32, ...
+  optional float field_83 = 83; // seen: 1
+  optional uint64 field_84 = 84; // seen: 26, 12, 19, 25, 27, 31, ...
+  optional Shadow field_85 = 85;
+  optional Stroke trend_line_stroke = 86;
+  optional uint64 field_87 = 87; // seen: 8, 4
+  optional uint32 column_label_position = 88; // 4 usual (inside top), 6 above; also seen: 0
+  optional uint64 field_90 = 90; // seen: 5
+  optional uint64 field_91 = 91; // seen: 8, 4
+  optional uint64 field_92 = 92; // seen: 8
+  optional uint64 field_93 = 93; // seen: 4, 6, 0
+  optional uint64 field_94 = 94; // seen: 8, 4, 0
+  optional uint64 field_95 = 95; // seen: 8
+  optional uint64 field_96 = 96; // seen: 8
+  optional uint64 field_97 = 97; // seen: 4, 0
+  optional uint64 field_98 = 98; // seen: 0, 1
+  optional uint64 field_99 = 99; // seen: 0
+  optional uint64 field_100 = 100; // seen: 0
+  optional Stroke field_128 = 128;
+  optional uint32 donut_inside_label_text_style = 152;
+  optional uint32 donut_outside_label_text_style = 153;
+  optional Fill radar_fill = 165;
+  optional uint32 radar_inside_label_text_style = 167;
+  optional uint32 radar_outside_label_text_style = 168;
+  optional Shadow radar_shadow = 169;
+  optional Stroke radar_stroke = 172;
+  optional Fill radar_symbol_fill = 175;
+  optional uint64 field_177 = 177; // seen: 0
+  optional uint64 field_179 = 179; // seen: 0
+  optional float radar_symbol_size = 181;
+  optional Stroke radar_symbol_stroke = 183;
+  optional uint64 field_185 = 185; // seen: 8, 4
+  optional uint64 field_188 = 188; // seen: 1, 0
+  optional float field_189 = 189; // seen: 0.2, 0.15
+}
+
+message ChartSymbol {
+  optional Path path = 1;
+  optional uint64 field_2 = 2; // seen: 0
+  optional Size size = 3;
+  optional uint64 field_4 = 4; // seen: 1
+  optional string name = 5;
+}
+
+// Record type 5029.
+message SeriesSettings {
+  optional StyleInfo info = 1;
+  optional SeriesSettingValues values = 10000;
+  optional uint64 field_10001 = 10001; // seen: 1
+  optional uint64 field_10002 = 10002; // seen: 1
+  optional uint64 field_10003 = 10003; // seen: 1
+}
+
+message SeriesSettingValues {
+  optional float field_1 = 1; // seen: 1
+  optional ErrorBarValues value_error_bar_own_minus = 2;
+  optional ErrorBarValues category_error_bar_own_minus = 3;
+  optional ErrorBarValues value_error_bar_own_plus = 4;
+  optional ErrorBarValues category_error_bar_own_plus = 5;
+  optional float value_error_bar_fixed = 6;
+  optional float category_error_bar_fixed = 7;
+  optional float value_error_bar_percent = 8;
+  optional float category_error_bar_percent = 9;
+  optional uint32 value_error_bar_direction = 10; // 1 both, 2 only positive, 3 only negative
+  optional uint32 category_error_bar_direction = 11;
+  optional float value_error_bar_deviations = 12;
+  optional float category_error_bar_deviations = 13;
+  optional uint32 value_error_bar_kind = 14; // 1 fixed, 2 percent, 3 standard deviation, 4 standard error, 5 own values
+  optional uint32 category_error_bar_kind = 15;
+  optional float field_16 = 16; // seen: 67, 16.5892, 14.2238, 30, 18.9742, 38.2592, ...
+  optional uint32 bubble_curved = 17;
+  optional uint32 line_curved = 18; // 2 curved; the same for the other kinds
+  optional uint32 mixed_line_curved = 19;
+  optional uint32 scatter_curved = 20;
+  optional NumberFormat any_label_format = 21;
+  optional NumberFormat pie_label_format = 22;
+  optional uint32 any_label_format_kind = 23; // 1 number, 4 percentage, 5 date, 7 duration; also seen: 2
+  optional uint32 pie_label_format_kind = 24; // 1 number, 4 percentage
+  optional NumberFormat field_25 = 25;
+  optional int32 type = 26; // mixed and two-axis: 0 line, 1 area, 2 column; -1 none
+  optional bool show_value_error_bars = 27;
+  optional bool show_category_error_bars = 28;
+  optional bool scatter_show_line = 29;
+  optional uint64 field_30 = 30; // seen: 0
+  optional bool pie_name_labels = 31;
+  optional bool area_show_symbol = 32;
+  optional bool line_show_symbol = 33;
+  optional bool mixed_area_show_symbol = 34;
+  optional bool mixed_line_show_symbol = 35;
+  optional bool scatter_show_symbol = 36;
+  optional bool show_trend_line = 37;
+  optional bool area_value_labels = 38;
+  optional bool column_value_labels = 39;
+  optional bool bubble_value_labels = 40;
+  optional uint64 field_41 = 41; // seen: 0
+  optional bool line_value_labels = 42;
+  optional bool mixed_value_labels = 43;
+  optional bool pie_value_labels = 44;
+  optional bool scatter_value_labels = 45;
+  optional uint64 field_46 = 46; // seen: 0
+  optional uint32 area_symbol = 47;
+  optional uint32 line_symbol = 48; // 0 none, 1 circle, 4 square, 5 diamond; the same for the other kinds
+  optional uint32 mixed_area_symbol = 49;
+  optional uint32 mixed_line_symbol = 50;
+  optional uint32 scatter_symbol = 51; // 1 circle, 4 square, 7 plus; also seen: 2, 5, 6
+  optional float field_52 = 52; // seen: -1, 0.1375, 0.14349, 0.14648, 0.15044, 0.15618
+  optional float field_53 = 53; // seen: -1, 1
+  optional string trend_line_label = 54;
+  optional uint32 trend_line_order = 55; // of a polynomial
+  optional uint32 trend_line_period = 56; // of a moving average
+  optional float field_57 = 57; // seen: -1, 0.10926, 0.1137
+  optional float field_58 = 58; // seen: -1, 1
+  optional bool show_trend_line_equation = 59;
+  optional bool show_trend_line_label = 60;
+  optional bool show_trend_line_r_squared = 61;
+  optional uint32 trend_line_kind = 62; // 0 none, 1 linear, 2 logarithmic, 3 polynomial, 4 power, 5 exponential, 6 moving average
+  optional float pie_explosion = 63;
+  optional bool on_second_axis = 64;
+  optional bool bubble_name_labels = 65;
+  optional uint64 field_66 = 66; // seen: 4
+  optional bool scatter_name_labels = 67;
+  optional uint64 field_68 = 68; // seen: 2
+  optional NumberFormat any_label_date_format = 69;
+  optional NumberFormat any_label_duration_format = 70;
+  optional NumberFormat any_label_date_format_copy = 71;
+  optional NumberFormat any_label_format_copy = 98;
+  optional NumberFormat pie_label_format_copy = 99;
+  optional uint64 field_100 = 100; // seen: 1
+  optional uint32 pie_leader_lines = 102; // 0 none, 2 drawn
+  optional uint64 field_104 = 104; // seen: 0
+  optional uint64 field_105 = 105; // seen: 0
+  optional uint64 field_110 = 110; // seen: 0, 2
+  optional uint64 field_146 = 146; // seen: 1
+  optional float pie_label_distance = 147; // percent of the radius
+  optional bool radar_show_symbol = 160;
+  optional bool radar_value_labels = 162;
+  optional uint32 radar_symbol = 163;
+  optional uint32 radar_curved = 189;
+}
+
+// Record type 5030.
+message ReferenceLineStyle {
+  optional StyleInfo info = 1;
+  optional ReferenceLineFormat format = 10000;
+}
+
+message ReferenceLineFormat {
+  optional Stroke stroke = 1;
+  optional Shadow shadow = 2;
+  optional uint64 field_3 = 3; // seen: 27, 2, 7, 16, 48, 49, ...
+  optional uint64 field_4 = 4; // seen: 28, 2, 7, 16, 48, 49, ...
+}
+
+// Record type 5031.
+message ReferenceLineSettings {
+  optional StyleInfo info = 1;
+  optional ReferenceLineSettingValues values = 10000;
+}
+
+message ReferenceLineSettingValues {
+  optional uint32 kind = 1; // 2 maximum, 3 average, 5 own value
+  optional uint64 field_2 = 2; // seen: 1
+  optional bool show_label = 3;
+  optional bool show_value = 4;
+  optional string label = 5;
+  optional ChartNumber value = 6;
+}
+
+// Record type 12006.
+message ChartFormulas {
+  optional ChartFormulaCounts counts = 1;
+  optional string uuid = 2;
+  optional ChartFormulaLists formulas = 3;
+}
+
+message ChartFormulaCounts {
+  optional uint64 field_2 = 2; // seen: 4294967295
+  optional uint32 series = 3;
+}
+
+message ChartFormulaLists {
+  repeated Formula values = 1;
+  repeated Formula category_names = 3;
+  repeated Formula series_names = 4;
+  optional uint32 series_direction = 5; // 1 rows, 2 columns
+  repeated Formula value_error_bar_plus = 6;
+  repeated Formula value_error_bar_minus = 7;
+  repeated Formula category_error_bar_plus = 8;
+  repeated Formula category_error_bar_minus = 9;
+  optional uint64 field_10 = 10; // seen: 0
+}

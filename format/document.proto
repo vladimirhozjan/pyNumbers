@@ -1,0 +1,312 @@
+syntax = "proto2";
+package numbers;
+import "shared.proto";
+
+// Record type 1.
+message Document {
+  repeated ObjectLink sheets = 1; // -> Sheet, FormSheet
+  optional ObjectLink style_register = 4; // -> StyleRegister
+  optional ObjectLink outline = 5; // -> OutlineItem
+  optional ObjectLink template_styles = 6; // -> TemplateStylesRecord
+  optional DocumentSettings settings = 8;
+  optional string paper_name = 11;
+  optional Size paper_size = 12;
+}
+
+message DocumentSettings {
+  optional LanguageSettings language_settings = 1;
+  optional string language = 3;
+  optional ObjectLink calculation = 4; // -> Calculation
+  optional ObjectLink view_state_holder = 5; // -> ViewStateHolder
+  optional ObjectLink field_6 = 6; // -> Record601
+  optional uint64 field_8 = 8; // seen: 0
+  optional string template_name = 9;
+  optional ObjectLink custom_formats = 12; // -> CustomFormats
+  optional uint64 field_14 = 14; // seen: 0
+  optional uint64 field_15 = 15; // seen: 0
+  optional uint64 field_16 = 16; // seen: 0
+}
+
+message LanguageSettings {
+  optional string locale = 4;
+  optional ObjectLink authors = 7; // -> Authors
+  optional string field_9 = 9;
+  optional uint64 field_10 = 10; // seen: 1
+  optional uint64 field_12 = 12; // seen: 1, 0
+  optional uint64 field_15 = 15; // seen: 1, 0
+  optional uint64 field_16 = 16; // seen: 1, 0
+  optional LocaleNames names = 17;
+  optional uint64 field_18 = 18; // seen: 0
+  optional uint64 field_19 = 19; // seen: 1
+}
+
+message LocaleNames {
+  optional string field_1 = 1;
+  optional string calendar = 2;
+  optional string digits = 3;
+  repeated string months = 4;
+  repeated string field_5 = 5;
+  repeated string short_months = 6;
+  repeated string field_7 = 7;
+  repeated string weekdays = 8;
+  repeated string field_9 = 9;
+  repeated string short_weekdays = 10;
+  repeated string field_11 = 11;
+  optional string am = 12;
+  optional string pm = 13;
+  repeated string month_initials = 14;
+  repeated string field_15 = 15;
+  repeated string weekday_initials = 16;
+  repeated string field_17 = 17;
+  repeated string quarters = 18;
+  repeated string field_19 = 19;
+  repeated string short_quarters = 20;
+  repeated string field_21 = 21;
+  repeated string short_eras = 22;
+  repeated string eras = 23;
+  optional string short_date_pattern = 24;
+  optional string medium_date_pattern = 25;
+  optional string long_date_pattern = 26;
+  optional string full_date_pattern = 27;
+  optional string short_time_pattern = 28;
+  optional string medium_time_pattern = 29;
+  optional string long_time_pattern = 30;
+  optional string full_time_pattern = 31;
+  optional string decimal_separator = 32;
+  optional string thousands_separator = 33;
+  optional string field_34 = 34;
+  optional string field_35 = 35;
+  optional string plus_sign = 36;
+  optional string minus_sign = 37;
+  optional string exponent_sign = 38;
+  optional string percent_sign = 39;
+  optional string per_mille_sign = 40;
+  optional string infinity = 41;
+  optional string not_a_number = 42;
+  optional string number_pattern = 43;
+  optional string scientific_pattern = 44;
+  optional string percentage_pattern = 45;
+  optional string currency_pattern = 46;
+  optional string currency_code = 47;
+  repeated CurrencySymbol currencies = 48;
+}
+
+message CurrencySymbol {
+  optional string code = 1;
+  optional string symbol = 2;
+}
+
+// Record type 2.
+message Sheet {
+  optional string name = 1;
+  repeated ObjectLink objects = 2; // -> Shape, ChartObject, TableObject, Image, Group, Movie, Connector
+  optional bool portrait = 3;
+  optional uint64 field_5 = 5; // seen: 1
+  optional bool fit_to_width = 6;
+  optional float scale = 7;
+  optional uint32 order = 8;
+  optional Edges margins = 10;
+  optional bool has_first_page_number = 11;
+  optional uint32 first_page_number = 12;
+  optional float header_inset = 13;
+  optional float footer_inset = 14;
+  optional ObjectLink guides = 17; // -> Guides
+  repeated ObjectLink header_texts = 18; // left, middle, right
+  repeated ObjectLink footer_texts = 19; // left, middle, right
+  optional uint64 field_20 = 20; // seen: 0
+  optional bool right_to_left = 21;
+  optional ObjectLink style = 22; // -> SheetStyle
+  optional bool print_backgrounds = 23;
+  optional bool print_comments = 24;
+  optional bool hidden = 25;
+}
+
+// Record type 3.
+message FormSheet {
+  optional Sheet sheet = 1;
+  optional UuidWords table = 2;
+}
+
+// Record type 205.
+message OutlineItem {
+  repeated ObjectLink children = 2; // -> OutlineItem
+  optional ObjectLink object = 3; // -> ChartObject, TableObject, Sheet, FormSheet
+}
+
+// Record type 210.
+message ViewStateHolder {
+  optional ObjectLink view_state = 1; // -> ViewState; only one seen
+}
+
+// Record type 212.
+message Author {
+  optional string name = 1;
+  optional Color color = 2;
+  optional uint64 field_4 = 4; // seen: 0
+}
+
+// Record type 213.
+message Authors {
+  repeated ObjectLink authors = 1; // -> Author
+}
+
+// Record type 222.
+message CustomFormats {
+  repeated Uuid uuids = 1;
+  repeated CustomFormat formats = 2;
+}
+
+message CustomFormat {
+  optional string name = 1;
+  optional uint32 kind = 2; // 270 = number, 271 = text, 272 = date
+  optional NumberFormat format = 3;
+  repeated CustomFormatCondition conditions = 4;
+  optional uint32 format_kind = 5; // as kind, 274 = number with a currency
+}
+
+message CustomFormatCondition {
+  optional bool comparison = 1; // 0 = equal, 1 = less than
+  optional NumberFormat format = 3;
+  optional double value = 4;
+}
+
+// Record type 401.
+message StyleRegister {
+  repeated ObjectLink styles = 1; // -> ParagraphStyle, CellStyle, SeriesStyle, ShapeStyle, AxisStyle, ImageStyle, ...
+  repeated StyleKey keys = 2;
+  optional uint64 field_4 = 4; // seen: 0
+  repeated StyleChildren families = 5;
+  optional uint64 field_6 = 6; // seen: 1
+  optional StyleSet field_7 = 7;
+  optional StyleSet field_8 = 8;
+}
+
+message StyleKey {
+  optional string key = 1;
+  optional ObjectLink style = 2; // -> ParagraphStyle, CellStyle, SeriesStyle, ShapeStyle, AxisStyle, ImageStyle, ...
+}
+
+message StyleChildren {
+  optional ObjectLink parent = 1; // -> CellStyle, ParagraphStyle, SeriesStyle, ShapeStyle, AxisStyle, TableStyle, ...
+  repeated ObjectLink children = 2; // -> CellStyle, ParagraphStyle, SeriesStyle, ShapeStyle, TableStyle, AxisStyle, ...
+}
+
+message StyleSet {
+  repeated ObjectLink styles = 1; // -> DropCapStyle, ParagraphStyle, SheetStyle
+  repeated StyleKey keys = 2;
+  optional StyleChildren families = 3; // only one seen
+}
+
+// Record type 601.
+message Record601 {
+  repeated uint64 field_1 = 1; // seen: 15, 168, 88, 84, 30, 31, ...
+  optional uint64 field_4 = 4; // seen: 0
+}
+
+// Record type 12009.
+message TemplateStylesRecord {
+  optional TemplateStyles template_styles = 1;
+}
+
+message TemplateStyles {
+  optional string name = 3;
+  optional ObjectLink style_register = 4; // -> StyleRegister
+  repeated Color colors = 10;
+  optional TemplateDrawing drawing = 100;
+  optional TemplateText text = 110;
+  optional TemplateCharts chart = 120;
+  optional TemplateTables table = 200;
+  optional TemplateCaptions captions = 210;
+}
+
+message TemplateDrawing {
+  repeated Fill gradients = 1;
+  repeated Fill images = 2;
+  repeated Shadow shadows = 3;
+  repeated ObjectLink line_styles = 4; // -> ShapeStyle
+  repeated ObjectLink shape_styles = 5; // -> ShapeStyle
+  optional ObjectLink text_box_style = 6; // -> ShapeStyle
+  repeated ObjectLink image_styles = 7; // -> ImageStyle
+  repeated ObjectLink movie_styles = 8; // -> ImageStyle
+  optional ObjectLink drawing_style = 9; // -> ShapeStyle
+}
+
+message TemplateText {
+  repeated ObjectLink list_styles = 1; // -> ListStyle
+  repeated ObjectLink character_styles = 6; // -> CharacterStyle
+  repeated ObjectLink paragraph_styles = 7; // -> ParagraphStyle
+  repeated ObjectLink drop_cap_styles = 8; // -> DropCapStyle
+}
+
+message TemplateCharts {
+  repeated ObjectLink presets = 1; // -> ChartPreset
+}
+
+message TemplateTables {
+  repeated ObjectLink presets = 1; // -> TablePresetHolder
+}
+
+message TemplateCaptions {
+  repeated ObjectLink paragraph_styles = 1; // title, text
+  optional ObjectLink imported_drawing_style = 2; // -> ShapeStyle
+}
+
+// Record type 12026.
+message ViewState {
+  optional uint64 field_1 = 1; // seen: 0
+  optional uint64 field_6 = 6; // seen: 0
+  optional uint64 field_14 = 14; // seen: 1
+  optional uint64 field_15 = 15; // seen: 0
+  optional uint64 field_17 = 17; // seen: 0
+  optional uint64 field_18 = 18; // seen: 1
+  optional uint64 field_19 = 19; // seen: 1
+  optional Point field_20 = 20;
+  optional Point field_21 = 21;
+  optional Point field_22 = 22;
+  optional ObjectLinkList field_24 = 24;
+  optional uint64 field_25 = 25; // seen: 0
+  optional uint64 field_27 = 27; // seen: 0
+  repeated ViewStateField28 field_28 = 28;
+  optional ObjectLink field_29 = 29; // -> Record3091
+  optional uint64 field_31 = 31; // seen: 0
+  optional uint64 field_32 = 32; // seen: 0
+  optional float field_33 = 33; // seen: 0
+  optional uint64 field_34 = 34; // seen: 0
+  optional float field_35 = 35; // seen: 0
+}
+
+message ViewStateField28 {
+  optional Uuid field_1 = 1;
+  optional ViewStateField28Field2 field_2 = 2;
+}
+
+message ViewStateField28Field2 {
+  optional float field_1 = 1; // seen: 0, 1.25
+  optional Point field_2 = 2;
+  optional float field_3 = 3; // seen: 0
+  optional Point field_5 = 5;
+  optional uint64 field_6 = 6; // seen: 0, 1
+  optional uint64 field_7 = 7; // seen: 0
+  optional Point field_8 = 8;
+  optional Point field_9 = 9;
+  optional uint64 field_10 = 10; // seen: 3
+  optional ObjectLinkList field_11 = 11;
+}
+
+// Record type 12028.
+message Record12028 {
+  optional ObjectLink sheet = 1; // -> Sheet
+  optional uint64 field_2 = 2; // seen: 0
+}
+
+// Record type 12050.
+message SheetStyle {
+  optional StyleInfo info = 1;
+  optional uint32 changed_count = 2;
+  optional SheetFormat format = 3;
+}
+
+message SheetFormat {
+  optional Fill background = 1;
+  optional Fill tab_color = 2;
+}

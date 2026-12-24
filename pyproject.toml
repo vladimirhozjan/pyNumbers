@@ -1,0 +1,34 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "pynumbers"
+version = "0.1.0"
+description = "Read, edit and create Apple Numbers documents in Python, on any platform"
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE", "src/pynumbers/THIRD_PARTY_LICENSES.txt"]
+requires-python = ">=3.11"
+dependencies = ["protobuf>=5.26", "cramjam>=2.8"]
+
+[project.optional-dependencies]
+crypto = ["cryptography>=42"]
+equations = ["matplotlib>=3.6"]
+pictures = ["pillow>=10"]
+dev = ["pytest>=8", "ruff>=0.8", "cryptography>=42", "matplotlib>=3.6", "pillow>=10", "grpcio-tools>=1.62"]
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/pynumbers"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+markers = ["app: opens documents in the real Numbers.app (macOS, run with --app)"]
+
+[tool.ruff]
+line-length = 120
+target-version = "py311"
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "B", "UP", "SIM", "C4", "PERF", "RUF"]
+ignore = ["RUF001", "RUF002", "RUF003"]

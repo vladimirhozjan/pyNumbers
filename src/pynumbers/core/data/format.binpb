@@ -1,0 +1,2757 @@
+
+«-
+shared.protonumbers"
+
+ObjectLink
+id (Rid"
+FileLink
+id (Rid",
+Uuid
+low (Rlow
+high (Rhigh"g
+	UuidWords
+word_1 (Rword1
+word_2 (Rword2
+word_3 (Rword3
+word_4 (Rword4"/
+UuidList#
+uuids (2.numbers.UuidRuuids" 
+Date
+seconds (Rseconds"©
+Color
+kind (Rkind
+red (Rred
+green (Rgreen
+blue (Rblue
+alpha (Ralpha
+color_space (R
+colorSpace
+field_13 (Rfield13"#
+Point
+x (Rx
+y (Ry"4
+Size
+width (Rwidth
+height (Rheight"[
+Edges
+top (Rtop
+left (Rleft
+bottom (Rbottom
+right (Rright"]
+Padding
+left (Rleft
+top (Rtop
+right (Rright
+bottom (Rbottom"Z
+	Rectangle*
+position (2.numbers.PointRposition!
+size (2.numbers.SizeRsize"ç
+Frame*
+position (2.numbers.PointRposition!
+size (2.numbers.SizeRsize
+fixed_sides (R
+fixedSides
+angle (Rangle"/
+Path'
+steps (2.numbers.PathStepRsteps"F
+PathStep
+kind (Rkind&
+points (2.numbers.PointRpoints"Á
+Gradient
+field_1 (Rfield1+
+stops (2.numbers.GradientStopRstops
+field_3 (Rfield3
+field_4 (Rfield48
+	direction (2.numbers.GradientDirectionR	direction)
+line (2.numbers.GradientLineRline"l
+GradientStop$
+color (2.numbers.ColorRcolor
+position (Rposition
+midpoint (Rmidpoint")
+GradientDirection
+angle (Rangle"y
+GradientLine$
+start (2.numbers.PointRstart 
+end (2.numbers.PointRend!
+size (2.numbers.SizeRsize"·
+	ImageFill
+	placement (R	placement"
+tint (2.numbers.ColorRtint!
+size (2.numbers.SizeRsize%
+file (2.numbers.FileLinkRfile
+field_8 (Rfield8/
+image_color	 (2.numbers.ColorR
+imageColor"T
+ChartTexture
+name (	Rname
+field_3 (Rfield3
+field_4 (Rfield4"¡
+Fill$
+color (2.numbers.ColorRcolor-
+gradient (2.numbers.GradientRgradient(
+image (2.numbers.ImageFillRimage:
+chart_textured (2.numbers.ChartTextureRchartTexture"l
+StrokePattern
+kind (Rkind
+field_2 (Rfield2
+count (Rcount
+lengths (Rlengths"!
+StrokeBrush
+name (	Rname"7
+StrokeFrame
+name (	Rname
+scale (Rscale"ù
+Stroke$
+color (2.numbers.ColorRcolor
+width (Rwidth
+	end_shape (RendShape
+field_4 (Rfield4
+field_5 (Rfield50
+pattern (2.numbers.StrokePatternRpattern*
+brush (2.numbers.StrokeBrushRbrush*
+frame (2.numbers.StrokeFrameRframe"õ
+Shadow$
+color (2.numbers.ColorRcolor
+angle (Rangle
+offset (Roffset
+blur (Rblur
+opacity (Ropacity
+enabled (Renabled
+kind (Rkind.
+field_9	 (2.numbers.ShadowField9Rfield91
+field_10
+ (2.numbers.ShadowField10Rfield10"'
+ShadowField9
+field_2 (Rfield2"(
+ShadowField10
+field_1 (Rfield1"⁄
+NumberFormat
+kind (Rkind
+decimals (Rdecimals#
+currency_code (	RcurrencyCode%
+negative_style (RnegativeStyle/
+thousands_separator (RthousandsSeparator
+
+accounting (R
+accounting%
+duration_style (RdurationStyle
+base (Rbase
+base_places	 (R
+basePlaces&
+base_minus_sign
+ (RbaseMinusSign+
+fraction_accuracy (RfractionAccuracy!
+date_pattern (	RdatePattern2
+duration_largest_unit (RdurationLargestUnit4
+duration_smallest_unit (RdurationSmallestUnit%
+custom_pattern (	RcustomPattern
+scale (Rscale
+field_20 (Rfield20,
+decimal_zeros_copy (RdecimalZerosCopy%
+integer_digits (RintegerDigits.
+integer_digits_copy (RintegerDigitsCopy#
+decimal_zeros (RdecimalZeros.
+decimal_part_length (RdecimalPartLength+
+optional_decimals" (RoptionalDecimals%
+decimal_places# (RdecimalPlaces*
+zero_before_point$ (RzeroBeforePoint
+has_pattern% (R
+hasPattern8
+duration_automatic_units( (RdurationAutomaticUnits2
+custom_format) (2.numbers.UuidRcustomFormat"j
+
+YesNoValue
+value (Rvalue-
+format (2.numbers.NumberFormatRformat
+field_3 (Rfield3"y
+	DateValue
+seconds (Rseconds-
+format (2.numbers.NumberFormatRformat#
+format_chosen (RformatChosen"Ù
+NumberValue
+value (Rvalue
+unit (Runit-
+format (2.numbers.NumberFormatRformat#
+currency_code (	RcurrencyCode#
+format_chosen (RformatChosen
+decimal_low (R
+decimalLow!
+decimal_high (RdecimalHigh"ß
+	TextValue
+value (	Rvalue-
+format (2.numbers.NumberFormatRformat#
+format_chosen (RformatChosen
+field_5 (Rfield5
+field_6 (Rfield6"¸
+	CellValue
+kind (Rkind*
+yes_no (2.numbers.YesNoValueRyesNo&
+date (2.numbers.DateValueRdate,
+number (2.numbers.NumberValueRnumber&
+text (2.numbers.TextValueRtext1
+field_6 (2.numbers.CellValueField6Rfield6"C
+CellValueField6
+field_1 (Rfield1
+field_5 (Rfield5"6
+
+IndexRange
+first (Rfirst
+last (Rlast"7
+IndexSet+
+ranges (2.numbers.IndexRangeRranges"P
+IndexedLink
+index (Rindex+
+object (2.numbers.ObjectLinkRobject"8
+CellPosition
+column (Rcolumn
+row (Rrow"O
+
+PackedCell
+packed (Rpacked)
+cell (2.numbers.CellPositionRcell"ã
+CellRectangle!
+first_column (RfirstColumn
+	first_row (RfirstRow
+last_column (R
+lastColumn
+last_row (RlastRow"µ
+	StyleInfo
+name (	Rname
+key (	Rkey+
+parent (2.numbers.ObjectLinkRparent
+is_child (RisChild:
+style_register (2.numbers.ObjectLinkRstyleRegister"E
+ObjectLinkList3
+
+references (2.numbers.ObjectLinkR
+references"
+Empty
+ÑY
+calculation.protonumbersshared.proto"±
+Calculation9
+dependencies (2.numbers.DependenciesRdependencies3
+
+references (2.numbers.ObjectLinkR
+references
+field_4 (Rfield4
+locale (	Rlocale
+field_6 (Rfield65
+
+uuid_users (2.numbers.UuidUsersListR	uuidUsers
+saved_at	 (RsavedAt
+	time_zone
+ (	RtimeZone2
+
+web_values (2.numbers.ObjectLinkR	webValuesB
+uuid_pair_users (2.numbers.UuidPairUsersListRuuidPairUsers6
+header_names (2.numbers.ObjectLinkRheaderNames.
+field_15 (2.numbers.ObjectLinkRfield15
+field_16 (	Rfield16"Ë
+Dependencies:
+old_holders (2.numbers.OldFormulaHolderR
+oldHolders9
+holder_uuids (2.numbers.HolderNumbersRholderUuids#
+formula_count (RformulaCount<
+formula_holders (2.numbers.ObjectLinkRformulaHolders"¸
+OldFormulaHolder&
+uuid (2.numbers.UuidWordsRuuid.
+cells (2.numbers.OldFormulaCellsRcells'
+field_3 (2.numbers.EmptyRfield3'
+field_4 (2.numbers.EmptyRfield48
+whole_columns (2.numbers.TableAreasRwholeColumns2
+
+whole_rows (2.numbers.TableAreasR	wholeRows'
+field_8 (2.numbers.EmptyRfield8'
+field_9	 (2.numbers.EmptyRfield9"@
+OldFormulaCells-
+cells (2.numbers.OldFormulaCellRcells"ã
+OldFormulaCell
+column (Rcolumn
+row (Rrow
+field_6 (Rfield66
+field_9	 (2.numbers.OldFormulaCellField9Rfield9"/
+OldFormulaCellField9
+field_9	 (Rfield9"x
+
+TableAreas5
+
+table_area (2.numbers.CellRectangleR	tableArea3
+	body_area (2.numbers.CellRectangleRbodyArea"g
+HolderNumbers/
+holders (2.numbers.HolderNumberRholders%
+unused_numbers (RunusedNumbers"N
+HolderNumber
+number (Rnumber&
+uuid (2.numbers.UuidWordsRuuid"9
+UuidUsersList(
+uuids (2.numbers.UuidUsersRuuids"_
+	UuidUsers!
+uuid (2.numbers.UuidRuuid/
+users (2.numbers.NumberedCellSetsRusers"B
+NumberedCellSets.
+items (2.numbers.NumberedCellSetRitems"^
+NumberedCellSet#
+holder_number (RholderNumber&
+cells (2.numbers.CellSetRcells";
+CellSet0
+columns (2.numbers.CellSetColumnRcolumns"N
+CellSetColumn
+column (Rcolumn%
+rows (2.numbers.IndexSetRrows"A
+UuidPairUsersList,
+uuids (2.numbers.UuidPairUsersRuuids"\
+UuidPairUsers!
+uuid (2.numbers.UuidRuuid(
+parts (2.numbers.UuidUsersRparts"I
+DocumentReferences3
+
+references (2.numbers.ObjectLinkR
+references"É
+TrackedReferences3
+holder_uuid (2.numbers.UuidWordsR
+holderUuid9
+
+references (2.numbers.TrackedReferenceR
+references"X
+TrackedReference,
+formula (2.numbers.TokenListRformula
+number (Rnumber":
+	TokenList-
+tokens (2.numbers.FormulaTokenRtokens"›
+
+FormulaToken
+kind (Rkind
+function (Rfunction%
+argument_count (RargumentCount
+number (Rnumber
+yes_no (RyesNo
+text (	Rtext
+date (Rdate
+duration (Rduration
+field_9	 (Rfield9
+field_10
+ (Rfield10#
+array_columns (RarrayColumns
+
+array_rows (R	arrayRows
+field_13 (Rfield13)
+unknown_function (	RunknownFunctionE
+unknown_function_argument_count (RunknownFunctionArgumentCount
+field_19 (Rfield19
+field_20 (Rfield20)
+field_21 (2.numbers.EmptyRfield21
+field_22 (Rfield22
+field_23 (Rfield23
+field_24 (Rfield24
+white_space (	R
+whiteSpace.
+column (2.numbers.FormulaColumnRcolumn%
+row (2.numbers.FormulaRowRrow+
+table (2.numbers.FormulaTableRtable
+field_29 (Rfield292
+absolute! (2.numbers.AbsoluteFlagsRabsolute
+name" (	Rname#
+continues_let$ (RcontinuesLet
+name_number% (R
+nameNumber5
+area_by_uuid& (2.numbers.AreaByUuidR
+areaByUuid4
+group_value' (2.numbers.GroupValueR
+groupValue+
+range( (2.numbers.FormulaRangeRrange=
+absolute_first) (2.numbers.AbsoluteFlagsRabsoluteFirst
+decimal_low* (R
+decimalLow!
+decimal_high+ (RdecimalHigh+
+names- (2.numbers.FormulaNamesRnames
+field_46. (Rfield46
+field_47/ (Rfield47"C
+FormulaColumn
+column (Rcolumn
+absolute (Rabsolute":
+
+FormulaRow
+row (Rrow
+absolute (Rabsolute"6
+FormulaTable&
+uuid (2.numbers.UuidWordsRuuid"ã
+AbsoluteFlags
+	first_row (RfirstRow!
+first_column (RfirstColumn
+last_row (RlastRow
+last_column (R
+lastColumn"h
+
+AreaByUuid&
+area (2.numbers.AreaLinesRarea2
+absolute (2.numbers.AbsoluteFlagsRabsolute"¨
+	AreaLines+
+column (2.numbers.LineByUuidRcolumn%
+row (2.numbers.LineByUuidRrow
+in_pivot (RinPivot
+field_4 (Rfield4
+field_5 (Rfield5"/
+
+LineByUuid!
+uuid (2.numbers.UuidRuuid"B
+
+GroupValue4
+address (2.numbers.GroupValueAddressRaddress"§
+GroupValueAddress2
+grouping_uuid (2.numbers.UuidRgroupingUuid.
+column_uuid (2.numbers.UuidR
+columnUuid
+summary (Rsummary
+level (Rlevel2
+absolute (2.numbers.AbsoluteFlagsRabsolute,
+
+group_uuid
+ (2.numbers.UuidR	groupUuid
+field_13 (Rfield13"Û
+FormulaRange;
+column_offsets (2.numbers.OffsetRangeRcolumnOffsets5
+row_offsets (2.numbers.OffsetRangeR
+rowOffsets-
+columns (2.numbers.IndexRangeRcolumns'
+rows (2.numbers.IndexRangeRrows
+field_5 (Rfield5"7
+OffsetRange
+first (Rfirst
+last (Rlast"=
+FormulaNames
+names (	Rnames
+field_2 (Rfield2":
+	WebValues-
+values (2.numbers.WebValueListRvalues"7
+WebValueList'
+items (2.numbers.WebValueRitems"\
+WebValue&
+key (2.numbers.WebValueKeyRkey(
+value (2.numbers.CellValueRvalue"s
+WebValueKey
+function (Rfunction
+symbol (	Rsymbol
+	attribute (R	attribute
+date (Rdate"ê
+FormulaHolder!
+uuid (2.numbers.UuidRuuid
+number (Rnumber
+kind (Rkind1
+formulas (2.numbers.FormulaCellsRformulas'
+areas (2.numbers.AreaUsesRareas:
+special_cells (2.numbers.SpecialCellsRspecialCells8
+whole_columns (2.numbers.WholeLinesRwholeColumns2
+
+whole_rows (2.numbers.WholeLinesR	wholeRows7
+name_lookups	 (2.numbers.NameLookupsRnameLookups.
+errors
+ (2.numbers.FormulaErrorsRerrors+
+object (2.numbers.ObjectLinkRobject*
+	main_uuid (2.numbers.UuidRmainUuid:
+cell_records (2.numbers.ObjectLinkListRcellRecords.
+	uuid_uses (2.numbers.UuidUsesRuuidUses:
+area_records (2.numbers.ObjectLinkListRareaRecords@
+spilled_results (2.numbers.SpilledResultsRspilledResults":
+FormulaCells*
+cells (2.numbers.FormulaCellRcells"«
+FormulaCell
+column (Rcolumn
+row (Rrow
+is_circular (R
+isCircular=
+inputs_found_by_calculating (RinputsFoundByCalculating.
+inputs (2.numbers.FormulaInputsRinputs"≥
+FormulaInputs
+rows (Rrows
+columns (Rcolumns
+
+other_rows (R	otherRows#
+other_columns (RotherColumns0
+other_holder_numbers (RotherHolderNumbers"2
+AreaUses&
+areas (2.numbers.AreaUseRareas"^
+AreaUse
+row (Rrow
+column (Rcolumn)
+area (2.numbers.AreaOfHolderRarea"a
+AreaOfHolder#
+holder_number (RholderNumber,
+cells (2.numbers.CellRectangleRcells"”
+SpecialCells-
+	uses_time (2.numbers.CellSetRusesTime1
+uses_chance (2.numbers.CellSetR
+usesChance5
+uses_language (2.numbers.CellSetRusesLanguageA
+uses_address_as_text (2.numbers.CellSetRusesAddressAsText+
+uses_web (2.numbers.CellSetRusesWeb:
+uses_layout (2.numbers.NumberedCellSetsR
+usesLayout"¶
+
+WholeLines,
+cells (2.numbers.WholeLineCellRcells5
+
+table_area (2.numbers.CellRectangleR	tableArea3
+	body_area (2.numbers.CellRectangleRbodyArea"e
+WholeLineCell)
+cell (2.numbers.CellPositionRcell)
+uses (2.numbers.WholeLineUseRuses"â
+WholeLineUse#
+holder_number (RholderNumber)
+includes_headers (RincludesHeaders)
+lines (2.numbers.IndexRangeRlines">
+NameLookups/
+cells (2.numbers.NumberedCellSetsRcells"r
+FormulaErrors2
+states (2.numbers.FormulaErrorStateRstates-
+errors (2.numbers.FormulaErrorRerrors"á
+FormulaErrorState)
+cell (2.numbers.CellPositionRcell
+kind (Rkind3
+source (2.numbers.FormulaErrorSourceRsource"d
+FormulaErrorSource)
+cell (2.numbers.CellPositionRcell#
+holder_number (RholderNumber"ﬁ
+FormulaError)
+cell (2.numbers.CellPositionRcell6
+details (2.numbers.FormulaErrorDetailsRdetails3
+source (2.numbers.FormulaErrorSourceRsource6
+warning (2.numbers.FormulaErrorDetailsRwarning"]
+FormulaErrorDetails
+kind (Rkind2
+values (2.numbers.FormulaErrorValueRvalues"S
+FormulaErrorValue
+name (	Rname
+text (	Rtext
+number (Rnumber"b
+UuidUses(
+uuids (2.numbers.UuidCellsRuuids,
+pairs (2.numbers.UuidUuidCellsRpairs"V
+	UuidCells!
+uuid (2.numbers.UuidRuuid&
+cells (2.numbers.CellSetRcells"\
+UuidUuidCells!
+uuid (2.numbers.UuidRuuid(
+items (2.numbers.UuidCellsRitems"9
+SpilledResults'
+areas (2.numbers.CellAreaRareas"h
+CellArea4
+
+first_cell (2.numbers.CellPositionR	firstCell&
+size (2.numbers.CellCountRsize"9
+	CellCount
+columns (Rcolumns
+rows (Rrows"£
+FormulaCellBlock#
+holder_number (RholderNumber!
+first_column (RfirstColumn
+	first_row (RfirstRow*
+cells (2.numbers.FormulaCellRcells"_
+FormulaAreas#
+holder_number (RholderNumber*
+areas (2.numbers.FormulaAreaRareas"_
+FormulaArea)
+cell (2.numbers.CellPositionRcell%
+area (2.numbers.CellAreaRarea"
+
+Record4011"b
+Formula*
+tokens (2.numbers.TokenListRtokens+
+flags (2.numbers.FormulaFlagsRflags"ç
+FormulaFlags
+field_1 (Rfield1
+field_2 (Rfield2
+field_3 (Rfield3
+field_4 (Rfield4
+in_pivot (RinPivot"Ã
+Rule*
+formula (2.numbers.FormulaRformula
+kind (Rkind
+unit (Runit
+field_4 (Rfield4
+value_token (R
+valueToken
+field_6 (Rfield6
+
+cell_token (R	cellToken"∆
+RuleTest
+kind (Rkind
+unit (Runit
+	direction (R	direction5
+tested_cell (2.numbers.RuleOperandR
+testedCell5
+first_value (2.numbers.RuleOperandR
+firstValue7
+second_value (2.numbers.RuleOperandRsecondValue*
+formula (2.numbers.FormulaRformula!
+is_highlight (RisHighlight"≥
+RuleOperand
+kind (Rkind1
+constant (2.numbers.RuleConstantRconstant%
+cell (2.numbers.RuleCellRcell5
+area_by_uuid (2.numbers.AreaByUuidR
+areaByUuid3
+field_7 (2.numbers.RuleOperandField7Rfield7!
+row_absolute (RrowAbsolute'
+column_absolute	 (RcolumnAbsolute"«
+RuleConstant
+number (Rnumber
+decimal_low (R
+decimalLow!
+decimal_high (RdecimalHigh
+text (	Rtext
+date (Rdate
+duration (Rduration
+field_7 (Rfield7"Í
+RuleCell
+row (Rrow
+column (Rcolumn,
+
+table_uuid (2.numbers.UuidR	tableUuid!
+row_absolute (RrowAbsolute'
+column_absolute (RcolumnAbsolute!
+whole_column (RwholeColumn
+field_7 (Rfield7"E
+RuleOperandField7
+field_2 (Rfield2
+field_3 (Rfield3
+®r
+text_drawing.protonumbersshared.proto"
+	Record219"»
+GalleryPicture&
+field_1 (2.numbers.SizeRfield1
+scale (Rscale'
+image (2.numbers.FileLinkRimage-
+caption (2.numbers.ObjectLinkRcaption 
+description	 (	Rdescription"v
+Caption$
+shape (2.numbers.ShapeRshape1
+	placement (2.numbers.ObjectLinkR	placement
+kind (Rkind"≠
+Shape)
+shape (2.numbers.PlainShapeRshape'
+text (2.numbers.ObjectLinkRtext0
+	text_copy (2.numbers.ObjectLinkRtextCopy
+is_text_box (R	isTextBox"≠
+
+PlainShape3
+	placement (2.numbers.PlacedObjectR	placement)
+style (2.numbers.ObjectLinkRstyle&
+path (2.numbers.ShapePathRpath
+field_6 (Rfield6"„
+PlacedObject$
+frame (2.numbers.FrameRframe+
+parent (2.numbers.ObjectLinkRparent4
+field_3 (2.numbers.PlacedObjectField3Rfield3
+link (	Rlink
+locked (Rlocked-
+comment (2.numbers.ObjectLinkRcomment)
+keep_proportions (RkeepProportions 
+description (	Rdescription)
+title
+ (2.numbers.ObjectLinkRtitle-
+caption (2.numbers.ObjectLinkRcaption!
+title_hidden (RtitleHidden%
+caption_hidden (RcaptionHidden"™
+PlacedObjectField3
+field_1 (Rfield1
+field_2 (Rfield2
+field_3 (Rfield3
+field_4 (Rfield4
+field_5 (Rfield5
+field_6 (Rfield6"æ
+	ShapePath1
+flipped_horizontally (RflippedHorizontally-
+flipped_vertically (RflippedVertically4
+point_shape (2.numbers.PointShapeR
+pointShape7
+number_shape (2.numbers.NumberShapeRnumberShape1
+
+path_shape (2.numbers.PathShapeR	pathShape/
+callout (2.numbers.CalloutShapeRcallout4
+	connector (2.numbers.ConnectorPathR	connector2
+freeform (2.numbers.FreeformShapeRfreeform
+name	 (	Rname"i
+
+PointShape
+kind (Rkind$
+value (2.numbers.PointRvalue!
+size (2.numbers.SizeRsize"Å
+NumberShape
+kind (Rkind
+value (Rvalue!
+size (2.numbers.SizeRsize%
+smooth_corners (RsmoothCorners"Q
+	PathShape!
+size (2.numbers.SizeRsize!
+path (2.numbers.PathRpath"∑
+CalloutShape!
+size (2.numbers.SizeRsize)
+tail_tip (2.numbers.PointRtailTip
+	tail_size (RtailSize#
+corner_radius (RcornerRadius
+field_5 (Rfield5"ä
+ConnectorPath&
+path (2.numbers.PathShapeRpath
+has_corners (R
+hasCorners
+field_3 (Rfield3
+field_4 (Rfield4"]
+FreeformShape)
+path (2.numbers.FreeformPathRpath!
+size (2.numbers.SizeRsize"S
+FreeformPath+
+nodes (2.numbers.FreeformNodeRnodes
+closed (Rclosed"¢
+FreeformNode'
+field_1 (2.numbers.PointRfield1'
+field_2 (2.numbers.PointRfield2'
+field_3 (2.numbers.PointRfield3
+field_4 (Rfield4"d
+CaptionPlacement(
+point_of_caption (RpointOfCaption&
+point_of_object (RpointOfObject"„
+Text
+kind (Rkind:
+style_register (2.numbers.ObjectLinkRstyleRegister
+text (	Rtext
+field_4 (Rfield4B
+paragraph_styles (2.numbers.TextObjectRunsRparagraphStyles8
+list_levels (2.numbers.TextNumberRunsR
+listLevels8
+list_styles (2.numbers.TextObjectRunsR
+listStylesB
+character_styles (2.numbers.TextObjectRunsRcharacterStyles:
+page_numbers	 (2.numbers.TextObjectRunsRpageNumbers
+field_10
+ (Rfield10/
+fields (2.numbers.TextObjectRunsRfieldsE
+list_start_numbers (2.numbers.TextNumberRunsRlistStartNumbers5
+	languages (2.numbers.TextStringRunsR	languages2
+field_20 (2.numbers.TextStringRunsRfield203
+comments (2.numbers.TextObjectRunsRcomments2
+field_24 (2.numbers.TextNumberRunsRfield24?
+drop_cap_styles (2.numbers.TextObjectRunsRdropCapStyles"<
+TextObjectRuns*
+runs (2.numbers.TextObjectRunRruns"R
+TextObjectRun
+start (Rstart+
+object (2.numbers.ObjectLinkRobject"<
+TextNumberRuns*
+runs (2.numbers.TextNumberRunRruns"V
+TextNumberRun
+start (Rstart
+number (Rnumber
+field_3 (Rfield3"<
+TextStringRuns*
+runs (2.numbers.TextStringRunRruns"9
+TextStringRun
+start (Rstart
+text (	Rtext"Ü
+CharacterStyle&
+info (2.numbers.StyleInfoRinfo#
+changed_count
+ (RchangedCount'
+text (2.numbers.TextFormatRtext"ˆ	
+
+TextFormat
+bold (Rbold
+italic (Ritalic
+	font_size (RfontSize
+	font_name (	RfontName$
+color (2.numbers.ColorRcolor(
+language_is_none (RlanguageIsNone
+language	 (	Rlanguage
+script
+ (Rscript
+	underline (R	underline$
+strikethrough (Rstrikethrough&
+capitalization (Rcapitalization%
+baseline_shift (RbaselineShift
+field_15 (Rfield15
+	ligatures (R	ligatures$
+shadow_is_none (RshadowIsNone'
+shadow (2.numbers.ShadowRshadow
+field_22 (Rfield22
+field_24 (Rfield24,
+background_is_none (RbackgroundIsNone.
+
+background (2.numbers.ColorR
+background+
+character_spacing (RcharacterSpacing
+field_28 (Rfield28)
+field_29 (2.numbers.ColorRfield29
+field_30 (Rfield30
+field_31 (Rfield31
+field_32  (Rfield32/
+font_feature_is_none! (RfontFeatureIsNone7
+font_feature" (2.numbers.FontFeatureRfontFeature
+field_35# (Rfield35
+field_36$ (Rfield36
+field_38& (Rfield38
+field_40( (Rfield40
+field_41) (Rfield41&
+outline_is_none+ (RoutlineIsNone)
+outline, (2.numbers.StrokeRoutline,
+
+color_fill. (2.numbers.FillR	colorFill
+field_47/ (Rfield47";
+FontFeature
+kind (Rkind
+setting (Rsetting"æ
+ParagraphStyle&
+info (2.numbers.StyleInfoRinfo#
+changed_count
+ (RchangedCount'
+text (2.numbers.TextFormatRtext6
+	paragraph (2.numbers.ParagraphFormatR	paragraph"›
+ParagraphFormat
+	alignment (R	alignment+
+decimal_character (	RdecimalCharacter0
+default_tab_distance (RdefaultTabDistance,
+background_is_none (RbackgroundIsNone.
+
+background (2.numbers.ColorR
+background*
+first_line_indent (RfirstLineIndent
+	hyphenate (R	hyphenate
+field_9	 (Rfield9$
+keep_with_next
+ (RkeepWithNext
+left_indent (R
+leftIndent7
+line_spacing (2.numbers.LineSpacingRlineSpacing
+field_14 (Rfield14
+field_15 (Rfield15)
+field_17 (2.numbers.PointRfield17
+field_18 (Rfield18!
+right_indent (RrightIndent
+space_after (R
+spaceAfter!
+space_before (RspaceBefore!
+tabs (2.numbers.TabsRtabs
+field_26 (Rfield26
+field_27 (Rfield27
+field_28 (Rfield28$
+border_is_none (RborderIsNone'
+border  (2.numbers.StrokeRborder+
+list_style_is_none' (RlistStyleIsNone2
+
+list_style( (2.numbers.ObjectLinkR	listStyle
+field_41) (Rfield41
+field_43+ (Rfield43
+field_44, (Rfield44
+field_45- (Rfield45
+field_46. (Rfield46"9
+LineSpacing
+kind (Rkind
+amount (Ramount"(
+Tabs 
+tabs (2.numbers.TabRtabs"W
+Tab
+position (Rposition
+	alignment (R	alignment
+leader (	Rleader"⁄
+	ListStyle&
+info (2.numbers.StyleInfoRinfo#
+changed_count
+ (RchangedCount
+
+mark_kinds (R	markKinds!
+text_indents (RtextIndents!
+mark_indents (RmarkIndents4
+
+mark_sizes (2.numbers.ListMarkSizeR	markSizes#
+number_styles (RnumberStyles
+marks (	Rmarks*
+images (2.numbers.ListImageRimages"
+color_is_none (RcolorIsNone$
+color (2.numbers.ColorRcolor
+field_22 (Rfield22
+field_25 (Rfield25"d
+ListMarkSize
+scale (Rscale%
+baseline_shift (RbaselineShift
+field_3 (Rfield3"2
+	ListImage%
+file (2.numbers.FileLinkRfile"ô
+
+ShapeStyle+
+base (2.numbers.BaseShapeStyleRbase#
+changed_count
+ (RchangedCount9
+text_layout (2.numbers.ShapeTextLayoutR
+textLayout"ã
+BaseShapeStyle&
+info (2.numbers.StyleInfoRinfo#
+changed_count
+ (RchangedCount,
+format (2.numbers.ShapeFormatRformat"±
+ShapeFormat!
+fill (2.numbers.FillRfill'
+stroke (2.numbers.StrokeRstroke
+opacity (Ropacity'
+shadow (2.numbers.ShadowRshadow3
+
+reflection (2.numbers.ReflectionR
+reflection,
+end_mark (2.numbers.LineMarkRendMark0
+
+start_mark (2.numbers.LineMarkR	startMark"&
+
+Reflection
+opacity (Ropacity"ú
+LineMark!
+path (2.numbers.PathRpath
+field_2 (Rfield2'
+field_3 (2.numbers.PointRfield3
+field_4 (Rfield4
+name (	Rname"≥
+ShapeTextLayout"
+shrink_to_fit (RshrinkToFit-
+vertical_alignment (RverticalAlignment/
+columns (2.numbers.ShapeColumnsRcolumns*
+padding (2.numbers.PaddingRpadding
+field_7 (Rfield7<
+paragraph_style
+ (2.numbers.ObjectLinkRparagraphStyle
+field_11 (Rfield11"8
+ShapeColumns(
+even (2.numbers.EvenColumnsReven"5
+EvenColumns
+count (Rcount
+gap (Rgap"P
+TextComment-
+comment (2.numbers.ObjectLinkRcomment
+uuid (	Ruuid"V
+PlaceholderText*
+info (2.numbers.TextFieldInfoRinfo
+field_2 (Rfield2"<
+TextFieldInfo
+uuid (	Ruuid
+field_2 (Rfield2"H
+TextLink*
+info (2.numbers.TextFieldInfoRinfo
+url (	Rurl"ì
+	DateField*
+info (2.numbers.TextFieldInfoRinfo
+pattern (	Rpattern
+locale (	Rlocale
+date_length (R
+dateLength
+field_5 (Rfield5
+field_6 (Rfield6
+field_7 (Rfield7!
+date (2.numbers.DateRdate
+field_10
+ (Rfield10"v
+
+PageNumber*
+info (2.numbers.TextFieldInfoRinfo
+field_2 (Rfield2#
+number_format (	RnumberFormat"›
+Image3
+	placement (2.numbers.PlacedObjectR	placement)
+style (2.numbers.ObjectLinkRstyle!
+size (2.numbers.SizeRsize'
+mask (2.numbers.ObjectLinkRmask%
+is_placeholder (RisPlaceholder2
+original_size	 (2.numbers.SizeRoriginalSize%
+cutout
+ (2.numbers.PathRcutout%
+file (2.numbers.FileLinkRfile0
+
+small_file (2.numbers.FileLinkR	smallFile,
+svg_file (2.numbers.FileLinkRsvgFile;
+adjustments (2.numbers.ImageAdjustmentsRadjustments
+field_18 (Rfield186
+visible_outline (2.numbers.PathRvisibleOutline,
+field_23 (2.numbers.FileLinkRfield23:
+equation_texte (2.numbers.EquationTextRequationText+
+equation_baselinef (RequationBaseline
+equationg (	Requation+
+gallery» (2.numbers.GalleryRgallery/
+	web_video¨ (2.numbers.WebVideoRwebVideo"ù
+ImageAdjustments
+exposure (Rexposure
+
+saturation (R
+saturation
+contrast (Rcontrast
+
+highlights (R
+highlights
+shadows (Rshadows
+	sharpness (R	sharpness
+denoise (Rdenoise 
+temperature (Rtemperature
+tint	 (Rtint!
+bottom_level
+ (RbottomLevel
+	top_level (RtopLevel
+gamma (Rgamma
+enhance (Renhance
+field_14 (Rfield14"H
+EquationText
+	font_size (RfontSize
+	font_name (	RfontName"Ç
+Gallery/
+pictures (2.numbers.ObjectLinkRpictures
+field_2 (Rfield2-
+caption (2.numbers.ObjectLinkRcaption"G
+WebVideo
+url (	Rurl)
+poster (2.numbers.FileLinkRposter"h
+	ImageMask3
+	placement (2.numbers.PlacedObjectR	placement&
+path (2.numbers.ShapePathRpath"ø
+Movie3
+	placement (2.numbers.PlacedObjectR	placement
+
+trim_start (R	trimStart
+trim_end (RtrimEnd
+field_5 (Rfield5
+volume (Rvolume
+is_sound	 (RisSound
+field_13 (Rfield13%
+file (2.numbers.FileLinkRfile)
+poster (2.numbers.FileLinkRposter
+field_18 (Rfield18)
+style (2.numbers.ObjectLinkRstyle!
+size (2.numbers.SizeRsize2
+original_size (2.numbers.SizeRoriginalSize
+field_23 (Rfield23
+loop (Rloop
+field_28 (Rfield28'
+model» (2.numbers.Model3DRmodel"ÿ
+Model3D%
+file (2.numbers.FileLinkRfile
+field_2 (Rfield2!
+turn (2.numbers.TurnRturn(
+frame (2.numbers.RectangleRframe
+field_6 (Rfield6'
+outline (2.numbers.PathRoutline"Q
+Turn
+angle_1 (Rangle1
+angle_2 (Rangle2
+angle_3 (Rangle3"ô
+Group3
+	placement (2.numbers.PlacedObjectR	placement/
+children (2.numbers.ObjectLinkRchildren*
+drawingd (2.numbers.DrawingRdrawing"#
+Drawing
+opacity (Ropacity"ﬁ
+	Connector)
+shape (2.numbers.PlainShapeRshape)
+first (2.numbers.ObjectLinkRfirst+
+second (2.numbers.ObjectLinkRsecond&
+field_4 (2.numbers.UuidRfield4&
+field_5 (2.numbers.UuidRfield5"á
+
+ImageStyle&
+info (2.numbers.StyleInfoRinfo#
+changed_count
+ (RchangedCount,
+format (2.numbers.ImageFormatRformat"Æ
+ImageFormat'
+stroke (2.numbers.StrokeRstroke
+opacity (Ropacity'
+shadow (2.numbers.ShadowRshadow3
+
+reflection (2.numbers.ReflectionR
+reflection":
+
+Record3045,
+field_1 (2.numbers.ObjectLinkRfield1"0
+Guides&
+guides (2.numbers.GuideRguides"?
+Guide
+vertical (Rvertical
+position (Rposition"ø
+Comment
+text (	Rtext!
+date (2.numbers.DateRdate+
+author (2.numbers.ObjectLinkRauthor-
+replies (2.numbers.ObjectLinkRreplies!
+uuid (2.numbers.UuidRuuid":
+
+Record3061,
+field_2 (2.numbers.ObjectLinkRfield2"ﬂ
+
+Record3091'
+field_1 (2.numbers.ColorRfield1
+field_2 (Rfield2
+field_3 (Rfield3
+field_4 (Rfield4
+field_5 (Rfield5
+field_6 (Rfield6
+field_7 (Rfield7
+field_8 (Rfield8
+field_9	 (Rfield9
+field_10
+ (Rfield10
+field_11 (Rfield11)
+field_12 (2.numbers.ColorRfield12)
+field_13 (2.numbers.ColorRfield13)
+field_14 (2.numbers.ColorRfield14)
+field_15 (2.numbers.ColorRfield15"
+	NoCaption"∑
+DropCapStyle&
+info (2.numbers.StyleInfoRinfo#
+changed_count
+ (RchangedCount'
+text (2.numbers.TextFormatRtext1
+drop_cap (2.numbers.DropCapFormatRdropCap"°
+DropCapFormat.
+layout (2.numbers.DropCapLayoutRlayout2
+shape_stroke (2.numbers.StrokeRshapeStroke,
+
+shape_fill (2.numbers.FillR	shapeFill"Ω
+DropCapLayout
+field_1 (Rfield1
+
+line_count (R	lineCount*
+raised_line_count (RraisedLineCount
+field_6 (Rfield6
+	has_shape (RhasShape'
+character_count
+ (RcharacterCount
+field_11 (Rfield11
+padding (Rpadding
+field_13 (Rfield13
+field_14 (Rfield14
+˛™
+charts.protonumberscalculation.protoshared.prototext_drawing.proto"æ
+ChartPreset4
+chart_style (2.numbers.ObjectLinkR
+chartStyle6
+legend_style (2.numbers.ObjectLinkRlegendStyle?
+value_axis_styles (2.numbers.ObjectLinkRvalueAxisStylesC
+category_axis_style (2.numbers.ObjectLinkRcategoryAxisStyle8
+series_styles (2.numbers.ObjectLinkRseriesStyles>
+paragraph_styles (2.numbers.ObjectLinkRparagraphStyles
+uuid (Ruuid-
+moreêN (2.numbers.ChartPresetMoreRmore"X
+ChartPresetMoreE
+reference_line_style (2.numbers.ObjectLinkRreferenceLineStyle"i
+ChartObject3
+	placement (2.numbers.PlacedObjectR	placement%
+chartêN (2.numbers.ChartRchart"ü
+Chart
+kind (Rkind
+field_2 (Rfield2&
+area (2.numbers.RectangleRarea+
+preset (2.numbers.ObjectLinkRpreset
+field_5 (Rfield5&
+data (2.numbers.ChartDataRdata/
+formulas (2.numbers.ObjectLinkRformulas)
+style	 (2.numbers.ObjectLinkRstyle/
+settings
+ (2.numbers.ObjectLinkRsettings6
+legend_style (2.numbers.ObjectLinkRlegendStyle<
+legend_settings (2.numbers.ObjectLinkRlegendSettings?
+value_axis_styles (2.numbers.ObjectLinkRvalueAxisStylesC
+value_axis_settings (2.numbers.ObjectLinkRvalueAxisSettingsC
+category_axis_style (2.numbers.ObjectLinkRcategoryAxisStyleI
+category_axis_settings (2.numbers.ObjectLinkRcategoryAxisSettingsC
+series_theme_styles (2.numbers.ObjectLinkRseriesThemeStyles;
+series_styles (2.numbers.NumberedLinksRseriesStyles?
+series_settings (2.numbers.NumberedLinksRseriesSettings>
+paragraph_styles (2.numbers.ObjectLinkRparagraphStyles
+field_21 (Rfield21
+field_22 (Rfield22
+field_24 (Rfield24 
+field_10002íN (R
+field10002F
+reference_linesïN (2.numbers.ChartReferenceLinesRreferenceLines 
+field_10023ßN (R
+field10023 
+field_10024®N (R
+field10024 
+field_10026™N (R
+field10026 
+field_10027´N (R
+field10027 
+field_10028¨N (R
+field10028 
+field_10029≠N (R
+field100290
+formatsÆN (2.numbers.ChartFormatsRformats"∂
+	ChartData!
+series_names (	RseriesNames%
+category_names (	RcategoryNames0
+series (2.numbers.ChartDataSeriesRseries-
+uuids (2.numbers.ChartDataUuidsRuuids"B
+ChartDataSeries/
+values (2.numbers.ChartDataValueRvalues"X
+ChartDataValue
+number (Rnumber
+duration (Rduration
+date (Rdate"x
+ChartDataUuids.
+series (2.numbers.ChartDataUuidRseries6
+
+categories (2.numbers.ChartDataUuidR
+categories"9
+ChartDataUuid
+uuid (	Ruuid
+index (Rindex"Q
+NumberedLinks
+count (Rcount*
+items (2.numbers.IndexedLinkRitems"º
+ChartReferenceLines1
+lines (2.numbers.AxisReferenceLinesRlines8
+styles (2 .numbers.AxisReferenceLineStylesRstyles8
+default_style (2.numbers.ObjectLinkRdefaultStyle"q
+AxisReferenceLines)
+axis (2.numbers.ChartAxisKeyRaxis0
+items (2.numbers.ReferenceLineItemRitems"8
+ChartAxisKey
+kind (Rkind
+index (Rindex"g
+ReferenceLineItem/
+settings (2.numbers.ObjectLinkRsettings!
+uuid (2.numbers.UuidRuuid"r
+AxisReferenceLineStyles)
+axis (2.numbers.ChartAxisKeyRaxis,
+items (2.numbers.NumberedLinksRitems"Œ
+ChartFormats<
+axis_formats (2.numbers.AxisNumberFormatRaxisFormatsB
+series_formats (2.numbers.SeriesNumberFormatRseriesFormats<
+default_format (2.numbers.NumberFormatRdefaultFormat"l
+AxisNumberFormat)
+axis (2.numbers.ChartAxisKeyRaxis-
+format (2.numbers.NumberFormatRformat"f
+SeriesNumberFormat!
+series_index (RseriesIndex-
+format (2.numbers.NumberFormatRformat"Ö
+
+ChartStyle&
+info (2.numbers.StyleInfoRinfo-
+formatêN (2.numbers.ChartFormatRformat 
+field_10001ëN (R
+field10001"ø
+ChartFormat
+field_1 (Rfield17
+area_lights_3d (2.numbers.LightSetRareaLights3d5
+bar_lights_3d (2.numbers.LightSetRbarLights3d;
+column_lights_3d (2.numbers.LightSetRcolumnLights3d5
+any_lights_3d (2.numbers.LightSetRanyLights3d7
+line_lights_3d (2.numbers.LightSetRlineLights3d5
+pie_lights_3d (2.numbers.LightSetRpieLights3d&
+field_8 (2.numbers.FillRfield8
+field_10
+ (Rfield10*
+field_11 (2.numbers.ShadowRfield11'
+border (2.numbers.StrokeRborder
+field_13 (Rfield13-
+
+background (2.numbers.FillR
+background
+field_15 (Rfield15
+
+column_gap (R	columnGap!
+category_gap (RcategoryGap
+show_border (R
+showBorder(
+title_text_style (RtitleTextStyle
+field_21 (Rfield21
+field_30 (Rfield30
+field_31 (Rfield31
+field_32  (Rfield320
+column_corner_radiusz (RcolumnCornerRadius
+	field_123{ (Rfield123"F
+LightSet
+name (	Rname&
+lights (2.numbers.LightRlights"†
+Light
+name (	Rname(
+field_2 (2.numbers.VectorRfield2(
+field_3 (2.numbers.VectorRfield3(
+field_4 (2.numbers.VectorRfield4
+field_5 (Rfield5(
+field_6 (2.numbers.VectorRfield6
+field_7 (Rfield7
+field_8 (Rfield8-
+field_9	 (2.numbers.LightField9Rfield9/
+field_10
+ (2.numbers.LightField9Rfield100
+field_11 (2.numbers.LightField11Rfield11"@
+Vector
+x (Rx
+y (Ry
+z (Rz
+w (Rw"7
+LightField9(
+field_1 (2.numbers.VectorRfield1"î
+LightField11(
+field_1 (2.numbers.VectorRfield1(
+field_2 (2.numbers.VectorRfield2
+field_3 (Rfield3
+field_4 (Rfield4"m
+ChartSettings&
+info (2.numbers.StyleInfoRinfo4
+valuesêN (2.numbers.ChartSettingValuesRvalues"ê	
+ChartSettingValues
+field_1 (Rfield1
+field_2 (Rfield2
+field_3 (Rfield30
+rotation_3d (2.numbers.VectorR
+rotation3d3
+area_scale_3d (2.numbers.VectorRareaScale3d1
+bar_scale_3d (2.numbers.VectorR
+barScale3d7
+column_scale_3d (2.numbers.VectorRcolumnScale3d1
+any_scale_3d (2.numbers.VectorR
+anyScale3d3
+line_scale_3d	 (2.numbers.VectorRlineScale3d1
+pie_scale_3d
+ (2.numbers.VectorR
+pieScale3d*
+field_11 (2.numbers.VectorRfield11&
+pie_start_angle (RpieStartAngle
+show_legend (R
+showLegend
+
+show_title (R	showTitle*
+skip_hidden_cells (RskipHiddenCells
+title (	Rtitle
+field_24 (Rfield24
+field_25 (Rfield25&
+donut_hole_size (RdonutHoleSize
+field_28 (Rfield28*
+radar_start_angle (RradarStartAngle!
+total_labels (RtotalLabels
+field_31 (Rfield310
+field_32  (2.numbers.NumberFormatRfield320
+field_33! (2.numbers.NumberFormatRfield330
+field_34" (2.numbers.NumberFormatRfield34
+	field_111o (Rfield111
+	field_119w (Rfield119
+	field_120x (Rfield120
+	field_121y (Rfield121"e
+LegendStyle&
+info (2.numbers.StyleInfoRinfo.
+formatêN (2.numbers.LegendFormatRformat"ª
+LegendFormat!
+fill (2.numbers.FillRfill
+
+text_style (R	textStyle
+field_3 (Rfield3'
+shadow (2.numbers.ShadowRshadow'
+stroke (2.numbers.StrokeRstroke"a
+LegendSettings&
+info (2.numbers.StyleInfoRinfo'
+valuesêN (2.numbers.EmptyRvalues"É
+	AxisStyle&
+info (2.numbers.StyleInfoRinfo,
+formatêN (2.numbers.AxisFormatRformat 
+field_10001ëN (R
+field10001"ø
+
+AxisFormat
+field_1 (Rfield1
+field_2 (Rfield2(
+field_3 (2.numbers.StrokeRfield3(
+field_4 (2.numbers.StrokeRfield4
+field_5 (Rfield59
+category_label_text_style (RcategoryLabelTextStyle
+field_7 (Rfield73
+value_label_text_style (RvalueLabelTextStyle0
+category_label_angle	 (RcategoryLabelAngle*
+value_label_angle (RvalueLabelAngle
+field_12 (Rfield12
+field_13 (Rfield13*
+field_14 (2.numbers.ShadowRfield14*
+field_15 (2.numbers.ShadowRfield15>
+category_gridlines (2.numbers.StrokeRcategoryGridlines8
+value_gridlines (2.numbers.StrokeRvalueGridlines
+field_18 (Rfield18
+field_19 (Rfield19*
+field_20 (2.numbers.ShadowRfield20*
+field_21 (2.numbers.ShadowRfield21I
+category_minor_gridlines (2.numbers.StrokeRcategoryMinorGridlinesC
+value_minor_gridlines (2.numbers.StrokeRvalueMinorGridlines,
+show_category_line (RshowCategoryLine&
+show_value_line (RshowValueLine
+field_26 (Rfield266
+show_category_gridlines (RshowCategoryGridlines0
+show_value_gridlines (RshowValueGridlines7
+show_category_tick_marks (RshowCategoryTickMarks1
+show_value_tick_marks (RshowValueTickMarks
+field_31 (Rfield31A
+show_category_minor_gridlines  (RshowCategoryMinorGridlines;
+show_value_minor_gridlines! (RshowValueMinorGridlines
+field_34" (Rfield34
+field_35# (Rfield355
+category_tick_mark_kind$ (RcategoryTickMarkKind/
+value_tick_mark_kind% (RvalueTickMarkKind
+field_38& (Rfield38
+field_39' (Rfield39
+field_40( (Rfield40
+field_41) (Rfield41
+field_44, (Rfield44"Ø
+AxisSettings&
+info (2.numbers.StyleInfoRinfo3
+valuesêN (2.numbers.AxisSettingValuesRvalues 
+field_10001ëN (R
+field10001 
+field_10002íN (R
+field10002"Ÿ
+AxisSettingValues
+field_1 (Rfield18
+value_format (2.numbers.NumberFormatRvalueFormat*
+value_format_kind (RvalueFormatKind
+field_4 (Rfield4
+steps (Rsteps
+minor_steps (R
+minorSteps
+field_7 (Rfield7
+scale (Rscale0
+show_category_labels	 (RshowCategoryLabels
+field_10
+ (Rfield10*
+show_value_labels (RshowValueLabels
+field_12 (Rfield12.
+show_category_title (RshowCategoryTitle(
+show_value_title (RshowValueTitle%
+category_title (	RcategoryTitle
+value_title (	R
+valueTitle.
+maximum (2.numbers.ChartNumberRmaximum.
+minimum (2.numbers.ChartNumberRminimum
+field_19 (Rfield196
+date_format (2.numbers.NumberFormatR
+dateFormat>
+duration_format (2.numbers.NumberFormatRdurationFormat?
+date_format_copy (2.numbers.NumberFormatRdateFormatCopy
+field_23 (Rfield23A
+value_format_copy* (2.numbers.NumberFormatRvalueFormatCopy"(
+ErrorBarValues
+values (Rvalues"#
+ChartNumber
+value (Rvalue"©
+SeriesStyle&
+info (2.numbers.StyleInfoRinfo.
+formatêN (2.numbers.SeriesFormatRformat 
+field_10001ëN (R
+field10001 
+field_10002íN (R
+field10002"‹+
+SeriesFormatC
+value_error_bar_end (2.numbers.ChartSymbolRvalueErrorBarEndI
+category_error_bar_end (2.numbers.ChartSymbolRcategoryErrorBarEnd&
+field_3 (2.numbers.FillRfield3D
+value_error_bar_stroke (2.numbers.StrokeRvalueErrorBarStrokeJ
+category_error_bar_stroke (2.numbers.StrokeRcategoryErrorBarStroke/
+area_fill_3d (2.numbers.FillR
+areaFill3d-
+bar_fill_3d (2.numbers.FillR	barFill3d3
+column_fill_3d (2.numbers.FillRcolumnFill3d/
+line_fill_3d	 (2.numbers.FillR
+lineFill3d-
+pie_fill_3d
+ (2.numbers.FillR	pieFill3d*
+	area_fill (2.numbers.FillRareaFill(
+bar_fill (2.numbers.FillRbarFill.
+column_fill (2.numbers.FillR
+columnFill*
+	line_fill (2.numbers.FillRlineFill5
+mixed_area_fill (2.numbers.FillRmixedAreaFill9
+mixed_column_fill (2.numbers.FillRmixedColumnFill(
+pie_fill (2.numbers.FillRpieFill>
+area_inside_label_text_style (RareaInsideLabelTextStyleB
+column_inside_label_text_style (RcolumnInsideLabelTextStyle<
+any_inside_label_text_style (RanyInsideLabelTextStyle>
+line_inside_label_text_style (RlineInsideLabelTextStyle@
+mixed_inside_label_text_style (RmixedInsideLabelTextStyle<
+pie_inside_label_text_style (RpieInsideLabelTextStyle
+any_opacity (R
+anyOpacity@
+area_outside_label_text_style (RareaOutsideLabelTextStyleD
+column_outside_label_text_style (RcolumnOutsideLabelTextStyle>
+any_outside_label_text_style (RanyOutsideLabelTextStyleB
+mixed_outside_label_text_style (RmixedOutsideLabelTextStyle>
+pie_outside_label_text_style (RpieOutsideLabelTextStyle5
+area_shadow_3d (2.numbers.ShadowRareaShadow3d3
+bar_shadow_3d (2.numbers.ShadowRbarShadow3d9
+column_shadow_3d  (2.numbers.ShadowRcolumnShadow3d5
+line_shadow_3d! (2.numbers.ShadowRlineShadow3d3
+pie_shadow_3d" (2.numbers.ShadowRpieShadow3d0
+area_shadow# (2.numbers.ShadowR
+areaShadow4
+column_shadow$ (2.numbers.ShadowRcolumnShadow4
+bubble_shadow% (2.numbers.ShadowRbubbleShadow0
+line_shadow' (2.numbers.ShadowR
+lineShadow;
+mixed_area_shadow( (2.numbers.ShadowRmixedAreaShadow?
+mixed_column_shadow) (2.numbers.ShadowRmixedColumnShadow;
+mixed_line_shadow* (2.numbers.ShadowRmixedLineShadow.
+
+pie_shadow+ (2.numbers.ShadowR	pieShadow6
+scatter_shadow, (2.numbers.ShadowRscatterShadow0
+area_stroke- (2.numbers.StrokeR
+areaStroke4
+column_stroke. (2.numbers.StrokeRcolumnStroke4
+bubble_stroke/ (2.numbers.StrokeRbubbleStroke0
+line_stroke0 (2.numbers.StrokeR
+lineStroke;
+mixed_area_stroke1 (2.numbers.StrokeRmixedAreaStroke?
+mixed_column_stroke2 (2.numbers.StrokeRmixedColumnStroke;
+mixed_line_stroke3 (2.numbers.StrokeRmixedLineStroke.
+
+pie_stroke4 (2.numbers.StrokeR	pieStroke6
+scatter_stroke5 (2.numbers.StrokeRscatterStroke7
+area_symbol_fill6 (2.numbers.FillRareaSymbolFill;
+bubble_symbol_fill7 (2.numbers.FillRbubbleSymbolFill7
+line_symbol_fill8 (2.numbers.FillRlineSymbolFillB
+mixed_area_symbol_fill9 (2.numbers.FillRmixedAreaSymbolFillB
+mixed_line_symbol_fill: (2.numbers.FillRmixedLineSymbolFill=
+scatter_symbol_fill; (2.numbers.FillRscatterSymbolFill
+field_60< (Rfield60
+field_61= (Rfield61
+field_62> (Rfield62
+field_64@ (Rfield64
+field_65A (Rfield65
+field_66B (Rfield66
+field_67C (Rfield67
+field_68D (Rfield68
+field_69E (Rfield69(
+area_symbol_sizeF (RareaSymbolSize(
+line_symbol_sizeG (RlineSymbolSize3
+mixed_area_symbol_sizeH (RmixedAreaSymbolSize3
+mixed_line_symbol_sizeI (RmixedLineSymbolSize.
+scatter_symbol_sizeJ (RscatterSymbolSize=
+area_symbol_strokeK (2.numbers.StrokeRareaSymbolStrokeA
+bubble_symbol_strokeL (2.numbers.StrokeRbubbleSymbolStroke=
+line_symbol_strokeM (2.numbers.StrokeRlineSymbolStrokeH
+mixed_area_symbol_strokeN (2.numbers.StrokeRmixedAreaSymbolStrokeH
+mixed_line_symbol_strokeO (2.numbers.StrokeRmixedLineSymbolStrokeC
+scatter_symbol_strokeP (2.numbers.StrokeRscatterSymbolStroke
+field_81Q (Rfield81
+field_82R (Rfield82
+field_83S (Rfield83
+field_84T (Rfield84*
+field_85U (2.numbers.ShadowRfield85;
+trend_line_strokeV (2.numbers.StrokeRtrendLineStroke
+field_87W (Rfield872
+column_label_positionX (RcolumnLabelPosition
+field_90Z (Rfield90
+field_91[ (Rfield91
+field_92\ (Rfield92
+field_93] (Rfield93
+field_94^ (Rfield94
+field_95_ (Rfield95
+field_96` (Rfield96
+field_97a (Rfield97
+field_98b (Rfield98
+field_99c (Rfield99
+	field_100d (Rfield100-
+	field_128Ä (2.numbers.StrokeRfield128A
+donut_inside_label_text_styleò (RdonutInsideLabelTextStyleC
+donut_outside_label_text_styleô (RdonutOutsideLabelTextStyle-
+
+radar_fill• (2.numbers.FillR	radarFillA
+radar_inside_label_text_styleß (RradarInsideLabelTextStyleC
+radar_outside_label_text_style® (RradarOutsideLabelTextStyle3
+radar_shadow© (2.numbers.ShadowRradarShadow3
+radar_stroke¨ (2.numbers.StrokeRradarStroke:
+radar_symbol_fillØ (2.numbers.FillRradarSymbolFill
+	field_177± (Rfield177
+	field_179≥ (Rfield179+
+radar_symbol_sizeµ (RradarSymbolSize@
+radar_symbol_stroke∑ (2.numbers.StrokeRradarSymbolStroke
+	field_185π (Rfield185
+	field_188º (Rfield188
+	field_189Ω (Rfield189"ô
+ChartSymbol!
+path (2.numbers.PathRpath
+field_2 (Rfield2!
+size (2.numbers.SizeRsize
+field_4 (Rfield4
+name (	Rname"’
+SeriesSettings&
+info (2.numbers.StyleInfoRinfo5
+valuesêN (2.numbers.SeriesSettingValuesRvalues 
+field_10001ëN (R
+field10001 
+field_10002íN (R
+field10002 
+field_10003ìN (R
+field10003"˝
+SeriesSettingValues
+field_1 (Rfield1Q
+value_error_bar_own_minus (2.numbers.ErrorBarValuesRvalueErrorBarOwnMinusW
+category_error_bar_own_minus (2.numbers.ErrorBarValuesRcategoryErrorBarOwnMinusO
+value_error_bar_own_plus (2.numbers.ErrorBarValuesRvalueErrorBarOwnPlusU
+category_error_bar_own_plus (2.numbers.ErrorBarValuesRcategoryErrorBarOwnPlus1
+value_error_bar_fixed (RvalueErrorBarFixed7
+category_error_bar_fixed (RcategoryErrorBarFixed5
+value_error_bar_percent (RvalueErrorBarPercent;
+category_error_bar_percent	 (RcategoryErrorBarPercent9
+value_error_bar_direction
+ (RvalueErrorBarDirection?
+category_error_bar_direction (RcategoryErrorBarDirection;
+value_error_bar_deviations (RvalueErrorBarDeviationsA
+category_error_bar_deviations (RcategoryErrorBarDeviations/
+value_error_bar_kind (RvalueErrorBarKind5
+category_error_bar_kind (RcategoryErrorBarKind
+field_16 (Rfield16#
+bubble_curved (RbubbleCurved
+line_curved (R
+lineCurved*
+mixed_line_curved (RmixedLineCurved%
+scatter_curved (RscatterCurved?
+any_label_format (2.numbers.NumberFormatRanyLabelFormat?
+pie_label_format (2.numbers.NumberFormatRpieLabelFormat1
+any_label_format_kind (RanyLabelFormatKind1
+pie_label_format_kind (RpieLabelFormatKind0
+field_25 (2.numbers.NumberFormatRfield25
+type (Rtype1
+show_value_error_bars (RshowValueErrorBars7
+show_category_error_bars (RshowCategoryErrorBars*
+scatter_show_line (RscatterShowLine
+field_30 (Rfield30&
+pie_name_labels (RpieNameLabels(
+area_show_symbol  (RareaShowSymbol(
+line_show_symbol! (RlineShowSymbol3
+mixed_area_show_symbol" (RmixedAreaShowSymbol3
+mixed_line_show_symbol# (RmixedLineShowSymbol.
+scatter_show_symbol$ (RscatterShowSymbol&
+show_trend_line% (RshowTrendLine*
+area_value_labels& (RareaValueLabels.
+column_value_labels' (RcolumnValueLabels.
+bubble_value_labels( (RbubbleValueLabels
+field_41) (Rfield41*
+line_value_labels* (RlineValueLabels,
+mixed_value_labels+ (RmixedValueLabels(
+pie_value_labels, (RpieValueLabels0
+scatter_value_labels- (RscatterValueLabels
+field_46. (Rfield46
+area_symbol/ (R
+areaSymbol
+line_symbol0 (R
+lineSymbol*
+mixed_area_symbol1 (RmixedAreaSymbol*
+mixed_line_symbol2 (RmixedLineSymbol%
+scatter_symbol3 (RscatterSymbol
+field_524 (Rfield52
+field_535 (Rfield53(
+trend_line_label6 (	RtrendLineLabel(
+trend_line_order7 (RtrendLineOrder*
+trend_line_period8 (RtrendLinePeriod
+field_579 (Rfield57
+field_58: (Rfield587
+show_trend_line_equation; (RshowTrendLineEquation1
+show_trend_line_label< (RshowTrendLineLabel8
+show_trend_line_r_squared= (RshowTrendLineRSquared&
+trend_line_kind> (RtrendLineKind#
+pie_explosion? (RpieExplosion$
+on_second_axis@ (RonSecondAxis,
+bubble_name_labelsA (RbubbleNameLabels
+field_66B (Rfield66.
+scatter_name_labelsC (RscatterNameLabels
+field_68D (Rfield68H
+any_label_date_formatE (2.numbers.NumberFormatRanyLabelDateFormatP
+any_label_duration_formatF (2.numbers.NumberFormatRanyLabelDurationFormatQ
+any_label_date_format_copyG (2.numbers.NumberFormatRanyLabelDateFormatCopyH
+any_label_format_copyb (2.numbers.NumberFormatRanyLabelFormatCopyH
+pie_label_format_copyc (2.numbers.NumberFormatRpieLabelFormatCopy
+	field_100d (Rfield100(
+pie_leader_linesf (RpieLeaderLines
+	field_104h (Rfield104
+	field_105i (Rfield105
+	field_110n (Rfield110
+	field_146í (Rfield146-
+pie_label_distanceì (RpieLabelDistance+
+radar_show_symbol† (RradarShowSymbol-
+radar_value_labels¢ (RradarValueLabels"
+radar_symbol£ (RradarSymbol"
+radar_curvedΩ (RradarCurved"s
+ReferenceLineStyle&
+info (2.numbers.StyleInfoRinfo5
+formatêN (2.numbers.ReferenceLineFormatRformat"ô
+ReferenceLineFormat'
+stroke (2.numbers.StrokeRstroke'
+shadow (2.numbers.ShadowRshadow
+field_3 (Rfield3
+field_4 (Rfield4"}
+ReferenceLineSettings&
+info (2.numbers.StyleInfoRinfo<
+valuesêN (2#.numbers.ReferenceLineSettingValuesRvalues"…
+ReferenceLineSettingValues
+kind (Rkind
+field_2 (Rfield2
+
+show_label (R	showLabel
+
+show_value (R	showValue
+label (	Rlabel*
+value (2.numbers.ChartNumberRvalue"ê
+ChartFormulas3
+counts (2.numbers.ChartFormulaCountsRcounts
+uuid (	Ruuid6
+formulas (2.numbers.ChartFormulaListsRformulas"E
+ChartFormulaCounts
+field_2 (Rfield2
+series (Rseries"ç
+ChartFormulaLists(
+values (2.numbers.FormulaRvalues7
+category_names (2.numbers.FormulaRcategoryNames3
+series_names (2.numbers.FormulaRseriesNames)
+series_direction (RseriesDirectionA
+value_error_bar_plus (2.numbers.FormulaRvalueErrorBarPlusC
+value_error_bar_minus (2.numbers.FormulaRvalueErrorBarMinusG
+category_error_bar_plus (2.numbers.FormulaRcategoryErrorBarPlusI
+category_error_bar_minus	 (2.numbers.FormulaRcategoryErrorBarMinus
+field_10
+ (Rfield10
+—@
+document.protonumbersshared.proto"‰
+Document+
+sheets (2.numbers.ObjectLinkRsheets:
+style_register (2.numbers.ObjectLinkRstyleRegister-
+outline (2.numbers.ObjectLinkRoutline<
+template_styles (2.numbers.ObjectLinkRtemplateStyles5
+settings (2.numbers.DocumentSettingsRsettings
+
+paper_name (	R	paperName,
+
+paper_size (2.numbers.SizeR	paperSize"Á
+DocumentSettingsF
+language_settings (2.numbers.LanguageSettingsRlanguageSettings
+language (	Rlanguage5
+calculation (2.numbers.ObjectLinkRcalculation?
+view_state_holder (2.numbers.ObjectLinkRviewStateHolder,
+field_6 (2.numbers.ObjectLinkRfield6
+field_8 (Rfield8#
+template_name	 (	RtemplateName:
+custom_formats (2.numbers.ObjectLinkRcustomFormats
+field_14 (Rfield14
+field_15 (Rfield15
+field_16 (Rfield16"¿
+LanguageSettings
+locale (	Rlocale-
+authors (2.numbers.ObjectLinkRauthors
+field_9	 (	Rfield9
+field_10
+ (Rfield10
+field_12 (Rfield12
+field_15 (Rfield15
+field_16 (Rfield16*
+names (2.numbers.LocaleNamesRnames
+field_18 (Rfield18
+field_19 (Rfield19"à
+LocaleNames
+field_1 (	Rfield1
+calendar (	Rcalendar
+digits (	Rdigits
+months (	Rmonths
+field_5 (	Rfield5!
+short_months (	RshortMonths
+field_7 (	Rfield7
+weekdays (	Rweekdays
+field_9	 (	Rfield9%
+short_weekdays
+ (	RshortWeekdays
+field_11 (	Rfield11
+am (	Ram
+pm (	Rpm%
+month_initials (	RmonthInitials
+field_15 (	Rfield15)
+weekday_initials (	RweekdayInitials
+field_17 (	Rfield17
+quarters (	Rquarters
+field_19 (	Rfield19%
+short_quarters (	RshortQuarters
+field_21 (	Rfield21
+
+short_eras (	R	shortEras
+eras (	Reras,
+short_date_pattern (	RshortDatePattern.
+medium_date_pattern (	RmediumDatePattern*
+long_date_pattern (	RlongDatePattern*
+full_date_pattern (	RfullDatePattern,
+short_time_pattern (	RshortTimePattern.
+medium_time_pattern (	RmediumTimePattern*
+long_time_pattern (	RlongTimePattern*
+full_time_pattern (	RfullTimePattern+
+decimal_separator  (	RdecimalSeparator/
+thousands_separator! (	RthousandsSeparator
+field_34" (	Rfield34
+field_35# (	Rfield35
+	plus_sign$ (	RplusSign
+
+minus_sign% (	R	minusSign#
+exponent_sign& (	RexponentSign!
+percent_sign' (	RpercentSign$
+per_mille_sign( (	RperMilleSign
+infinity) (	Rinfinity 
+not_a_number* (	R
+notANumber%
+number_pattern+ (	RnumberPattern-
+scientific_pattern, (	RscientificPattern-
+percentage_pattern- (	RpercentagePattern)
+currency_pattern. (	RcurrencyPattern#
+currency_code/ (	RcurrencyCode7
+
+currencies0 (2.numbers.CurrencySymbolR
+currencies"<
+CurrencySymbol
+code (	Rcode
+symbol (	Rsymbol"è
+Sheet
+name (	Rname-
+objects (2.numbers.ObjectLinkRobjects
+portrait (Rportrait
+field_5 (Rfield5 
+fit_to_width (R
+fitToWidth
+scale (Rscale
+order (Rorder(
+margins
+ (2.numbers.EdgesRmargins1
+has_first_page_number (RhasFirstPageNumber*
+first_page_number (RfirstPageNumber!
+header_inset (RheaderInset!
+footer_inset (RfooterInset+
+guides (2.numbers.ObjectLinkRguides6
+header_texts (2.numbers.ObjectLinkRheaderTexts6
+footer_texts (2.numbers.ObjectLinkRfooterTexts
+field_20 (Rfield20"
+right_to_left (RrightToLeft)
+style (2.numbers.ObjectLinkRstyle+
+print_backgrounds (RprintBackgrounds%
+print_comments (RprintComments
+hidden (Rhidden"[
+	FormSheet$
+sheet (2.numbers.SheetRsheet(
+table (2.numbers.UuidWordsRtable"k
+OutlineItem/
+children (2.numbers.ObjectLinkRchildren+
+object (2.numbers.ObjectLinkRobject"E
+ViewStateHolder2
+
+view_state (2.numbers.ObjectLinkR	viewState"[
+Author
+name (	Rname$
+color (2.numbers.ColorRcolor
+field_4 (Rfield4"8
+Authors-
+authors (2.numbers.ObjectLinkRauthors"e
+CustomFormats#
+uuids (2.numbers.UuidRuuids/
+formats (2.numbers.CustomFormatRformats"∆
+CustomFormat
+name (	Rname
+kind (Rkind-
+format (2.numbers.NumberFormatRformat>
+
+conditions (2.numbers.CustomFormatConditionR
+conditions
+format_kind (R
+formatKind"|
+CustomFormatCondition
+
+comparison (R
+comparison-
+format (2.numbers.NumberFormatRformat
+value (Rvalue"°
+StyleRegister+
+styles (2.numbers.ObjectLinkRstyles%
+keys (2.numbers.StyleKeyRkeys
+field_4 (Rfield42
+families (2.numbers.StyleChildrenRfamilies
+field_6 (Rfield6*
+field_7 (2.numbers.StyleSetRfield7*
+field_8 (2.numbers.StyleSetRfield8"G
+StyleKey
+key (	Rkey)
+style (2.numbers.ObjectLinkRstyle"m
+StyleChildren+
+parent (2.numbers.ObjectLinkRparent/
+children (2.numbers.ObjectLinkRchildren"í
+StyleSet+
+styles (2.numbers.ObjectLinkRstyles%
+keys (2.numbers.StyleKeyRkeys2
+families (2.numbers.StyleChildrenRfamilies"=
+	Record601
+field_1 (Rfield1
+field_4 (Rfield4"X
+TemplateStylesRecord@
+template_styles (2.numbers.TemplateStylesRtemplateStyles"˛
+TemplateStyles
+name (	Rname:
+style_register (2.numbers.ObjectLinkRstyleRegister&
+colors
+ (2.numbers.ColorRcolors2
+drawingd (2.numbers.TemplateDrawingRdrawing)
+textn (2.numbers.TemplateTextRtext-
+chartx (2.numbers.TemplateChartsRchart.
+table» (2.numbers.TemplateTablesRtable6
+captions“ (2.numbers.TemplateCaptionsRcaptions"„
+TemplateDrawing+
+	gradients (2.numbers.FillR	gradients%
+images (2.numbers.FillRimages)
+shadows (2.numbers.ShadowRshadows4
+line_styles (2.numbers.ObjectLinkR
+lineStyles6
+shape_styles (2.numbers.ObjectLinkRshapeStyles9
+text_box_style (2.numbers.ObjectLinkRtextBoxStyle6
+image_styles (2.numbers.ObjectLinkRimageStyles6
+movie_styles (2.numbers.ObjectLinkRmovieStyles8
+drawing_style	 (2.numbers.ObjectLinkRdrawingStyle"Å
+TemplateText4
+list_styles (2.numbers.ObjectLinkR
+listStyles>
+character_styles (2.numbers.ObjectLinkRcharacterStyles>
+paragraph_styles (2.numbers.ObjectLinkRparagraphStyles;
+drop_cap_styles (2.numbers.ObjectLinkRdropCapStyles"?
+TemplateCharts-
+presets (2.numbers.ObjectLinkRpresets"?
+TemplateTables-
+presets (2.numbers.ObjectLinkRpresets"ù
+TemplateCaptions>
+paragraph_styles (2.numbers.ObjectLinkRparagraphStylesI
+imported_drawing_style (2.numbers.ObjectLinkRimportedDrawingStyle"ú
+	ViewState
+field_1 (Rfield1
+field_6 (Rfield6
+field_14 (Rfield14
+field_15 (Rfield15
+field_17 (Rfield17
+field_18 (Rfield18
+field_19 (Rfield19)
+field_20 (2.numbers.PointRfield20)
+field_21 (2.numbers.PointRfield21)
+field_22 (2.numbers.PointRfield222
+field_24 (2.numbers.ObjectLinkListRfield24
+field_25 (Rfield25
+field_27 (Rfield274
+field_28 (2.numbers.ViewStateField28Rfield28.
+field_29 (2.numbers.ObjectLinkRfield29
+field_31 (Rfield31
+field_32  (Rfield32
+field_33! (Rfield33
+field_34" (Rfield34
+field_35# (Rfield35"t
+ViewStateField28&
+field_1 (2.numbers.UuidRfield18
+field_2 (2.numbers.ViewStateField28Field2Rfield2"Ô
+ViewStateField28Field2
+field_1 (Rfield1'
+field_2 (2.numbers.PointRfield2
+field_3 (Rfield3'
+field_5 (2.numbers.PointRfield5
+field_6 (Rfield6
+field_7 (Rfield7'
+field_8 (2.numbers.PointRfield8'
+field_9	 (2.numbers.PointRfield9
+field_10
+ (Rfield102
+field_11 (2.numbers.ObjectLinkListRfield11"Q
+Record12028)
+sheet (2.numbers.ObjectLinkRsheet
+field_2 (Rfield2"á
+
+SheetStyle&
+info (2.numbers.StyleInfoRinfo#
+changed_count (RchangedCount,
+format (2.numbers.SheetFormatRformat"h
+SheetFormat-
+
+background (2.numbers.FillR
+background*
+	tab_color (2.numbers.FillRtabColor
+Ä
+package.protonumbersshared.proto"\
+Header
+id (Rid)
+parts (2.numbers.HeaderPartRparts
+field_3 (Rfield3"í
+
+HeaderPart
+type (Rtype
+version (BRversion
+length (Rlength3
+field_notes (2.numbers.FieldNoteR
+fieldNotes!
+
+object_ids (BR	objectIds
+file_ids (BRfileIds
+field_7 (Rfield7&
+up_to_version (BRupToVersion&
+path	 (2.numbers.FieldPathRpath;
+replaced_fields
+ (2.numbers.FieldPathRreplacedFields
+field_11 (BRfield11"ß
+	FieldNote&
+path (2.numbers.FieldPathRpath
+field_2 (Rfield2
+field_3 (Rfield3!
+
+object_ids (BR	objectIds
+file_ids (BRfileIds")
+	FieldPath
+numbers (BRnumbers"í
+Package*
+highest_object_id (RhighestObjectId/
+field_2 (2.numbers.PackageField2Rfield22
+
+components (2.numbers.ComponentR
+components(
+files (2.numbers.FileEntryRfiles)
+needed_version (BRneededVersion%
+full_version (BRfullVersion#
+app_version (BR
+appVersion
+
+save_count (R	saveCount6
+image_colors
+ (2.numbers.ObjectLinkRimageColors"A
+PackageField2
+field_2 (	Rfield2
+field_3 (Rfield3"¥
+	Component
+id (Rid
+
+short_name (	R	shortName
+name (	Rname)
+needed_version (BRneededVersion%
+full_version (BRfullVersion,
+links (2.numbers.ComponentLinkRlinks-
+	file_uses (2.numbers.FileUseRfileUses
+field_10
+ (Rfield106
+object_uuids (2.numbers.ObjectUuidRobjectUuids
+saved_at (RsavedAt,
+features (2.numbers.FeatureRfeatures
+field_21 (Rfield21"j
+ComponentLink!
+component_id (RcomponentId
+	object_id (RobjectId
+is_loose (RisLoose"K
+FileUse
+file_id (RfileId'
+users (2.numbers.FileUserRusers"=
+FileUser
+	object_id (RobjectId
+count (Rcount"L
+
+ObjectUuid
+	object_id (RobjectId!
+uuid (2.numbers.UuidRuuid"o
+Feature
+name (	Rname)
+needed_version (BRneededVersion%
+full_version (BRfullVersion"”
+	FileEntry
+id (Rid
+digest (Rdigest
+
+short_name (	R	shortName
+name (	Rname#
+template_name (	RtemplateName.
+details
+ (2.numbers.FileDetailsRdetails
+length (Rlength":
+FileDetails+
+imaged (2.numbers.ImageDetailsRimage"|
+ImageDetails!
+size (2.numbers.SizeRsize
+field_3 (Rfield3
+field_5 (Rfield5
+field_7 (Rfield7"Y
+ObjectContainer
+field_1 (Rfield1-
+objects (2.numbers.ObjectLinkRobjects"V
+FileHistory
+field_1 (Rfield1.
+files (2.numbers.FileHistoryListRfiles"B
+FileHistoryList/
+files (2.numbers.FileHistoryEntryRfiles"Ç
+FileHistoryEntry
+digest (Rdigest
+field_2 (Rfield2
+seconds (Rseconds#
+app_version (BR
+appVersion"2
+
+ImageColor$
+color (2.numbers.ColorRcolor"9
+ImageColors*
+colors (2.numbers.FileColorRcolors"O
+	FileColor
+file_id (RfileId)
+color (2.numbers.ObjectLinkRcolor
+„¡
+tables.protonumberscalculation.protoshared.prototext_drawing.proto"›
+TableObject3
+	placement (2.numbers.PlacedObjectR	placement)
+table (2.numbers.ObjectLinkRtable2
+
+group_rows (2.numbers.ObjectLinkR	groupRows0
+	row_order (2.numbers.ObjectLinkRrowOrder4
+shown_lines (2.numbers.ObjectLinkR
+shownLines2
+grouping_uuid (2.numbers.UuidRgroupingUuid9
+hidden_lines_uuid (2.numbers.UuidRhiddenLinesUuid
+field_10
+ (Rfield104
+fitted_rows (2.numbers.FittedRowsR
+fittedRowsA
+pivot_source_table (2.numbers.ObjectLinkRpivotSourceTable
+is_pivot (RisPivot4
+pivot_lines (2.numbers.ObjectLinkR
+pivotLines"8
+
+FittedRows*
+rows (2.numbers.FittedRowListRrows"Z
+FittedRowList&
+rows (2.numbers.FittedRowRrows!
+column_count (RcolumnCount"J
+	FittedRow%
+tallest_column (RtallestColumn
+height (Rheight"û 
+Table
+uuid (	Ruuid)
+style (2.numbers.ObjectLinkRstyle&
+data (2.numbers.CellStoreRdata
+	row_count (RrowCount!
+column_count (RcolumnCount
+name (	Rname(
+header_row_count	 (RheaderRowCount.
+header_column_count
+ (RheaderColumnCount(
+footer_row_count (RfooterRowCount,
+freeze_header_rows (RfreezeHeaderRows2
+freeze_header_columns (RfreezeHeaderColumns,
+default_row_height (RdefaultRowHeight0
+default_column_width (RdefaultColumnWidth;
+body_cell_style (2.numbers.ObjectLinkRbodyCellStyleF
+header_row_cell_style (2.numbers.ObjectLinkRheaderRowCellStyleL
+header_column_cell_style (2.numbers.ObjectLinkRheaderColumnCellStyleF
+footer_row_cell_style (2.numbers.ObjectLinkRfooterRowCellStyle!
+name_visible (RnameVisible;
+body_text_style (2.numbers.ObjectLinkRbodyTextStyleF
+header_row_text_style (2.numbers.ObjectLinkRheaderRowTextStyleL
+header_column_text_style (2.numbers.ObjectLinkRheaderColumnTextStyleF
+footer_row_text_style (2.numbers.ObjectLinkRfooterRowTextStyle,
+repeat_header_rows (RrepeatHeaderRows;
+name_text_style (2.numbers.ObjectLinkRnameTextStyle
+field_31 (Rfield312
+repeat_header_columns  (RrepeatHeaderColumns
+field_33! (Rfield33E
+column_filter_values" (2.numbers.ObjectLinkRcolumnFilterValues?
+row_filter_values# (2.numbers.ObjectLinkRrowFilterValues=
+name_shape_style$ (2.numbers.ObjectLinkRnameShapeStyle-
+filters& (2.numbers.ObjectLinkRfilters3
+holder_uuid' (2.numbers.UuidWordsR
+holderUuid!
+sort, (2.numbers.SortRsortG
+tracked_references- (2.numbers.TableReferencesRtrackedReferences2
+
+line_uuids. (2.numbers.ObjectLinkR	lineUuids:
+merged_ranges/ (2.numbers.MergedRangesRmergedRanges+
+preset0 (2.numbers.ObjectLinkRpreset-
+borders1 (2.numbers.ObjectLinkRbordersG
+group_row_1_cell_style< (2.numbers.ObjectLinkRgroupRow1CellStyleG
+group_row_2_cell_style= (2.numbers.ObjectLinkRgroupRow2CellStyleG
+group_row_3_cell_style> (2.numbers.ObjectLinkRgroupRow3CellStyleG
+group_row_4_cell_style? (2.numbers.ObjectLinkRgroupRow4CellStyleG
+group_row_5_cell_style@ (2.numbers.ObjectLinkRgroupRow5CellStyleG
+group_row_1_text_styleA (2.numbers.ObjectLinkRgroupRow1TextStyleG
+group_row_2_text_styleB (2.numbers.ObjectLinkRgroupRow2TextStyleG
+group_row_3_text_styleC (2.numbers.ObjectLinkRgroupRow3TextStyleG
+group_row_4_text_styleD (2.numbers.ObjectLinkRgroupRow4TextStyleG
+group_row_5_text_styleE (2.numbers.ObjectLinkRgroupRow5TextStyle7
+hidden_linesF (2.numbers.HiddenLinesRhiddenLinesG
+label_row_1_cell_styleG (2.numbers.ObjectLinkRlabelRow1CellStyleG
+label_row_2_cell_styleH (2.numbers.ObjectLinkRlabelRow2CellStyleG
+label_row_3_cell_styleI (2.numbers.ObjectLinkRlabelRow3CellStyleG
+label_row_4_cell_styleJ (2.numbers.ObjectLinkRlabelRow4CellStyleG
+label_row_5_cell_styleK (2.numbers.ObjectLinkRlabelRow5CellStyleG
+label_row_1_text_styleL (2.numbers.ObjectLinkRlabelRow1TextStyleG
+label_row_2_text_styleM (2.numbers.ObjectLinkRlabelRow2TextStyleG
+label_row_3_text_styleN (2.numbers.ObjectLinkRlabelRow3TextStyleG
+label_row_4_text_styleO (2.numbers.ObjectLinkRlabelRow4TextStyleG
+label_row_5_text_styleP (2.numbers.ObjectLinkRlabelRow5TextStyleC
+current_groupingQ (2.numbers.CurrentGroupingRcurrentGrouping0
+field_82R (2.numbers.TableField82Rfield82.
+field_84T (2.numbers.UuidHolderRfield84)
+pivotU (2.numbers.ObjectLinkRpivot1
+	groupingsV (2.numbers.ObjectLinkR	groupingsO
+pivot_total_row_cell_styleW (2.numbers.ObjectLinkRpivotTotalRowCellStyleU
+pivot_total_column_cell_styleX (2.numbers.ObjectLinkRpivotTotalColumnCellStyleU
+pivot_header_total_cell_styleY (2.numbers.ObjectLinkRpivotHeaderTotalCellStyle,
+column_value_kindsZ (RcolumnValueKinds
+field_91[ (Rfield91
+field_92\ (Rfield92.
+field_93] (2.numbers.UuidHolderRfield93"≈
+	CellStore.
+	row_sizes (2.numbers.RowSizesRrowSizes6
+column_sizes (2.numbers.ObjectLinkRcolumnSizes+
+blocks (2.numbers.CellBlocksRblocks)
+texts (2.numbers.ObjectLinkRtexts+
+styles (2.numbers.ObjectLinkRstyles/
+formulas (2.numbers.ObjectLinkRformulas
+block_count (R
+blockCount
+field_8 (Rfield87
+block_starts	 (2.numbers.BlockStartsRblockStarts)
+field_10
+ (2.numbers.EmptyRfield10A
+old_number_formats (2.numbers.ObjectLinkRoldNumberFormats.
+field_12 (2.numbers.ObjectLinkRfield12
+field_14 (Rfield14.
+field_16 (2.numbers.ObjectLinkRfield162
+
+rich_texts (2.numbers.ObjectLinkR	richTexts<
+highlight_rules (2.numbers.ObjectLinkRhighlightRules/
+comments (2.numbers.ObjectLinkRcomments.
+field_20 (2.numbers.ObjectLinkRfield20/
+controls (2.numbers.ObjectLinkRcontrols:
+number_formats (2.numbers.ObjectLinkRnumberFormats"N
+RowSizes
+field_1 (Rfield1)
+sizes (2.numbers.ObjectLinkRsizes"å
+
+CellBlocks,
+blocks (2.numbers.IndexedLinkRblocks$
+rows_per_block (RrowsPerBlock*
+uses_wide_offsets (RusesWideOffsets":
+BlockStarts+
+starts (2.numbers.BlockStartRstarts"J
+
+BlockStart
+	first_row (RfirstRow
+block_index (R
+blockIndex"H
+Sort
+field_1 (Rfield1'
+rules (2.numbers.SortRuleRrules"B
+SortRule
+column (Rcolumn
+
+descending (R
+descending"F
+TableReferences3
+
+references (2.numbers.ObjectLinkR
+references"d
+MergedRanges&
+uuid (2.numbers.UuidWordsRuuid,
+areas (2.numbers.KeyedFormulasRareas"]
+KeyedFormulas
+next_key (RnextKey1
+formulas (2.numbers.KeyedFormulaRformulas"L
+KeyedFormula
+key (Rkey*
+formula (2.numbers.FormulaRformula"_
+HiddenLines!
+uuid (2.numbers.UuidRuuid-
+lines (2.numbers.HiddenLineSetsRlines"ì
+HiddenLineSets!
+uuid (2.numbers.UuidRuuid1
+columns (2.numbers.LineVisibilityRcolumns+
+rows (2.numbers.LineVisibilityRrows"Ú
+LineVisibility!
+uuid (2.numbers.UuidRuuid)
+lines (2.numbers.HiddenLineRlines
+is_rows (RisRows9
+filter_values (2.numbers.FilterValueRfilterValues
+field_6 (Rfield68
+collapsed_groups (2.numbers.UuidRcollapsedGroups-
+filters (2.numbers.ObjectLinkRfilters?
+hidden_total_lines	 (2.numbers.IndexSetRhiddenTotalLines@
+repeated_values (2.numbers.RepeatedValuesRrepeatedValues9
+hidden_totals (2.numbers.HiddenTotalRhiddenTotals"
+
+HiddenLine!
+uuid (2.numbers.UuidRuuid$
+hidden_by_user (RhiddenByUser(
+hidden_by_filter (RhiddenByFilter"O
+FilterValue
+kind (Rkind,
+number (2.numbers.NumberValueRnumber"p
+RepeatedValues.
+column_uuid (2.numbers.UuidR
+columnUuid.
+values (2.numbers.RepeatedValueRvalues"O
+RepeatedValue
+text (	Rtext*
+	row_uuids (2.numbers.UuidRrowUuids"S
+HiddenTotal,
+
+group_uuid (2.numbers.UuidR	groupUuid
+hidden (Rhidden"v
+CurrentGrouping4
+field_1 (2.numbers.TableField81Field1Rfield1-
+grouping (2.numbers.GroupingRgrouping"F
+TableField81Field1
+field_1 (Rfield1
+field_2 (Rfield2"ﬁ
+Grouping!
+uuid (2.numbers.UuidRuuid1
+columns (2.numbers.CategoryColumnRcolumns,
+group (2.numbers.CategoryGroupRgroup,
+totals (2.numbers.GroupTotalsRtotals.
+	summaries (2.numbers.SummaryR	summaries
+enabled (Renabled.
+field_7 (2.numbers.CellPositionRfield7.
+field_8 (2.numbers.CellPositionRfield8.
+field_9	 (2.numbers.CellPositionRfield90
+field_10
+ (2.numbers.CellPositionRfield100
+field_11 (2.numbers.CellPositionRfield110
+field_12 (2.numbers.CellPositionRfield120
+field_13 (2.numbers.CellPositionRfield13(
+next_cell_column (RnextCellColumn.
+	row_uuids (2.numbers.UuidListRrowUuids0
+field_16 (2.numbers.CellPositionRfield16:
+totals_records (2.numbers.ObjectLinkRtotalsRecords6
+group_record (2.numbers.ObjectLinkRgroupRecord"ü
+CategoryColumn.
+column_uuid (2.numbers.UuidR
+columnUuid
+kind (Rkind&
+field_3 (2.numbers.RuleRfield3!
+uuid (2.numbers.UuidRuuid"©
+CategoryGroup!
+uuid (2.numbers.UuidRuuid2
+children (2.numbers.CategoryGroupRchildren*
+	row_uuids (2.numbers.UuidRrowUuids+
+cells (2.numbers.CellPositionRcells)
+label (2.numbers.GroupLabelRlabel(
+value (2.numbers.CellValueRvalue%
+rows (2.numbers.IndexSetRrows2
+row_indexes	 (2.numbers.IndexSetR
+rowIndexes8
+child_records
+ (2.numbers.ObjectLinkRchildRecords"º
+
+GroupLabel(
+value (2.numbers.CellValueRvalue-
+format (2.numbers.NumberFormatRformat.
+	row_uuids (2.numbers.UuidListRrowUuids%
+rows (2.numbers.IndexSetRrows"^
+GroupTotals!
+uuid (2.numbers.UuidRuuid,
+node (2.numbers.GroupTotalsNodeRnode"õ
+GroupTotalsNode)
+cell (2.numbers.CellPositionRcell'
+values (2.numbers.TotalsRvalues4
+children (2.numbers.GroupTotalsNodeRchildren"Ù
+Totals
+field_1 (Rfield1!
+number_count (RnumberCount
+field_3 (Rfield3
+field_4 (Rfield4
+field_5 (Rfield5.
+smallest (2.numbers.CellValueRsmallest,
+largest (2.numbers.CellValueRlargest+
+field_8 (2.numbers.CellValueRfield8+
+field_9	 (2.numbers.CellValueRfield9
+field_10
+ (Rfield10
+sum (Rsum
+field_12 (Rfield12
+field_13 (Rfield13-
+field_15 (2.numbers.CellValueRfield15
+field_16 (Rfield16"l
+TableField82&
+uuid (2.numbers.UuidWordsRuuid4
+field_2 (2.numbers.TableField82Field2Rfield2"-
+TableField82Field2
+field_2 (Rfield2"/
+
+UuidHolder!
+uuid (2.numbers.UuidRuuid"˝
+	CellBlock
+field_1 (Rfield1
+field_2 (Rfield2
+field_3 (Rfield3
+	row_count (RrowCount)
+rows (2.numbers.CellBlockRowRrows
+version (Rversion
+field_7 (Rfield7*
+uses_wide_offsets (RusesWideOffsets"Í
+CellBlockRow
+row (Rrow
+
+cell_count (R	cellCount
+	old_cells (RoldCells
+old_offsets (R
+oldOffsets
+version (Rversion
+cells (Rcells
+offsets (Roffsets!
+wide_offsets (RwideOffsets"á
+
+TableStyle&
+info (2.numbers.StyleInfoRinfo#
+changed_count
+ (RchangedCount,
+format (2.numbers.TableFormatRformat"‘
+TableFormat)
+alternating_rows (RalternatingRows8
+alternating_fill (2.numbers.FillRalternatingFill
+field_21 (Rfield21-
+fit_rows_to_content (RfitRowsToContent6
+field_32  (2.numbers.TableFormatField32Rfield32
+field_33! (Rfield33
+field_34" (Rfield34
+field_35# (Rfield35
+field_36$ (Rfield36
+field_37% (Rfield37
+outline& (Routline
+field_41) (	Rfield41
+field_42* (Rfield42
+field_43+ (Rfield43
+field_44, (Rfield44"
+right_to_left- (RrightToLeft*
+field_46. (2.numbers.StrokeRfield46*
+field_47/ (2.numbers.StrokeRfield47*
+field_480 (2.numbers.StrokeRfield48*
+field_491 (2.numbers.StrokeRfield49*
+field_502 (2.numbers.StrokeRfield50*
+field_513 (2.numbers.StrokeRfield51*
+field_524 (2.numbers.StrokeRfield52*
+field_535 (2.numbers.StrokeRfield53*
+field_546 (2.numbers.StrokeRfield54*
+field_557 (2.numbers.StrokeRfield55*
+field_568 (2.numbers.StrokeRfield56*
+field_579 (2.numbers.StrokeRfield576
+outline_stroke: (2.numbers.StrokeRoutlineStroke9
+outline_stroke_2; (2.numbers.StrokeRoutlineStroke2*
+field_60< (2.numbers.StrokeRfield60*
+field_61= (2.numbers.StrokeRfield61*
+field_62> (2.numbers.StrokeRfield62*
+field_63? (2.numbers.StrokeRfield63*
+field_64@ (2.numbers.StrokeRfield64*
+field_65A (2.numbers.StrokeRfield65*
+field_66B (2.numbers.StrokeRfield66*
+field_67C (2.numbers.StrokeRfield67*
+field_68D (2.numbers.StrokeRfield68*
+field_69E (2.numbers.StrokeRfield69*
+field_70F (2.numbers.StrokeRfield70*
+field_71G (2.numbers.StrokeRfield71*
+field_72H (2.numbers.StrokeRfield72*
+field_73I (2.numbers.StrokeRfield73*
+field_74J (2.numbers.StrokeRfield74*
+field_75K (2.numbers.StrokeRfield75*
+field_76L (2.numbers.StrokeRfield76*
+field_77M (2.numbers.StrokeRfield77*
+field_78N (2.numbers.StrokeRfield78*
+field_79O (2.numbers.StrokeRfield79*
+field_80P (2.numbers.StrokeRfield80*
+field_81Q (2.numbers.StrokeRfield81*
+field_82R (2.numbers.StrokeRfield82*
+field_83S (2.numbers.StrokeRfield83*
+field_84T (2.numbers.StrokeRfield84*
+field_85U (2.numbers.StrokeRfield85*
+field_86V (2.numbers.StrokeRfield86*
+field_87W (2.numbers.StrokeRfield87*
+field_88X (2.numbers.StrokeRfield88*
+field_89Y (2.numbers.StrokeRfield89*
+field_90Z (2.numbers.StrokeRfield90*
+field_91[ (2.numbers.StrokeRfield91*
+field_92\ (2.numbers.StrokeRfield92"i
+TableFormatField32
+field_1 (Rfield1:
+field_3 (2!.numbers.TableFormatField32Field3Rfield3"±
+TableFormatField32Field3(
+field_1 (2.numbers.StrokeRfield1(
+field_2 (2.numbers.StrokeRfield2(
+field_3 (2.numbers.StrokeRfield3
+field_4 (Rfield4"Ö
+	CellStyle&
+info (2.numbers.StyleInfoRinfo#
+changed_count
+ (RchangedCount+
+format (2.numbers.CellFormatRformat"û
+
+CellFormat!
+fill (2.numbers.FillRfill
+wrap (Rwrap-
+vertical_alignment (RverticalAlignment*
+padding	 (2.numbers.PaddingRpadding"Ü
+SharedValues
+kind (Rkind
+next_key (RnextKey.
+entries (2.numbers.SharedValueRentries
+field_5 (Rfield5"È
+SharedValue
+key (Rkey
+	use_count (RuseCount
+text (	Rtext+
+object (2.numbers.ObjectLinkRobject*
+formula (2.numbers.FormulaRformula-
+format (2.numbers.NumberFormatRformat0
+	rich_text	 (2.numbers.ObjectLinkRrichText-
+comment
+ (2.numbers.ObjectLinkRcomment.
+control (2.numbers.CellControlRcontrol"Ω
+CellControl
+kind (Rkind
+minimum (Rminimum
+maximum (Rmaximum
+	increment (R	increment-
+choices (2.numbers.ObjectLinkRchoices
+no_blank (RnoBlank"M
+	LineSizes
+field_1 (Rfield1'
+lines (2.numbers.LineSizeRlines"k
+LineSize
+index (Rindex
+size (Rsize
+hidden (Rhidden
+
+cell_count (R	cellCount"@
+TablePresetHolder+
+preset (2.numbers.ObjectLinkRpreset"ô
+HighlightRules
+
+rule_count (R	ruleCount6
+	old_rules (2.numbers.HighlightRuleOldRoldRules0
+rules (2.numbers.HighlightRuleListRrules"ß
+HighlightRuleOld!
+rule (2.numbers.RuleRrule2
+
+cell_style (2.numbers.ObjectLinkR	cellStyle<
+paragraph_style (2.numbers.ObjectLinkRparagraphStyle"A
+HighlightRuleList,
+rules (2.numbers.HighlightRuleRrules"®
+HighlightRule%
+test (2.numbers.RuleTestRtest2
+
+cell_style (2.numbers.ObjectLinkR	cellStyle<
+paragraph_style (2.numbers.ObjectLinkRparagraphStyle"Ø
+TableSelection
+field_4 (Rfield4'
+cell (2.numbers.PackedCellRcell)
+area (2.numbers.SelectedAreaRarea0
+	cell_copy (2.numbers.PackedCellRcellCopy)
+table	 (2.numbers.ObjectLinkRtable/
+cells
+ (2.numbers.SelectedCellListRcells)
+field_11 (2.numbers.EmptyRfield116
+
+cell_uuids (2.numbers.RowColumnUuidsR	cellUuids?
+cell_uuids_copy (2.numbers.RowColumnUuidsRcellUuidsCopy"k
+SelectedArea2
+
+first_cell (2.numbers.PackedCellR	firstCell'
+size (2.numbers.PackedSizeRsize"$
+
+PackedSize
+packed (Rpacked"A
+SelectedCellList-
+cells (2.numbers.ColumnRowUuidsRcells"j
+ColumnRowUuids.
+column_uuid (2.numbers.UuidR
+columnUuid(
+row_uuid (2.numbers.UuidRrowUuid"j
+RowColumnUuids(
+row_uuid (2.numbers.UuidRrowUuid.
+column_uuid (2.numbers.UuidR
+columnUuid"}
+FilterValues&
+uuid (2.numbers.UuidWordsRuuid,
+values (2.numbers.FilterValueRvalues
+field_3 (Rfield3">
+ControlChoices,
+choices (2.numbers.CellValueRchoices"\
+RichText'
+text (2.numbers.ObjectLinkRtext'
+cell (2.numbers.PackedCellRcell"÷
+Filters
+field_1 (Rfield1
+enabled (Renabled1
+
+old_filter (2.numbers.OldFilterR	oldFilter
+field_4 (Rfield4!
+group_starts (RgroupStarts)
+filters (2.numbers.FilterRfilters"G
+	OldFilter!
+rule (2.numbers.RuleRrule
+field_2 (Rfield2"/
+Filter%
+test (2.numbers.RuleTestRtest"¿
+TablePreset;
+body_text_style (2.numbers.ObjectLinkRbodyTextStyleF
+header_row_text_style (2.numbers.ObjectLinkRheaderRowTextStyleL
+header_column_text_style (2.numbers.ObjectLinkRheaderColumnTextStyleF
+footer_row_text_style (2.numbers.ObjectLinkRfooterRowTextStyle;
+body_cell_style (2.numbers.ObjectLinkRbodyCellStyleF
+header_row_cell_style (2.numbers.ObjectLinkRheaderRowCellStyleL
+header_column_cell_style (2.numbers.ObjectLinkRheaderColumnCellStyleF
+footer_row_cell_style (2.numbers.ObjectLinkRfooterRowCellStyle4
+table_style	 (2.numbers.ObjectLinkR
+tableStyle;
+name_text_style
+ (2.numbers.ObjectLinkRnameTextStyle=
+name_shape_style (2.numbers.ObjectLinkRnameShapeStyle
+number (RnumberG
+group_row_1_text_style (2.numbers.ObjectLinkRgroupRow1TextStyleG
+group_row_2_text_style (2.numbers.ObjectLinkRgroupRow2TextStyleG
+group_row_3_text_style (2.numbers.ObjectLinkRgroupRow3TextStyleG
+group_row_4_text_style (2.numbers.ObjectLinkRgroupRow4TextStyleG
+group_row_5_text_style (2.numbers.ObjectLinkRgroupRow5TextStyleG
+group_row_1_cell_style (2.numbers.ObjectLinkRgroupRow1CellStyleG
+group_row_2_cell_style (2.numbers.ObjectLinkRgroupRow2CellStyleG
+group_row_3_cell_style (2.numbers.ObjectLinkRgroupRow3CellStyleG
+group_row_4_cell_style (2.numbers.ObjectLinkRgroupRow4CellStyleG
+group_row_5_cell_style (2.numbers.ObjectLinkRgroupRow5CellStyleG
+label_row_1_text_style (2.numbers.ObjectLinkRlabelRow1TextStyleG
+label_row_2_text_style (2.numbers.ObjectLinkRlabelRow2TextStyleG
+label_row_3_text_style (2.numbers.ObjectLinkRlabelRow3TextStyleG
+label_row_4_text_style (2.numbers.ObjectLinkRlabelRow4TextStyleG
+label_row_5_text_style (2.numbers.ObjectLinkRlabelRow5TextStyleG
+label_row_1_cell_style (2.numbers.ObjectLinkRlabelRow1CellStyleG
+label_row_2_cell_style (2.numbers.ObjectLinkRlabelRow2CellStyleG
+label_row_3_cell_style (2.numbers.ObjectLinkRlabelRow3CellStyleG
+label_row_4_cell_style (2.numbers.ObjectLinkRlabelRow4CellStyleG
+label_row_5_cell_style  (2.numbers.ObjectLinkRlabelRow5CellStyleO
+pivot_total_row_cell_style! (2.numbers.ObjectLinkRpivotTotalRowCellStyleU
+pivot_total_column_cell_style" (2.numbers.ObjectLinkRpivotTotalColumnCellStyleU
+pivot_header_total_cell_style# (2.numbers.ObjectLinkRpivotHeaderTotalCellStyle"˘
+	LineUuids0
+column_uuids (2.numbers.UuidRcolumnUuids)
+column_positions (RcolumnPositions!
+column_order (RcolumnOrder*
+	row_uuids (2.numbers.UuidRrowUuids#
+row_positions (RrowPositions
+	row_order (RrowOrder"î
+Borders!
+change_count (RchangeCount!
+column_count (RcolumnCount
+	row_count (RrowCount'
+left (2.numbers.ObjectLinkRleft)
+right (2.numbers.ObjectLinkRright%
+top (2.numbers.ObjectLinkRtop+
+bottom (2.numbers.ObjectLinkRbottom"N
+LineBorders
+index (Rindex)
+borders (2.numbers.BorderRborders"u
+Border
+start (Rstart
+length (Rlength'
+stroke (2.numbers.StrokeRstroke
+order (Rorder"Ú
+	GroupRows)
+table (2.numbers.ObjectLinkRtable&
+data (2.numbers.CellStoreRdata)
+lines (2.numbers.ObjectLinkRlines!
+uuid (2.numbers.UuidRuuid-
+formats (2.numbers.ObjectLinkRformats
+field_10
+ (Rfield10
+field_26 (Rfield26
+field_27 (Rfield27
+field_28 (Rfield28)
+field_29 (2.numbers.EmptyRfield29"i
+GroupRowFormats)
+table (2.numbers.ObjectLinkRtable+
+cells (2.numbers.GroupRowCellRcells"û
+GroupRowCell)
+line (2.numbers.GroupRowLineRline.
+column_uuid (2.numbers.UuidR
+columnUuid3
+format (2.numbers.GroupRowCellFormatRformat"8
+GroupRowLine
+level (Rlevel
+part (Rpart"≈
+GroupRowCellFormat
+field_2 (Rfield22
+
+cell_style (2.numbers.ObjectLinkR	cellStyle<
+paragraph_style (2.numbers.ObjectLinkRparagraphStyle:
+number_format (2.numbers.NumberFormatRnumberFormat>
+currency_format (2.numbers.NumberFormatRcurrencyFormat!
+format_flags (RformatFlags2
+formula (2.numbers.GroupRowFormulaRformula
+field_29 (Rfield296
+text_format (2.numbers.NumberFormatR
+textFormat"V
+GroupRowFormula
+field_1 (Rfield1*
+formula (2.numbers.FormulaRformula"`
+RowOrder)
+table (2.numbers.ObjectLinkRtable)
+lines (2.numbers.ObjectLinkRlines"w
+HeaderNamePage
+
+first_name (	R	firstName
+	last_name (	RlastName)
+names (2.numbers.HeaderNameRnames"~
+
+HeaderName
+name (	Rname)
+cell (2.numbers.CellPositionRcell1
+places (2.numbers.HeaderNamePlacesRplaces"D
+HeaderNamePlaces0
+tables (2.numbers.HeaderNameTableRtables"u
+HeaderNameTable,
+
+table_uuid (2.numbers.UuidR	tableUuid4
+columns (2.numbers.HeaderNameColumnsRcolumns"H
+HeaderNameColumns3
+columns (2.numbers.HeaderNameColumnRcolumns"n
+HeaderNameColumn.
+column_uuid (2.numbers.UuidR
+columnUuid*
+	row_uuids (2.numbers.UuidRrowUuids"¡
+HeaderNames3
+field_1 (2.numbers.HeaderNamesField1Rfield1&
+field_2 (2.numbers.UuidRfield2,
+tables (2.numbers.HeaderTableRtables'
+page (2.numbers.ObjectLinkRpage"E
+HeaderNamesField1
+field_1 (Rfield1
+field_2 (Rfield2"ﬁ
+HeaderTable,
+
+table_uuid (2.numbers.UuidR	tableUuid)
+cell (2.numbers.CellPositionRcell7
+header_row_uuids (2.numbers.UuidRheaderRowUuids=
+header_column_uuids (2.numbers.UuidRheaderColumnUuids"7
+
+PivotLines)
+lines (2.numbers.ObjectLinkRlines"œ
+Pivot!
+uuid (2.numbers.UuidRuuid/
+rows (2.numbers.CategoryColumnListRrows5
+columns (2.numbers.CategoryColumnListRcolumns,
+values (2.numbers.SummaryListRvalues*
+values_on_columns (RvaluesOnColumns
+field_7 (Rfield79
+source_table_uuid (2.numbers.UuidRsourceTableUuid
+	refreshed	 (R	refreshed6
+line_options
+ (2.numbers.ObjectLinkRlineOptions$
+hide_total_row (RhideTotalRow*
+source_table_name (	RsourceTableName*
+hide_total_column (RhideTotalColumn;
+source_ranges (2.numbers.KeyedFormulasRsourceRanges(
+field_18 (2.numbers.UuidRfield18(
+field_19 (2.numbers.UuidRfield19(
+field_20 (2.numbers.UuidRfield20"G
+CategoryColumnList1
+columns (2.numbers.CategoryColumnRcolumns"=
+SummaryList.
+	summaries (2.numbers.SummaryR	summaries"Ê
+Summary.
+column_uuid (2.numbers.UuidR
+columnUuid
+level (Rlevel
+function (Rfunction
+show_as (RshowAs!
+uuid (2.numbers.UuidRuuid=
+running_column_uuid (2.numbers.UuidRrunningColumnUuid">
+	Groupings1
+	groupings (2.numbers.ObjectLinkR	groupings"ì
+PivotLineOptions,
+
+item_uuids (2.numbers.UuidR	itemUuids
+options (Roptions7
+sort_value_uuids (2.numbers.UuidRsortValueUuids
