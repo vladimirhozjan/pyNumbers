@@ -12,7 +12,7 @@ CORE = {"errors", "core"}
 def imports(path: Path) -> set[str]:
     package = path.relative_to(ROOT).parts[:-1]
     found = set()
-    tree = ast.parse(path.read_text())
+    tree = ast.parse(path.read_text("utf-8"))
     hidden = {
         n
         for b in ast.walk(tree)
@@ -54,4 +54,4 @@ def test_middle_layer_does_not_know_documents(name):
 
 
 def test_only_the_app_module_runs_programs():
-    assert [p.name for p in FILES if "import subprocess" in p.read_text()] == ["app.py"]
+    assert [p.name for p in FILES if "import subprocess" in p.read_text("utf-8")] == ["app.py"]

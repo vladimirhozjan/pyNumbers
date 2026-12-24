@@ -25,7 +25,7 @@ FUNCTIONS: dict[str, Maker] = {}
 
 _RULES: dict[str, tuple[str, ...]] = {
     name: tuple(rules.split())
-    for name, rules in json.loads(files(__package__).joinpath("arguments.json").read_text()).items()
+    for name, rules in json.loads(files(__package__).joinpath("arguments.json").read_text("utf-8")).items()
 }
 """What the app does with special values of each argument: it refuses an amount of money (c), a duration (d)
 or TRUE and FALSE (b), or it gives the format of the argument to the result (f), as money also in a cell (m)."""

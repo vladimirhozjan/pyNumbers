@@ -97,7 +97,7 @@ def _read(value):
     return value
 
 
-LANGUAGES = json.loads((DATA / "languages.json").read_text())
+LANGUAGES = json.loads((DATA / "languages.json").read_text("utf-8"))
 
 
 @pytest.mark.parametrize("name", LANGUAGES)
@@ -121,7 +121,7 @@ def test_languages(name, monkeypatch):
 def test_shown():
     """Values and formats with the text that the app shows for them."""
     known = vars(formats) | {"pn": pn}
-    for expression, value, text in json.loads((DATA / "shown.json").read_text()):
+    for expression, value, text in json.loads((DATA / "shown.json").read_text("utf-8")):
         assert show(_read(value), eval(expression, known)) == text, (expression, value)
 
 

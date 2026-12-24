@@ -583,4 +583,4 @@ def test_export():
     doc.save(file)
     assert app.export(file, FOLDER / "out.pdf").read_bytes().startswith(b"%PDF")
     assert app.export(file, FOLDER / "out.xlsx").stat().st_size > 1000
-    assert app.export(file, FOLDER / "out.csv").read_text().strip() in ("a,1", "a;1")
+    assert app.export(file, FOLDER / "out.csv").read_text("utf-8").strip() in ("a,1", "a;1")

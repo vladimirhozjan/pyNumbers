@@ -26,7 +26,7 @@ def _load_pool() -> descriptor_pool.DescriptorPool:
 
 
 _POOL = _load_pool()
-TYPE_NAMES: dict[int, str] = {int(k): v for k, v in json.loads((_DATA / "types.json").read_text()).items()}
+TYPE_NAMES: dict[int, str] = {int(k): v for k, v in json.loads((_DATA / "types.json").read_text("utf-8")).items()}
 
 
 def _preferred_ids() -> dict[str, int]:
@@ -55,7 +55,7 @@ def class_for_type(type_id: int) -> type[Message] | None:
 @cache
 def token_kinds() -> dict[str, int]:
     """Return the numbers of the formula token kinds, by name."""
-    return json.loads((_DATA / "tokens.json").read_text())
+    return json.loads((_DATA / "tokens.json").read_text("utf-8"))
 
 
 def new(name: str, /, **fields: Any) -> Any:

@@ -27,7 +27,7 @@ def library() -> dict[str, LibraryShape]:
     file = app and app / "Contents/Resources/shape_library.json"
     if not file or not file.exists():
         raise NumbersError("the shape library is a part of the Numbers app, which this computer does not have")
-    content = json.loads(file.read_text())
+    content = json.loads(file.read_text("utf-8"))
     titles = {str(group["id"]): _title(group["localizationKey"]) for group in content["categories"]}
     found: dict[str, LibraryShape] = {}
     for entry in _ordered(content):

@@ -68,7 +68,7 @@ def read_blank() -> None:
             lines.append(f"{json.dumps(name)}: {json.dumps(content)}")
     # The largest number, rounded up as it is written, would be too large to read.
     text = ",\n".join(lines).replace("3.4028235e+38", "3.4028234e+38")
-    TEXT.write_text("{\n" + text + "\n}\n")
+    TEXT.write_text("{\n" + text + "\n}\n", "utf-8")
 
 
 def build_blank() -> None:
@@ -77,7 +77,7 @@ def build_blank() -> None:
     from pynumbers.core.schema import class_for_type
 
     files = {}
-    for name, content in json.loads(TEXT.read_text()).items():
+    for name, content in json.loads(TEXT.read_text("utf-8")).items():
         if name.endswith(".iwa"):
             records = []
             for record in content:
