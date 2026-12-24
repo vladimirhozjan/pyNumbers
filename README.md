@@ -23,8 +23,8 @@ doc.save("costs.numbers")
 
 ## Install
 
-    pip install .            # from this folder
-    pip install ".[crypto]"  # also open and save documents with a password
+    pip install pynumbers
+    pip install "pynumbers[crypto]"  # also open and save documents with a password
 
 Python 3.11 or newer.
 
@@ -228,14 +228,14 @@ sheet.shapes.add_from_library("Cat", at=(300, 250))  # the shapes of the app, on
 
 ## More
 
-- [docs/FEATURES.md](docs/FEATURES.md) lists everything that Numbers can do and how far the library covers it.
+- [docs/FEATURES.md](https://github.com/vladimirhozjan/pyNumbers/blob/main/docs/FEATURES.md) lists everything that Numbers can do and how far the library covers it.
 - What the library does not understand it keeps as it is, so an edited document loses nothing.
 - Tests: `pytest`, and `pytest --app` on a Mac to check the results in the real app.
-- The records of a document are described in [format](format). After a change there, run `python tools/build_format.py`.
+- The records of a document are described in [format](https://github.com/vladimirhozjan/pyNumbers/blob/main/format). After a change there, run `python tools/build_format.py`.
 
 ## License
 
-pynumbers is under the [MIT license](LICENSE). The licence of the language data that it contains is in
-[THIRD_PARTY_LICENSES.txt](src/pynumbers/THIRD_PARTY_LICENSES.txt).
+pynumbers is under the [MIT license](https://github.com/vladimirhozjan/pyNumbers/blob/main/LICENSE). The licence of the language data that it contains is in
+[THIRD_PARTY_LICENSES.txt](https://github.com/vladimirhozjan/pyNumbers/blob/main/src/pynumbers/THIRD_PARTY_LICENSES.txt).
 
 This project is not made, endorsed or supported by Apple. Numbers is a trademark of Apple Inc.
